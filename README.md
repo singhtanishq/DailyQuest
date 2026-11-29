@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#059 — The Slowest Racer](https://singhtanishq.github.io/DailyQuest/quest/2026-11-28-the-slowest-racer)
-> November 28, 2026 · `algorithms` · `easy` · 8 min
+> **Today’s quest:** [#060 — The Starvation Scenario](https://singhtanishq.github.io/DailyQuest/quest/2026-11-29-the-starvation-scenario)
+> November 29, 2026 · `javascript` · `hard` · 20 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

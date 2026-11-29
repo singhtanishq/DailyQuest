@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-11-28T01:41:35.105Z",
+  "generatedAt": "2026-11-29T00:04:31.731Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1519,6 +1519,33 @@
       "fpc": "1720e8be777a1612",
       "fpt": "81f09a3dc9887301",
       "fpp": "07d8ca984de2da18"
+    },
+    {
+      "id": "dq-2026-11-29",
+      "date": "2026-11-29",
+      "sequenceNumber": 60,
+      "slug": "2026-11-29-the-starvation-scenario",
+      "title": "The Starvation Scenario",
+      "shortTitle": "The Starvation Scenario",
+      "description": "Explain how a self-perpetuating microtask can starve rendering, and how to break the cycle.",
+      "category": "javascript",
+      "challengeType": "reasoning",
+      "difficulty": "hard",
+      "difficultyScore": 4,
+      "estimatedMinutes": 20,
+      "concepts": [
+        "event loop",
+        "microtasks",
+        "starvation"
+      ],
+      "tags": [
+        "event-loop",
+        "performance"
+      ],
+      "contentHash": "c710514976f254a8d43a49d9056ed5ee2a0a878e6924d357a5e565880b385077",
+      "fpc": "c710514976f254a8",
+      "fpt": "70386ce3be14636f",
+      "fpp": "51b0539141e2bbb9"
     }
   ]
 }

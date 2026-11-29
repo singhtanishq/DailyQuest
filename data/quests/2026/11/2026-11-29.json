@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-11-29",
+  "date": "2026-11-29",
+  "sequenceNumber": 60,
+  "slug": "2026-11-29-the-starvation-scenario",
+  "title": "The Starvation Scenario",
+  "shortTitle": "The Starvation Scenario",
+  "subtitle": "When microtasks never let the page breathe.",
+  "description": "Explain how a self-perpetuating microtask can starve rendering, and how to break the cycle.",
+  "category": "javascript",
+  "subcategories": [
+    "async"
+  ],
+  "challengeType": "reasoning",
+  "difficulty": "hard",
+  "difficultyScore": 4,
+  "estimatedMinutes": 20,
+  "conceptComplexity": 4,
+  "reasoningComplexity": 4,
+  "implementationComplexity": 3,
+  "concepts": [
+    "event loop",
+    "microtasks",
+    "starvation"
+  ],
+  "tags": [
+    "event-loop",
+    "performance"
+  ],
+  "skills": [
+    "Event loop mastery"
+  ],
+  "prompt": "A developer writes `Promise.resolve().then(function loop() { Promise.resolve().then(loop); })` and the UI freezes even though no timer is pending. Explain why, and describe the scheduling options that would let rendering happen between iterations.\n\nA strong answer addresses:\n- Explain the microtask queue drain rule that causes the freeze.\n- Name at least two scheduling mechanisms that yield to rendering.\n- State when each mechanism is the right choice.",
+  "instructions": [
+    "Answer in your own words, then compare with the solution."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "What is the exit condition for the microtask drain?",
+    "Which APIs schedule macrotasks?"
+  ],
+  "solution": {
+    "summary": "The event loop drains the ENTIRE microtask queue before rendering or timers run. A microtask that enqueues another microtask keeps that drain alive forever, so no paint ever happens. Scheduling with setTimeout/setInterval (macrotask), requestAnimationFrame (before paint) or requestIdleCallback breaks the cycle.",
+    "reasoning": [
+      "Microtask drain is exhaustive: every microtask added during the drain is also processed in the same drain phase.",
+      "Rendering sits between event loop iterations, after microtasks and before the next macrotask — so an infinite microtask chain starves paint.",
+      "setTimeout(0) queues a macrotask, forcing the loop to complete an iteration (including rendering) first.",
+      "requestAnimationFrame aligns work with the next paint; requestIdleCallback runs when the browser is idle.",
+      "For chunked computation, yielding via `await new Promise(r => setTimeout(r))` every N items is the pragmatic fix."
+    ],
+    "commonMistakes": [
+      "Believing `await` yields to rendering — awaiting an already-resolved promise adds a microtask and does NOT paint.",
+      "Recommending setImmediate (Node-only) for browser code."
+    ]
+  },
+  "learningObjectives": [
+    "Explain microtask starvation precisely",
+    "Choose the right yielding primitive"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-27",
+    "dq-2026-11-14",
+    "dq-2026-11-24"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "js.event-loop-deep",
+  "generatorVersion": "1.0.0",
+  "seed": "a99c0fc71f9b22c8f536f8dcb1a26de8f3860b94d7e202fc961e2516873fe83a",
+  "paramsSignature": "v1",
+  "contentHash": "c710514976f254a8d43a49d9056ed5ee2a0a878e6924d357a5e565880b385077",
+  "createdAt": "2026-11-29T00:04:31.726Z",
+  "updatedAt": "2026-11-29T00:04:31.726Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-11-29T00:04:31.726Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

@@ -1,30 +1,32 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-11-28T01:41:35.105Z",
+  "generatedAt": "2026-11-29T00:04:31.731Z",
   "quest": {
-    "id": "dq-2026-11-28",
-    "date": "2026-11-28",
-    "sequenceNumber": 59,
-    "slug": "2026-11-28-the-slowest-racer",
-    "title": "The Slowest Racer",
-    "shortTitle": "The Slowest Racer",
-    "description": "A quick asymptotic reality check: polynomial vs. exponential.",
-    "category": "algorithms",
-    "challengeType": "algorithm",
-    "difficulty": "easy",
-    "difficultyScore": 2,
-    "estimatedMinutes": 8,
+    "id": "dq-2026-11-29",
+    "date": "2026-11-29",
+    "sequenceNumber": 60,
+    "slug": "2026-11-29-the-starvation-scenario",
+    "title": "The Starvation Scenario",
+    "shortTitle": "The Starvation Scenario",
+    "description": "Explain how a self-perpetuating microtask can starve rendering, and how to break the cycle.",
+    "category": "javascript",
+    "challengeType": "reasoning",
+    "difficulty": "hard",
+    "difficultyScore": 4,
+    "estimatedMinutes": 20,
     "concepts": [
-      "asymptotic analysis",
-      "big-O"
+      "event loop",
+      "microtasks",
+      "starvation"
     ],
     "tags": [
-      "complexity"
+      "event-loop",
+      "performance"
     ],
-    "contentHash": "1720e8be777a1612f8f4166e53012a9c98dacb54c533f35d69af247752eb78cc",
-    "fpc": "1720e8be777a1612",
-    "fpt": "81f09a3dc9887301",
-    "fpp": "07d8ca984de2da18"
+    "contentHash": "c710514976f254a8d43a49d9056ed5ee2a0a878e6924d357a5e565880b385077",
+    "fpc": "c710514976f254a8",
+    "fpt": "70386ce3be14636f",
+    "fpp": "51b0539141e2bbb9"
   }
 }

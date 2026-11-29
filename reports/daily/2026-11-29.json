@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T00:04:31.726Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-11-29",
+  "sequenceNumber": 60,
+  "title": "The Starvation Scenario",
+  "category": "javascript",
+  "difficulty": "hard",
+  "templateId": "js.event-loop-deep",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from sec.ssrf-analysis duplicates dq-2026-10-03; rotating",
+    "attempt 2: candidate from web.layout-thrashing duplicates dq-2026-11-06; rotating"
+  ],
+  "durationMs": 0
+}
