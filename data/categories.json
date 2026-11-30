@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-11-29T00:04:31.731Z",
+  "generatedAt": "2026-11-30T00:51:25.322Z",
   "categories": [
     {
       "id": "coding",
@@ -160,18 +160,21 @@
       "description": "Short snippets with surprising-but-correct behaviour. Every expected output is computed by actually executing the snippet in a sandbox at generation time — never guessed.",
       "icon": "eye",
       "group": "Engineering",
-      "questCount": 1,
+      "questCount": 2,
       "difficultyDistribution": {
-        "easy": 1
+        "easy": 1,
+        "intermediate": 1
       },
       "skills": [
-        "Declaration hoisting"
+        "Declaration hoisting",
+        "Left-to-right evaluation"
       ],
       "topTags": [
-        "hoisting",
-        "javascript"
+        "javascript",
+        "coercion",
+        "hoisting"
       ],
-      "latestQuestDate": "2026-11-13"
+      "latestQuestDate": "2026-11-30"
     },
     {
       "id": "python",

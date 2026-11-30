@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#060 — The Starvation Scenario](https://singhtanishq.github.io/DailyQuest/quest/2026-11-29-the-starvation-scenario)
-> November 29, 2026 · `javascript` · `hard` · 20 min
+> **Today’s quest:** [#061 — The Cascading Plus](https://singhtanishq.github.io/DailyQuest/quest/2026-11-30-the-cascading-plus)
+> November 30, 2026 · `output_prediction` · `intermediate` · 8 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

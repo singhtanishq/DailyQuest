@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-11-29T00:04:31.731Z",
-  "totalQuests": 60,
-  "currentSequence": 60,
-  "latestQuestDate": "2026-11-29",
+  "generatedAt": "2026-11-30T00:51:25.322Z",
+  "totalQuests": 61,
+  "currentSequence": 61,
+  "latestQuestDate": "2026-11-30",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 4,
@@ -28,11 +28,11 @@
     "code_review": 2,
     "databases": 1,
     "general_tech": 1,
-    "output_prediction": 1,
+    "output_prediction": 2,
     "apis": 2
   },
   "byDifficulty": {
-    "intermediate": 29,
+    "intermediate": 30,
     "hard": 10,
     "easy": 21
   },
@@ -44,7 +44,7 @@
     "performance": 5,
     "debugging": 7,
     "architecture": 2,
-    "output_prediction": 5,
+    "output_prediction": 6,
     "regex": 2,
     "system_design": 2,
     "git": 2,
@@ -135,6 +135,12 @@
       "percent": 3
     },
     {
+      "id": "output_prediction",
+      "label": "Output Prediction",
+      "count": 2,
+      "percent": 3
+    },
+    {
       "id": "react",
       "label": "React",
       "count": 2,
@@ -177,12 +183,6 @@
       "percent": 2
     },
     {
-      "id": "output_prediction",
-      "label": "Output Prediction",
-      "count": 1,
-      "percent": 2
-    },
-    {
       "id": "security_analysis",
       "label": "Security Analysis",
       "count": 1,
@@ -195,11 +195,11 @@
       "percent": 2
     }
   ],
-  "averageEstimatedMinutes": 14.7,
-  "totalEstimatedMinutes": 884,
-  "currentStreak": 60,
-  "longestStreak": 60,
-  "archiveSpanDays": 60,
+  "averageEstimatedMinutes": 14.6,
+  "totalEstimatedMinutes": 892,
+  "currentStreak": 61,
+  "longestStreak": 61,
+  "archiveSpanDays": 61,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

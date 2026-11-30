@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-11-29T00:04:31.731Z",
+  "generatedAt": "2026-11-30T00:51:25.322Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1546,6 +1546,32 @@
       "fpc": "c710514976f254a8",
       "fpt": "70386ce3be14636f",
       "fpp": "51b0539141e2bbb9"
+    },
+    {
+      "id": "dq-2026-11-30",
+      "date": "2026-11-30",
+      "sequenceNumber": 61,
+      "slug": "2026-11-30-the-cascading-plus",
+      "title": "The Cascading Plus",
+      "shortTitle": "The Cascading Plus",
+      "description": "Unary plus sneaks into a chain of additions and changes everything.",
+      "category": "output_prediction",
+      "challengeType": "output_prediction",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 8,
+      "concepts": [
+        "operator precedence",
+        "unary plus"
+      ],
+      "tags": [
+        "javascript",
+        "coercion"
+      ],
+      "contentHash": "f9dfa087df5edbcf47e316f482f61d310a880a22825ed945b9e186d5b00776b7",
+      "fpc": "f9dfa087df5edbcf",
+      "fpt": "c0578bb887e66356",
+      "fpp": "5f4d8792f02d8664"
     }
   ]
 }
