@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-11-30T00:51:25.322Z",
-  "totalQuests": 61,
-  "currentSequence": 61,
-  "latestQuestDate": "2026-11-30",
+  "generatedAt": "2026-12-01T08:45:37.109Z",
+  "totalQuests": 62,
+  "currentSequence": 62,
+  "latestQuestDate": "2026-12-01",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 4,
@@ -13,7 +13,7 @@
     "coding": 5,
     "performance": 4,
     "react": 2,
-    "algorithms": 5,
+    "algorithms": 6,
     "debugging": 6,
     "architecture": 2,
     "web": 4,
@@ -32,7 +32,7 @@
     "apis": 2
   },
   "byDifficulty": {
-    "intermediate": 30,
+    "intermediate": 31,
     "hard": 10,
     "easy": 21
   },
@@ -53,20 +53,20 @@
     "networking": 1,
     "code_review": 3,
     "api": 1,
-    "algorithm": 1
+    "algorithm": 2
   },
   "categoryBreakdown": [
+    {
+      "id": "algorithms",
+      "label": "Algorithms",
+      "count": 6,
+      "percent": 10
+    },
     {
       "id": "debugging",
       "label": "Debugging",
       "count": 6,
       "percent": 10
-    },
-    {
-      "id": "algorithms",
-      "label": "Algorithms",
-      "count": 5,
-      "percent": 8
     },
     {
       "id": "coding",
@@ -84,25 +84,25 @@
       "id": "performance",
       "label": "Performance",
       "count": 4,
-      "percent": 7
+      "percent": 6
     },
     {
       "id": "python",
       "label": "Python",
       "count": 4,
-      "percent": 7
+      "percent": 6
     },
     {
       "id": "sql",
       "label": "SQL",
       "count": 4,
-      "percent": 7
+      "percent": 6
     },
     {
       "id": "web",
       "label": "Web Platform",
       "count": 4,
-      "percent": 7
+      "percent": 6
     },
     {
       "id": "apis",
@@ -195,12 +195,12 @@
       "percent": 2
     }
   ],
-  "averageEstimatedMinutes": 14.6,
-  "totalEstimatedMinutes": 892,
-  "currentStreak": 61,
-  "longestStreak": 61,
-  "archiveSpanDays": 61,
+  "averageEstimatedMinutes": 14.5,
+  "totalEstimatedMinutes": 902,
+  "currentStreak": 62,
+  "longestStreak": 62,
+  "archiveSpanDays": 62,
   "missedDays": 0,
-  "mostFrequentCategory": "debugging",
+  "mostFrequentCategory": "algorithms",
   "mostFrequentDifficulty": "intermediate"
 }

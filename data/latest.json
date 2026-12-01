@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-11-30T00:51:25.322Z",
+  "generatedAt": "2026-12-01T08:45:37.109Z",
   "quest": {
-    "id": "dq-2026-11-30",
-    "date": "2026-11-30",
-    "sequenceNumber": 61,
-    "slug": "2026-11-30-the-cascading-plus",
-    "title": "The Cascading Plus",
-    "shortTitle": "The Cascading Plus",
-    "description": "Unary plus sneaks into a chain of additions and changes everything.",
-    "category": "output_prediction",
-    "challengeType": "output_prediction",
+    "id": "dq-2026-12-01",
+    "date": "2026-12-01",
+    "sequenceNumber": 62,
+    "slug": "2026-12-01-the-earliest-farewell",
+    "title": "The Earliest Farewell",
+    "shortTitle": "The Earliest Farewell",
+    "description": "Interval scheduling has four tempting greedy strategies — only one is provably optimal.",
+    "category": "algorithms",
+    "challengeType": "algorithm",
     "difficulty": "intermediate",
     "difficultyScore": 3,
-    "estimatedMinutes": 8,
+    "estimatedMinutes": 10,
     "concepts": [
-      "operator precedence",
-      "unary plus"
+      "greedy algorithms",
+      "interval scheduling"
     ],
     "tags": [
-      "javascript",
-      "coercion"
+      "greedy",
+      "proofs"
     ],
-    "contentHash": "f9dfa087df5edbcf47e316f482f61d310a880a22825ed945b9e186d5b00776b7",
-    "fpc": "f9dfa087df5edbcf",
-    "fpt": "c0578bb887e66356",
-    "fpp": "5f4d8792f02d8664"
+    "contentHash": "d3393ad3e38b1a7e974f730e3cecfae5669abca1b3e18be85fc574bdd05599e0",
+    "fpc": "d3393ad3e38b1a7e",
+    "fpt": "c90aad2a3362ff38",
+    "fpp": "ad09390f91e76edf"
   }
 }

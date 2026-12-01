@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-01",
+  "date": "2026-12-01",
+  "sequenceNumber": 62,
+  "slug": "2026-12-01-the-earliest-farewell",
+  "title": "The Earliest Farewell",
+  "shortTitle": "The Earliest Farewell",
+  "subtitle": "Which greedy choice actually works?",
+  "description": "Interval scheduling has four tempting greedy strategies — only one is provably optimal.",
+  "category": "algorithms",
+  "subcategories": [
+    "greedy"
+  ],
+  "challengeType": "algorithm",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 10,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "greedy algorithms",
+    "interval scheduling"
+  ],
+  "tags": [
+    "greedy",
+    "proofs"
+  ],
+  "skills": [
+    "Exchange arguments",
+    "Greedy correctness"
+  ],
+  "prompt": "You must schedule the maximum number of non-overlapping meetings in one room. Which greedy strategy is guaranteed to be optimal?\n\n**A.** Always take the shortest meeting\n**B.** Always take the meeting that finishes earliest, then recurse on the rest\n**C.** Always take the meeting that starts earliest\n**D.** Always take the meeting that conflicts with the fewest others",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "Always take the shortest meeting",
+    "Always take the meeting that finishes earliest, then recurse on the rest",
+    "Always take the meeting that starts earliest",
+    "Always take the meeting that conflicts with the fewest others"
+  ],
+  "correctOptionIndex": 1,
+  "examples": [],
+  "hints": [
+    "The correct strategy’s optimality has a classic exchange-argument proof.",
+    "Ask: after making the choice, is there always an optimal solution that agrees with it?"
+  ],
+  "solution": {
+    "summary": "The correct answer is B — Always take the meeting that finishes earliest, then recurse on the rest",
+    "answer": "Always take the meeting that finishes earliest, then recurse on the rest",
+    "reasoning": [
+      "Let f be the meeting that finishes earliest overall.",
+      "Any optimal schedule’s first meeting can be replaced by f: f ends no later, so everything after still fits.",
+      "Therefore an optimal solution exists that contains f — greedy choice is safe, and induction finishes the proof."
+    ],
+    "whyNot": [
+      "Always take the shortest meeting — Short duration helps, but a short meeting placed at the wrong time can still displace two longer, better-positioned meetings.",
+      "Always take the meeting that starts earliest — An early starter may run all day (a 9-to-5 block) and block everything else.",
+      "Always take the meeting that conflicts with the fewest others — \"Fewest conflicts\" is intuitive but has constructed counterexamples where a low-conflict meeting sits in the only slot two disjoint meetings could use."
+    ]
+  },
+  "learningObjectives": [
+    "Distinguish plausible-but-wrong greedy rules",
+    "Understand exchange arguments"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-28",
+    "dq-2026-11-15",
+    "dq-2026-11-28"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "algo.greedy-choice",
+  "generatorVersion": "1.0.0",
+  "seed": "a0ec6c7cbbbe47b1990c7a99ee6f6b50ec18a540184bad63ead9a5f3eac5c51a",
+  "paramsSignature": "v1",
+  "contentHash": "d3393ad3e38b1a7e974f730e3cecfae5669abca1b3e18be85fc574bdd05599e0",
+  "createdAt": "2026-12-01T08:45:37.105Z",
+  "updatedAt": "2026-12-01T08:45:37.105Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-01T08:45:37.105Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}
