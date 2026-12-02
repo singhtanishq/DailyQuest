@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-01T08:45:37.109Z",
+  "generatedAt": "2026-12-03T19:55:50.834Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1598,6 +1598,30 @@
       "fpc": "d3393ad3e38b1a7e",
       "fpt": "c90aad2a3362ff38",
       "fpp": "ad09390f91e76edf"
+    },
+    {
+      "id": "dq-2026-12-02",
+      "date": "2026-12-02",
+      "sequenceNumber": 63,
+      "slug": "2026-12-02-the-round-of-handshakes",
+      "title": "The Round of Handshakes",
+      "shortTitle": "The Round of Handshakes",
+      "description": "Count pairwise interactions — the combinatorics behind every \"unique pairs\" question.",
+      "category": "logic",
+      "challengeType": "logic_puzzle",
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "estimatedMinutes": 8,
+      "concepts": [
+        "combinatorics"
+      ],
+      "tags": [
+        "counting"
+      ],
+      "contentHash": "99bbda4cd4687f5e92e8159da6e701b1c3add86009e5850b595e771db4d457d5",
+      "fpc": "99bbda4cd4687f5e",
+      "fpt": "41ef281e51d5df1f",
+      "fpp": "57a277c69dd81872"
     }
   ]
 }

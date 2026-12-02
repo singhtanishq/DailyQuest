@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-02",
+  "date": "2026-12-02",
+  "sequenceNumber": 63,
+  "slug": "2026-12-02-the-round-of-handshakes",
+  "title": "The Round of Handshakes",
+  "shortTitle": "The Round of Handshakes",
+  "subtitle": "Five people, everyone shakes once.",
+  "description": "Count pairwise interactions — the combinatorics behind every \"unique pairs\" question.",
+  "category": "logic",
+  "subcategories": [
+    "counting"
+  ],
+  "challengeType": "logic_puzzle",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 8,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 1,
+  "concepts": [
+    "combinatorics"
+  ],
+  "tags": [
+    "counting"
+  ],
+  "skills": [
+    "Pair counting"
+  ],
+  "prompt": "Five people meet and every pair shakes hands exactly once. How many handshakes happen?\n\n**A.** 10\n**B.** 20\n**C.** 5\n**D.** 25",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "10",
+    "20",
+    "5",
+    "25"
+  ],
+  "correctOptionIndex": 0,
+  "examples": [],
+  "hints": [
+    "Count handshake ENDPOINTS first.",
+    "Does the person-order matter?"
+  ],
+  "solution": {
+    "summary": "The correct answer is A — 10",
+    "answer": "10",
+    "reasoning": [
+      "Each of 5 people shakes 4 hands: 5 × 4 = 20 endpoints.",
+      "Every handshake has two endpoints, so divide by 2 → 10.",
+      "Equivalently C(5,2) = 10."
+    ],
+    "whyNot": [
+      "20 — That double-counts every handshake.",
+      "5 — That is the star count — one person shaking four hands.",
+      "25 — That counts ordered pairs including self-pairs — neither applies."
+    ]
+  },
+  "learningObjectives": [
+    "Count unordered pairs",
+    "Avoid double counting"
+  ],
+  "relatedQuestIds": [],
+  "authoringMethod": "deterministic-template",
+  "templateId": "logic.handshake-count",
+  "generatorVersion": "1.0.0",
+  "seed": "ab8be5064eeedd410c9bdd58ace0fd6f94a2c5f3d5d069f1868f56f072ff75a2",
+  "paramsSignature": "v1",
+  "contentHash": "99bbda4cd4687f5e92e8159da6e701b1c3add86009e5850b595e771db4d457d5",
+  "createdAt": "2026-12-03T19:55:50.829Z",
+  "updatedAt": "2026-12-03T19:55:50.829Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-03T19:55:50.829Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

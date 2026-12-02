@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#062 — The Earliest Farewell](https://singhtanishq.github.io/DailyQuest/quest/2026-12-01-the-earliest-farewell)
-> December 1, 2026 · `algorithms` · `intermediate` · 10 min
+> **Today’s quest:** [#063 — The Round of Handshakes](https://singhtanishq.github.io/DailyQuest/quest/2026-12-02-the-round-of-handshakes)
+> December 2, 2026 · `logic` · `easy` · 8 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-01T08:45:37.109Z",
-  "totalQuests": 62,
-  "currentSequence": 62,
-  "latestQuestDate": "2026-12-01",
+  "generatedAt": "2026-12-03T19:55:50.834Z",
+  "totalQuests": 63,
+  "currentSequence": 63,
+  "latestQuestDate": "2026-12-02",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 4,
@@ -29,12 +29,13 @@
     "databases": 1,
     "general_tech": 1,
     "output_prediction": 2,
-    "apis": 2
+    "apis": 2,
+    "logic": 1
   },
   "byDifficulty": {
     "intermediate": 31,
     "hard": 10,
-    "easy": 21
+    "easy": 22
   },
   "byType": {
     "sql": 4,
@@ -53,7 +54,8 @@
     "networking": 1,
     "code_review": 3,
     "api": 1,
-    "algorithm": 2
+    "algorithm": 2,
+    "logic_puzzle": 1
   },
   "categoryBreakdown": [
     {
@@ -177,6 +179,12 @@
       "percent": 2
     },
     {
+      "id": "logic",
+      "label": "Logic",
+      "count": 1,
+      "percent": 2
+    },
+    {
       "id": "networking",
       "label": "Networking",
       "count": 1,
@@ -195,11 +203,11 @@
       "percent": 2
     }
   ],
-  "averageEstimatedMinutes": 14.5,
-  "totalEstimatedMinutes": 902,
-  "currentStreak": 62,
-  "longestStreak": 62,
-  "archiveSpanDays": 62,
+  "averageEstimatedMinutes": 14.4,
+  "totalEstimatedMinutes": 910,
+  "currentStreak": 63,
+  "longestStreak": 63,
+  "archiveSpanDays": 63,
   "missedDays": 0,
   "mostFrequentCategory": "algorithms",
   "mostFrequentDifficulty": "intermediate"

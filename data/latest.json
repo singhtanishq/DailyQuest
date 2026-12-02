@@ -1,31 +1,29 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-01T08:45:37.109Z",
+  "generatedAt": "2026-12-03T19:55:50.834Z",
   "quest": {
-    "id": "dq-2026-12-01",
-    "date": "2026-12-01",
-    "sequenceNumber": 62,
-    "slug": "2026-12-01-the-earliest-farewell",
-    "title": "The Earliest Farewell",
-    "shortTitle": "The Earliest Farewell",
-    "description": "Interval scheduling has four tempting greedy strategies — only one is provably optimal.",
-    "category": "algorithms",
-    "challengeType": "algorithm",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 10,
+    "id": "dq-2026-12-02",
+    "date": "2026-12-02",
+    "sequenceNumber": 63,
+    "slug": "2026-12-02-the-round-of-handshakes",
+    "title": "The Round of Handshakes",
+    "shortTitle": "The Round of Handshakes",
+    "description": "Count pairwise interactions — the combinatorics behind every \"unique pairs\" question.",
+    "category": "logic",
+    "challengeType": "logic_puzzle",
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 8,
     "concepts": [
-      "greedy algorithms",
-      "interval scheduling"
+      "combinatorics"
     ],
     "tags": [
-      "greedy",
-      "proofs"
+      "counting"
     ],
-    "contentHash": "d3393ad3e38b1a7e974f730e3cecfae5669abca1b3e18be85fc574bdd05599e0",
-    "fpc": "d3393ad3e38b1a7e",
-    "fpt": "c90aad2a3362ff38",
-    "fpp": "ad09390f91e76edf"
+    "contentHash": "99bbda4cd4687f5e92e8159da6e701b1c3add86009e5850b595e771db4d457d5",
+    "fpc": "99bbda4cd4687f5e",
+    "fpt": "41ef281e51d5df1f",
+    "fpp": "57a277c69dd81872"
   }
 }

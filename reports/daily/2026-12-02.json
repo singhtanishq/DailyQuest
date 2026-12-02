@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-03T19:55:50.829Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-12-02",
+  "sequenceNumber": 63,
+  "title": "The Round of Handshakes",
+  "category": "logic",
+  "difficulty": "easy",
+  "templateId": "logic.handshake-count",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from py.is-vs-equals duplicates dq-2026-11-11; rotating"
+  ],
+  "durationMs": 0
+}
