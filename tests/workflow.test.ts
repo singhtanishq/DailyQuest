@@ -32,14 +32,16 @@ describe('daily workflow: generation command', () => {
 
   it('passes --scheduled on schedule events so publishingEnabled is respected', () => {
     expect(daily).toContain('DAILYQUEST_SCHEDULED');
-    expect(daily).toContain('ARGS="$ARGS --scheduled"');
+    expect(daily).toContain('ARGS+=(--scheduled)');
+    expect(daily).toContain('!config.publishingEnabled');
   });
 });
 
 describe('daily workflow: inputs and schedule', () => {
-  it('keeps the 00:17 Asia/Kolkata schedule', () => {
-    expect(daily).toContain("cron: '17 0 * * *'");
-    expect(daily).toContain("timezone: 'Asia/Kolkata'");
+  it('keeps the 00:17 IST primary and 06:17 IST backup schedules in UTC', () => {
+    expect(daily).toContain("cron: '47 18 * * *'");
+    expect(daily).toContain("cron: '47 0 * * *'");
+    expect(daily).toContain('DAILYQUEST_TIMEZONE: Asia/Kolkata');
   });
 
   it('passes workflow inputs through env and validates the date', () => {
@@ -49,7 +51,7 @@ describe('daily workflow: inputs and schedule', () => {
   });
 
   it('never interpolates inputs directly inside the generation run block', () => {
-    const generateStep = daily.split('- name: Generate quest')[1]?.split('\n      - name:')[0] ?? '';
+    const generateStep = daily.split('- name: Generate and commit each missing day')[1]?.split('\n      - name:')[0] ?? '';
     const runBlock = generateStep.split('run: |')[1] ?? '';
     expect(runBlock).toContain('npm run generate:daily');
     expect(runBlock).not.toContain('${{ inputs');
@@ -73,7 +75,7 @@ describe('pages artifact and deployment gating', () => {
 
   it('gates deployment on a real publication (changed == true)', () => {
     expect(daily).toContain("needs.publish.outputs.changed == 'true'");
-    expect(daily).toMatch(/if: \$\{\{ !inputs\.dry_run && steps\.publish\.outputs\.changed == 'true' \}\}/);
+    expect(daily).toMatch(/if: \$\{\{ !inputs\.dry_run && steps\.push\.outputs\.changed == 'true' \}\}/);
   });
 
   it('shares the github-pages concurrency group between both deploy paths', () => {
@@ -106,8 +108,26 @@ describe('attribution and push safety', () => {
   });
 
   it('pushes with the account token via checkout, not a URL-embedded credential', () => {
-    expect(daily).toContain('token: ${{ secrets.DAILYQUEST_PUSH_TOKEN }}');
+    expect(daily).toContain('token: ${{ inputs.dry_run && github.token || secrets.DAILYQUEST_PUSH_TOKEN }}');
     expect(daily).not.toMatch(/https:\/\/[^@ ]*@[^\s"]*/);
+  });
+});
+
+describe('missed publication recovery', () => {
+  it('plans catch-up dates and creates separate, explicitly documented historical commits', () => {
+    expect(daily).toContain('planCatchUp(');
+    expect(daily).toContain('while IFS= read -r DAY; do');
+    expect(daily).toContain('GIT_AUTHOR_DATE="$AUTHOR_DATE" GIT_COMMITTER_DATE="$AUTHOR_DATE" git commit');
+    expect(daily).toContain('Recovered automated publication');
+    expect(daily).toContain('Cannot publish a future date');
+  });
+
+  it('retries transient push errors and checks whether the remote accepted a commit', () => {
+    expect(daily).toContain('for attempt in 1 2 3 4; do');
+    expect(daily).toContain('timeout 120s git push origin HEAD:main');
+    expect(daily).toContain('git merge-base --is-ancestor HEAD origin/main');
+    expect(daily).toContain('Remote advanced during generation');
+    expect(daily).toContain('changed: ${{ steps.push.outputs.changed }}');
   });
 });
 
