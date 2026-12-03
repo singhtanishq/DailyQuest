@@ -10,7 +10,9 @@ on:
     - cron: '47 0 * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/daily-quest.yml']
+    paths:
+      - '.github/workflows/daily-quest.yml'
+      - 'tests/workflow.test.ts'
   workflow_dispatch:
     inputs:
       target_date:
@@ -21,7 +23,7 @@ on:
         type: boolean
         default: false
 
-# One publisher at a time, ever. Manual runs queue behind the scheduled run.
+# One publisher at a time. Re-check main after checkout to recover missed dates.
 concurrency:
   group: daily-quest
   cancel-in-progress: false
@@ -197,7 +199,7 @@ jobs:
             exit 0
           fi
           for attempt in 1 2 3 4; do
-            if timeout 90s git fetch origin main; then
+            if timeout 90s git fetch origin refs/heads/main:refs/remotes/origin/main; then
               # A timed-out push may already have been accepted.
               if git merge-base --is-ancestor HEAD origin/main; then
                 echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -215,7 +217,7 @@ jobs:
             echo "::warning::Push attempt $attempt failed"
             if [ "$attempt" -lt 4 ]; then sleep "$((attempt * 10))"; fi
           done
-          if timeout 90s git fetch origin main && git merge-base --is-ancestor HEAD origin/main; then
+          if timeout 90s git fetch origin refs/heads/main:refs/remotes/origin/main && git merge-base --is-ancestor HEAD origin/main; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
