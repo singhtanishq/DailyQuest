@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:50.834Z",
-  "totalQuests": 63,
-  "currentSequence": 63,
-  "latestQuestDate": "2026-12-02",
+  "generatedAt": "2026-12-03T19:55:51.200Z",
+  "totalQuests": 64,
+  "currentSequence": 64,
+  "latestQuestDate": "2026-12-03",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
-    "sql": 4,
+    "sql": 5,
     "typescript": 1,
     "cybersecurity": 2,
     "coding": 5,
@@ -33,12 +33,12 @@
     "logic": 1
   },
   "byDifficulty": {
-    "intermediate": 31,
+    "intermediate": 32,
     "hard": 10,
     "easy": 22
   },
   "byType": {
-    "sql": 4,
+    "sql": 5,
     "reasoning": 11,
     "cybersecurity": 3,
     "coding": 9,
@@ -62,13 +62,13 @@
       "id": "algorithms",
       "label": "Algorithms",
       "count": 6,
-      "percent": 10
+      "percent": 9
     },
     {
       "id": "debugging",
       "label": "Debugging",
       "count": 6,
-      "percent": 10
+      "percent": 9
     },
     {
       "id": "coding",
@@ -83,6 +83,12 @@
       "percent": 8
     },
     {
+      "id": "sql",
+      "label": "SQL",
+      "count": 5,
+      "percent": 8
+    },
+    {
       "id": "performance",
       "label": "Performance",
       "count": 4,
@@ -91,12 +97,6 @@
     {
       "id": "python",
       "label": "Python",
-      "count": 4,
-      "percent": 6
-    },
-    {
-      "id": "sql",
-      "label": "SQL",
       "count": 4,
       "percent": 6
     },
@@ -203,11 +203,11 @@
       "percent": 2
     }
   ],
-  "averageEstimatedMinutes": 14.4,
-  "totalEstimatedMinutes": 910,
-  "currentStreak": 63,
-  "longestStreak": 63,
-  "archiveSpanDays": 63,
+  "averageEstimatedMinutes": 14.5,
+  "totalEstimatedMinutes": 925,
+  "currentStreak": 64,
+  "longestStreak": 64,
+  "archiveSpanDays": 64,
   "missedDays": 0,
   "mostFrequentCategory": "algorithms",
   "mostFrequentDifficulty": "intermediate"

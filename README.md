@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#063 — The Round of Handshakes](https://singhtanishq.github.io/DailyQuest/quest/2026-12-02-the-round-of-handshakes)
-> December 2, 2026 · `logic` · `easy` · 8 min
+> **Today’s quest:** [#064 — The Silent Customers](https://singhtanishq.github.io/DailyQuest/quest/2026-12-03-the-silent-customers)
+> December 3, 2026 · `sql` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

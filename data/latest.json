@@ -1,29 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:50.834Z",
+  "generatedAt": "2026-12-03T19:55:51.200Z",
   "quest": {
-    "id": "dq-2026-12-02",
-    "date": "2026-12-02",
-    "sequenceNumber": 63,
-    "slug": "2026-12-02-the-round-of-handshakes",
-    "title": "The Round of Handshakes",
-    "shortTitle": "The Round of Handshakes",
-    "description": "Count pairwise interactions — the combinatorics behind every \"unique pairs\" question.",
-    "category": "logic",
-    "challengeType": "logic_puzzle",
-    "difficulty": "easy",
-    "difficultyScore": 2,
-    "estimatedMinutes": 8,
+    "id": "dq-2026-12-03",
+    "date": "2026-12-03",
+    "sequenceNumber": 64,
+    "slug": "2026-12-03-the-silent-customers",
+    "title": "The Silent Customers",
+    "shortTitle": "The Silent Customers",
+    "description": "An anti-join: users without a single order.",
+    "category": "sql",
+    "challengeType": "sql",
+    "difficulty": "intermediate",
+    "difficultyScore": 3,
+    "estimatedMinutes": 15,
     "concepts": [
-      "combinatorics"
+      "anti-joins",
+      "not exists"
     ],
     "tags": [
-      "counting"
+      "joins",
+      "subqueries"
     ],
-    "contentHash": "99bbda4cd4687f5e92e8159da6e701b1c3add86009e5850b595e771db4d457d5",
-    "fpc": "99bbda4cd4687f5e",
-    "fpt": "41ef281e51d5df1f",
-    "fpp": "57a277c69dd81872"
+    "contentHash": "bdb299deb7f6c07c32d8d10595d87e57e50da6be403969287bdf020dabcca9b3",
+    "fpc": "bdb299deb7f6c07c",
+    "fpt": "519e06d85cc35110",
+    "fpp": "17c085f164017c1e"
   }
 }

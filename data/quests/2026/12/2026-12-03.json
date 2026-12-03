@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-03",
+  "date": "2026-12-03",
+  "sequenceNumber": 64,
+  "slug": "2026-12-03-the-silent-customers",
+  "title": "The Silent Customers",
+  "shortTitle": "The Silent Customers",
+  "subtitle": "Find who never ordered.",
+  "description": "An anti-join: users without a single order.",
+  "category": "sql",
+  "subcategories": [
+    "joins"
+  ],
+  "challengeType": "sql",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "anti-joins",
+    "not exists"
+  ],
+  "tags": [
+    "joins",
+    "subqueries"
+  ],
+  "skills": [
+    "Anti-join patterns"
+  ],
+  "prompt": "You are working with the following schema (SQLite):\n\n```sql\nCREATE TABLE users (\n  id INTEGER PRIMARY KEY,\n  name TEXT NOT NULL,\n  city TEXT NOT NULL\n);\n\nCREATE TABLE orders (\n  id INTEGER PRIMARY KEY,\n  user_id INTEGER NOT NULL REFERENCES users(id),\n  amount_cents INTEGER NOT NULL,\n  status TEXT NOT NULL CHECK (status IN ('paid', 'pending', 'refunded')),\n  created_at TEXT NOT NULL\n);\n\nINSERT INTO users (id, name, city) VALUES\n  (1, 'Ada',    'London'),\n  (2, 'Grace',  'Berlin'),\n  (3, 'Linus',  'Helsinki'),\n  (4, 'Edsger', 'Berlin');\n\nINSERT INTO orders (id, user_id, amount_cents, status, created_at) VALUES\n  (101, 1,  12000, 'paid',     '2026-01-05'),\n  (102, 1,   8050, 'refunded', '2026-01-07'),\n  (103, 2,  20000, 'paid',     '2026-01-09'),\n  (104, 3,   4500, 'pending',  '2026-01-11'),\n  (105, 2,   6000, 'paid',     '2026-01-15'),\n  (106, 99,  7000, 'paid',     '2026-01-20');\n```\n\nReturn the `name` of every user who has NO orders at all, ordered alphabetically.",
+  "instructions": [
+    "Write a single SQL query that produces the requested result."
+  ],
+  "constraints": [
+    "The query must be deterministic and must not modify the database."
+  ],
+  "examples": [],
+  "hints": [
+    "Which anti-join shapes do you know — NOT EXISTS, LEFT JOIN + IS NULL, NOT IN?",
+    "Order 106 points at user 99, who does not exist. Does that affect the answer?"
+  ],
+  "solution": {
+    "summary": "The reference query is:",
+    "code": {
+      "language": "sql",
+      "label": "Reference query",
+      "code": "SELECT u.name\nFROM users u\nWHERE NOT EXISTS (\n  SELECT 1 FROM orders o WHERE o.user_id = u.id\n)\nORDER BY u.name;"
+    },
+    "reasoning": [
+      "Every user has orders except Edsger (id 4): orders reference users 1, 2, 3 — and 99, who is not a user.",
+      "NOT EXISTS checks per user whether any order row matches; the correlated subquery returns no row for Edsger.",
+      "A LEFT JOIN … WHERE o.id IS NULL reaches the same result; NOT IN also works but changes semantics when NULLs appear."
+    ],
+    "commonMistakes": [
+      "Writing `WHERE o.user_id IS NULL` with an INNER JOIN — inner joins already removed those rows.",
+      "Using NOT IN with a nullable subquery column: one NULL makes the whole NOT IN return nothing."
+    ]
+  },
+  "learningObjectives": [
+    "Implement anti-joins idiomatically",
+    "Know the NOT IN + NULL trap"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-13",
+    "dq-2026-10-15",
+    "dq-2026-10-16"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "sql.customers-no-orders",
+  "generatorVersion": "1.0.0",
+  "seed": "14056c1c1992f422afdd72d9feaa9164c61b31a6473f3265ba3ff62b8ed639f1",
+  "paramsSignature": "v1",
+  "contentHash": "bdb299deb7f6c07c32d8d10595d87e57e50da6be403969287bdf020dabcca9b3",
+  "createdAt": "2026-12-03T19:55:51.163Z",
+  "updatedAt": "2026-12-03T19:55:51.163Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-03T19:55:51.163Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced",
+      "verification-sqlite"
+    ]
+  }
+}

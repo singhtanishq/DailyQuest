@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:50.834Z",
+  "generatedAt": "2026-12-03T19:55:51.200Z",
   "categories": [
     {
       "id": "coding",
@@ -359,9 +359,9 @@
       "description": "Joins, aggregation, NULL semantics and window functions against small concrete schemas. SQL quests are validated against SQLite at generation time, so the expected result set is real.",
       "icon": "table",
       "group": "Data",
-      "questCount": 4,
+      "questCount": 5,
       "difficultyDistribution": {
-        "intermediate": 2,
+        "intermediate": 3,
         "hard": 1,
         "easy": 1
       },
@@ -369,15 +369,17 @@
         "Outer join semantics",
         "Window function fluency",
         "JOIN + GROUP BY composition",
-        "ISO date reasoning"
+        "ISO date reasoning",
+        "Anti-join patterns"
       ],
       "topTags": [
         "joins",
         "aggregation",
         "dates",
+        "subqueries",
         "window-functions"
       ],
-      "latestQuestDate": "2026-10-16"
+      "latestQuestDate": "2026-12-03"
     },
     {
       "id": "linux",
