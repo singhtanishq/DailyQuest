@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:51.200Z",
-  "totalQuests": 64,
-  "currentSequence": 64,
-  "latestQuestDate": "2026-12-03",
+  "generatedAt": "2026-12-03T19:55:51.566Z",
+  "totalQuests": 65,
+  "currentSequence": 65,
+  "latestQuestDate": "2026-12-04",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -24,7 +24,7 @@
     "javascript": 5,
     "linux": 1,
     "security_analysis": 1,
-    "networking": 1,
+    "networking": 2,
     "code_review": 2,
     "databases": 1,
     "general_tech": 1,
@@ -34,7 +34,7 @@
   },
   "byDifficulty": {
     "intermediate": 32,
-    "hard": 10,
+    "hard": 11,
     "easy": 22
   },
   "byType": {
@@ -51,7 +51,7 @@
     "git": 2,
     "linux": 1,
     "security_analysis": 1,
-    "networking": 1,
+    "networking": 2,
     "code_review": 3,
     "api": 1,
     "algorithm": 2,
@@ -137,6 +137,12 @@
       "percent": 3
     },
     {
+      "id": "networking",
+      "label": "Networking",
+      "count": 2,
+      "percent": 3
+    },
+    {
       "id": "output_prediction",
       "label": "Output Prediction",
       "count": 2,
@@ -185,12 +191,6 @@
       "percent": 2
     },
     {
-      "id": "networking",
-      "label": "Networking",
-      "count": 1,
-      "percent": 2
-    },
-    {
       "id": "security_analysis",
       "label": "Security Analysis",
       "count": 1,
@@ -204,10 +204,10 @@
     }
   ],
   "averageEstimatedMinutes": 14.5,
-  "totalEstimatedMinutes": 925,
-  "currentStreak": 64,
-  "longestStreak": 64,
-  "archiveSpanDays": 64,
+  "totalEstimatedMinutes": 945,
+  "currentStreak": 65,
+  "longestStreak": 65,
+  "archiveSpanDays": 65,
   "missedDays": 0,
   "mostFrequentCategory": "algorithms",
   "mostFrequentDifficulty": "intermediate"

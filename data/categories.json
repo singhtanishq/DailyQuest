@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:51.200Z",
+  "generatedAt": "2026-12-03T19:55:51.566Z",
   "categories": [
     {
       "id": "coding",
@@ -439,18 +439,22 @@
       "description": "TCP versus UDP, DNS resolution, CIDR math, TLS handshakes and latency. Networking quests keep the terminology precise — several include computed answers.",
       "icon": "network",
       "group": "Systems & Tooling",
-      "questCount": 1,
+      "questCount": 2,
       "difficultyDistribution": {
-        "intermediate": 1
+        "intermediate": 1,
+        "hard": 1
       },
       "skills": [
-        "Subnet arithmetic"
+        "Subnet arithmetic",
+        "Handshake mechanics"
       ],
       "topTags": [
         "cidr",
-        "ip"
+        "ip",
+        "security",
+        "tls"
       ],
-      "latestQuestDate": "2026-11-02"
+      "latestQuestDate": "2026-12-04"
     },
     {
       "id": "cybersecurity",

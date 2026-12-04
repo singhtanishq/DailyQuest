@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:51.200Z",
+  "generatedAt": "2026-12-03T19:55:51.566Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1648,6 +1648,32 @@
       "fpc": "bdb299deb7f6c07c",
       "fpt": "519e06d85cc35110",
       "fpp": "17c085f164017c1e"
+    },
+    {
+      "id": "dq-2026-12-04",
+      "date": "2026-12-04",
+      "sequenceNumber": 65,
+      "slug": "2026-12-04-the-keys-are-exchanged-how",
+      "title": "The Keys Are Exchanged How?",
+      "shortTitle": "The Keys Are Exchanged How?",
+      "description": "Explain what the TLS handshake establishes and how 1.3 shortened it.",
+      "category": "networking",
+      "challengeType": "networking",
+      "difficulty": "hard",
+      "difficultyScore": 4,
+      "estimatedMinutes": 20,
+      "concepts": [
+        "tls",
+        "handshake"
+      ],
+      "tags": [
+        "tls",
+        "security"
+      ],
+      "contentHash": "bf0fedc9e35bc2a8220e5aa0cd3a00f9ae070050388d9f4e00af0709defce84b",
+      "fpc": "bf0fedc9e35bc2a8",
+      "fpt": "c45ec56198dbfee0",
+      "fpp": "4640fdc2018deffe"
     }
   ]
 }

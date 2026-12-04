@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#064 — The Silent Customers](https://singhtanishq.github.io/DailyQuest/quest/2026-12-03-the-silent-customers)
-> December 3, 2026 · `sql` · `intermediate` · 15 min
+> **Today’s quest:** [#065 — The Keys Are Exchanged How?](https://singhtanishq.github.io/DailyQuest/quest/2026-12-04-the-keys-are-exchanged-how)
+> December 4, 2026 · `networking` · `hard` · 20 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

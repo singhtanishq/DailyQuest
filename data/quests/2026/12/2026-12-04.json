@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-04",
+  "date": "2026-12-04",
+  "sequenceNumber": 65,
+  "slug": "2026-12-04-the-keys-are-exchanged-how",
+  "title": "The Keys Are Exchanged How?",
+  "shortTitle": "The Keys Are Exchanged How?",
+  "subtitle": "TLS 1.2 vs 1.3 round trips.",
+  "description": "Explain what the TLS handshake establishes and how 1.3 shortened it.",
+  "category": "networking",
+  "subcategories": [
+    "tls"
+  ],
+  "challengeType": "networking",
+  "difficulty": "hard",
+  "difficultyScore": 4,
+  "estimatedMinutes": 20,
+  "conceptComplexity": 4,
+  "reasoningComplexity": 4,
+  "implementationComplexity": 3,
+  "concepts": [
+    "tls",
+    "handshake"
+  ],
+  "tags": [
+    "tls",
+    "security"
+  ],
+  "skills": [
+    "Handshake mechanics"
+  ],
+  "prompt": "Compare the TLS 1.2 and TLS 1.3 handshakes: how many round trips before application data, how the symmetric key is derived, and what certificate validation actually proves. Where does session resumption fit?\n\nA strong answer addresses:\n- Count round trips for each version.\n- Explain the key schedule role of (EC)DHE and the certificate.\n- Distinguish what the handshake proves (server identity) from what it does not (client trustworthiness).",
+  "instructions": [
+    "Answer in your own words, then compare with the solution."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "Count the flights in each version’s handshake.",
+    "What exactly does a valid certificate chain prove?"
+  ],
+  "solution": {
+    "summary": "TLS 1.2 needs two round trips (ClientHello/ServerHello + key exchange, then Finished) before data; 1.3 collapses to one by sending key shares in the first flight and encrypting most of the handshake. Both derive symmetric keys from (EC)DHE shared secrets mixed with transcript hashes; the certificate chain, validated against trust anchors, proves the server controls the domain. Resumption (session tickets / PSK) skips the public-key work for repeat visits.",
+    "reasoning": [
+      "The server certificate authenticates the SERVER; without client certs, clients are anonymous until the application authenticates them.",
+      "Forward secrecy comes from ephemeral DHE: a stolen long-term key cannot decrypt past sessions (TLS 1.3 enforces this).",
+      "0-RTT in 1.3 allows replayable early data — a real risk for non-idempotent requests."
+    ],
+    "commonMistakes": [
+      "Claiming TLS encrypts the SNI in 1.2 — plaintext SNI leaks the hostname (ECH addresses this).",
+      "Confusing certificate trust with vulnerability-freedom — a valid cert says nothing about server software."
+    ]
+  },
+  "learningObjectives": [
+    "Compare handshake round trips",
+    "Separate authentication from confidentiality claims"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-02"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "net.tls-handshake",
+  "generatorVersion": "1.0.0",
+  "seed": "3c8cf7a4cbc6beea1c3302387ec7de1f8c563fc2b440b2527c8e00bf2eda9dca",
+  "paramsSignature": "v1",
+  "contentHash": "bf0fedc9e35bc2a8220e5aa0cd3a00f9ae070050388d9f4e00af0709defce84b",
+  "createdAt": "2026-12-03T19:55:51.563Z",
+  "updatedAt": "2026-12-03T19:55:51.563Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-03T19:55:51.563Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}
