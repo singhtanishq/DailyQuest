@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:51.566Z",
+  "generatedAt": "2026-12-05T01:23:14.712Z",
   "quest": {
-    "id": "dq-2026-12-04",
-    "date": "2026-12-04",
-    "sequenceNumber": 65,
-    "slug": "2026-12-04-the-keys-are-exchanged-how",
-    "title": "The Keys Are Exchanged How?",
-    "shortTitle": "The Keys Are Exchanged How?",
-    "description": "Explain what the TLS handshake establishes and how 1.3 shortened it.",
-    "category": "networking",
-    "challengeType": "networking",
-    "difficulty": "hard",
-    "difficultyScore": 4,
-    "estimatedMinutes": 20,
+    "id": "dq-2026-12-05",
+    "date": "2026-12-05",
+    "sequenceNumber": 66,
+    "slug": "2026-12-05-the-lenient-port-number",
+    "title": "The Lenient Port Number",
+    "shortTitle": "The Lenient Port Number",
+    "description": "A port validator accepts \"8080abc\" as a valid port.",
+    "category": "debugging",
+    "challengeType": "debugging",
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 10,
     "concepts": [
-      "tls",
-      "handshake"
+      "parseInt semantics",
+      "input validation"
     ],
     "tags": [
-      "tls",
-      "security"
+      "javascript",
+      "parsing"
     ],
-    "contentHash": "bf0fedc9e35bc2a8220e5aa0cd3a00f9ae070050388d9f4e00af0709defce84b",
-    "fpc": "bf0fedc9e35bc2a8",
-    "fpt": "c45ec56198dbfee0",
-    "fpp": "4640fdc2018deffe"
+    "contentHash": "23fe3fe67bcb97c0dc7cfbdfbce4ff98d9c8ecae76d0ea4dedc68782feed8c59",
+    "fpc": "23fe3fe67bcb97c0",
+    "fpt": "3e92827aa554b148",
+    "fpp": "9498cd4c0ced961d"
   }
 }

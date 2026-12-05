@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-05",
+  "date": "2026-12-05",
+  "sequenceNumber": 66,
+  "slug": "2026-12-05-the-lenient-port-number",
+  "title": "The Lenient Port Number",
+  "shortTitle": "The Lenient Port Number",
+  "subtitle": "parseInt stops at the first lie.",
+  "description": "A port validator accepts \"8080abc\" as a valid port.",
+  "category": "debugging",
+  "subcategories": [
+    "javascript"
+  ],
+  "challengeType": "debugging",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 10,
+  "conceptComplexity": 1,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 2,
+  "concepts": [
+    "parseInt semantics",
+    "input validation"
+  ],
+  "tags": [
+    "javascript",
+    "parsing"
+  ],
+  "skills": [
+    "Strict validation"
+  ],
+  "prompt": "**Expected behaviour:** \"8080abc\" is rejected: `false`.\n\n**Actual behaviour:** It returns `true` — `parseInt` parsed the leading `8080` and silently ignored the rest.\n\n```javascript\nfunction isValidPort(input) {\n  const port = parseInt(input, 10);\n  return port >= 0 && port <= 65535;\n}\n\nconsole.log(isValidPort(\"8080abc\")); // expected false\n```\n\nIdentify the bug, explain why it causes the observed behaviour, and fix it.",
+  "instructions": [
+    "Reproduce the failure mentally or locally.",
+    "Pinpoint the exact line and mechanism of the bug.",
+    "Write the minimal fix that restores the expected behaviour."
+  ],
+  "constraints": [
+    "Do not redesign the function unless the bug requires it."
+  ],
+  "examples": [],
+  "hints": [
+    "Does `parseInt` tell you whether it consumed the whole string?",
+    "Two-step validation: shape first, value second."
+  ],
+  "solution": {
+    "summary": "`parseInt` performs a prefix parse: it consumes as many numeric characters as it can and discards trailing garbage, returning a number even when the string as a whole is invalid.",
+    "approach": [
+      "`parseInt(\"8080abc\", 10)` → 8080, which passes the range check.",
+      "The range check was applied to a number that does not correspond to the full input.",
+      "Validating the SHAPE first (regex) and converting second rejects garbage outright."
+    ],
+    "code": {
+      "language": "javascript",
+      "label": "Corrected implementation",
+      "code": "function isValidPort(input) {\n  return /^\\d+$/.test(input) && Number(input) >= 0 && Number(input) <= 65535;\n}"
+    },
+    "commonMistakes": [
+      "Fixing with `String(port) === input` — it fails for \"0080\" and similar forms.",
+      "Using `Number()` alone: it returns NaN for garbage (fine) but also accepts hex \"0x1F\" and whitespace-padded strings."
+    ]
+  },
+  "learningObjectives": [
+    "Understand prefix parsing behaviour",
+    "Validate input shape before converting"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-25",
+    "dq-2026-11-12",
+    "dq-2026-11-16"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "debug.parseint-garbage",
+  "generatorVersion": "1.0.0",
+  "seed": "4441c38e0aa51d5c1b3a9c395712d2b2e786e59a74cbc038673e899304d54109",
+  "paramsSignature": "v1",
+  "contentHash": "23fe3fe67bcb97c0dc7cfbdfbce4ff98d9c8ecae76d0ea4dedc68782feed8c59",
+  "createdAt": "2026-12-05T01:23:14.709Z",
+  "updatedAt": "2026-12-05T01:23:14.709Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-05T01:23:14.709Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

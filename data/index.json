@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-03T19:55:51.566Z",
+  "generatedAt": "2026-12-05T01:23:14.712Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1674,6 +1674,32 @@
       "fpc": "bf0fedc9e35bc2a8",
       "fpt": "c45ec56198dbfee0",
       "fpp": "4640fdc2018deffe"
+    },
+    {
+      "id": "dq-2026-12-05",
+      "date": "2026-12-05",
+      "sequenceNumber": 66,
+      "slug": "2026-12-05-the-lenient-port-number",
+      "title": "The Lenient Port Number",
+      "shortTitle": "The Lenient Port Number",
+      "description": "A port validator accepts \"8080abc\" as a valid port.",
+      "category": "debugging",
+      "challengeType": "debugging",
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "estimatedMinutes": 10,
+      "concepts": [
+        "parseInt semantics",
+        "input validation"
+      ],
+      "tags": [
+        "javascript",
+        "parsing"
+      ],
+      "contentHash": "23fe3fe67bcb97c0dc7cfbdfbce4ff98d9c8ecae76d0ea4dedc68782feed8c59",
+      "fpc": "23fe3fe67bcb97c0",
+      "fpt": "3e92827aa554b148",
+      "fpp": "9498cd4c0ced961d"
     }
   ]
 }
