@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-06",
+  "date": "2026-12-06",
+  "sequenceNumber": 67,
+  "slug": "2026-12-06-the-round-trip-budget",
+  "title": "The Round-Trip Budget",
+  "shortTitle": "The Round-Trip Budget",
+  "subtitle": "Why connection reuse dominates performance.",
+  "description": "Count the round trips behind a page load and make them cheap.",
+  "category": "networking",
+  "subcategories": [
+    "latency"
+  ],
+  "challengeType": "performance",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "latency",
+    "connection reuse"
+  ],
+  "tags": [
+    "latency",
+    "performance"
+  ],
+  "skills": [
+    "RTT arithmetic"
+  ],
+  "prompt": "A client with 50 ms RTT opens a fresh connection to an HTTPS API. Count the round trips needed before the first byte of request payload can be sent (TCP handshake, TLS 1.3, request/response), then explain how keep-alive, connection pooling and HTTP/2 multiplexing change the math.\n\nA strong answer addresses:\n- Enumerate the round trips for a cold connection.\n- Contrast with a warm, reused connection.\n- Explain what multiplexing removes (and what it does not).",
+  "instructions": [
+    "Answer in your own words, then compare with the solution."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "Three phases: transport setup, security setup, exchange.",
+    "What does a reused connection skip entirely?"
+  ],
+  "solution": {
+    "summary": "Cold: TCP SYN/ACK = 1 RTT, TLS 1.3 = 1 RTT, then request/response = 1 RTT → ~3 RTT = ~150 ms before payload arrives (plus server time). Warm reuse skips the first two. Pooling amortizes setup across requests; HTTP/2 lets one connection carry concurrent streams, but head-of-line blocking moves to the TCP layer until QUIC/HTTP-3.",
+    "reasoning": [
+      "RTT arithmetic: every round trip costs the speed of light plus queueing — you cannot make them free, only fewer.",
+      "TLS 1.3’s one-RTT handshake and 0-RTT resumption cut the cold path.",
+      "H/2 multiplexing removes the browser’s per-host connection cap problem, not the per-stream head-of-line issue."
+    ],
+    "commonMistakes": [
+      "Forgetting that DNS adds latency before the first SYN.",
+      "Assuming HTTP/2 eliminates latency — it eliminates queueing-for-connections, not RTTs."
+    ]
+  },
+  "learningObjectives": [
+    "Count round trips per protocol phase",
+    "Justify keep-alive and pooling"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-02",
+    "dq-2026-12-04"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "net.latency-budget",
+  "generatorVersion": "1.0.0",
+  "seed": "e995d3ec6561ce2473eefe6eaa96703d8146f14c120ef1aae110e65715d9eff8",
+  "paramsSignature": "v1",
+  "contentHash": "a2ed3418a177e7376c37451ec8faf24cc98a95275daa94820db2b7a7adae681a",
+  "createdAt": "2026-12-06T00:34:37.858Z",
+  "updatedAt": "2026-12-06T00:34:37.858Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-06T00:34:37.858Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

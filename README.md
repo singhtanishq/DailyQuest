@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#066 — The Lenient Port Number](https://singhtanishq.github.io/DailyQuest/quest/2026-12-05-the-lenient-port-number)
-> December 5, 2026 · `debugging` · `easy` · 10 min
+> **Today’s quest:** [#067 — The Round-Trip Budget](https://singhtanishq.github.io/DailyQuest/quest/2026-12-06-the-round-trip-budget)
+> December 6, 2026 · `networking` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

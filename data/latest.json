@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-05T01:23:14.712Z",
+  "generatedAt": "2026-12-06T00:34:37.861Z",
   "quest": {
-    "id": "dq-2026-12-05",
-    "date": "2026-12-05",
-    "sequenceNumber": 66,
-    "slug": "2026-12-05-the-lenient-port-number",
-    "title": "The Lenient Port Number",
-    "shortTitle": "The Lenient Port Number",
-    "description": "A port validator accepts \"8080abc\" as a valid port.",
-    "category": "debugging",
-    "challengeType": "debugging",
-    "difficulty": "easy",
-    "difficultyScore": 2,
-    "estimatedMinutes": 10,
+    "id": "dq-2026-12-06",
+    "date": "2026-12-06",
+    "sequenceNumber": 67,
+    "slug": "2026-12-06-the-round-trip-budget",
+    "title": "The Round-Trip Budget",
+    "shortTitle": "The Round-Trip Budget",
+    "description": "Count the round trips behind a page load and make them cheap.",
+    "category": "networking",
+    "challengeType": "performance",
+    "difficulty": "intermediate",
+    "difficultyScore": 3,
+    "estimatedMinutes": 15,
     "concepts": [
-      "parseInt semantics",
-      "input validation"
+      "latency",
+      "connection reuse"
     ],
     "tags": [
-      "javascript",
-      "parsing"
+      "latency",
+      "performance"
     ],
-    "contentHash": "23fe3fe67bcb97c0dc7cfbdfbce4ff98d9c8ecae76d0ea4dedc68782feed8c59",
-    "fpc": "23fe3fe67bcb97c0",
-    "fpt": "3e92827aa554b148",
-    "fpp": "9498cd4c0ced961d"
+    "contentHash": "a2ed3418a177e7376c37451ec8faf24cc98a95275daa94820db2b7a7adae681a",
+    "fpc": "a2ed3418a177e737",
+    "fpt": "2c2d7eb746f09134",
+    "fpp": "7152223f8b0ea666"
   }
 }

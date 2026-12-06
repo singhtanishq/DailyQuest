@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-05T01:23:14.712Z",
+  "generatedAt": "2026-12-06T00:34:37.861Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1700,6 +1700,32 @@
       "fpc": "23fe3fe67bcb97c0",
       "fpt": "3e92827aa554b148",
       "fpp": "9498cd4c0ced961d"
+    },
+    {
+      "id": "dq-2026-12-06",
+      "date": "2026-12-06",
+      "sequenceNumber": 67,
+      "slug": "2026-12-06-the-round-trip-budget",
+      "title": "The Round-Trip Budget",
+      "shortTitle": "The Round-Trip Budget",
+      "description": "Count the round trips behind a page load and make them cheap.",
+      "category": "networking",
+      "challengeType": "performance",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 15,
+      "concepts": [
+        "latency",
+        "connection reuse"
+      ],
+      "tags": [
+        "latency",
+        "performance"
+      ],
+      "contentHash": "a2ed3418a177e7376c37451ec8faf24cc98a95275daa94820db2b7a7adae681a",
+      "fpc": "a2ed3418a177e737",
+      "fpt": "2c2d7eb746f09134",
+      "fpp": "7152223f8b0ea666"
     }
   ]
 }
