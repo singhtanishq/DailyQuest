@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-06T00:34:37.861Z",
+  "generatedAt": "2026-12-07T00:40:12.159Z",
   "categories": [
     {
       "id": "coding",
@@ -209,10 +209,10 @@
       "description": "Closures, coercion, the event loop, prototypes and array semantics. JavaScript quests target the parts of the language that genuinely surprise working developers.",
       "icon": "braces",
       "group": "Languages & Frameworks",
-      "questCount": 5,
+      "questCount": 6,
       "difficultyDistribution": {
         "easy": 3,
-        "intermediate": 1,
+        "intermediate": 2,
         "hard": 1
       },
       "skills": [
@@ -220,7 +220,8 @@
         "Mutator vs accessor methods",
         "TDZ reasoning",
         "Promise state machine",
-        "Event loop mastery"
+        "Event loop mastery",
+        "Binding rules"
       ],
       "topTags": [
         "javascript",
@@ -230,7 +231,7 @@
         "performance",
         "scoping"
       ],
-      "latestQuestDate": "2026-11-29"
+      "latestQuestDate": "2026-12-07"
     },
     {
       "id": "typescript",

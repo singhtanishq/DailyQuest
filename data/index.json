@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-06T00:34:37.861Z",
+  "generatedAt": "2026-12-07T00:40:12.159Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1726,6 +1726,31 @@
       "fpc": "a2ed3418a177e737",
       "fpt": "2c2d7eb746f09134",
       "fpp": "7152223f8b0ea666"
+    },
+    {
+      "id": "dq-2026-12-07",
+      "date": "2026-12-07",
+      "sequenceNumber": 68,
+      "slug": "2026-12-07-the-four-faces-of-this",
+      "title": "The Four Faces of this",
+      "shortTitle": "The Four Faces of this",
+      "description": "Lay out the complete `this` decision procedure for regular functions and arrow functions.",
+      "category": "javascript",
+      "challengeType": "reasoning",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 18,
+      "concepts": [
+        "this binding"
+      ],
+      "tags": [
+        "javascript",
+        "this"
+      ],
+      "contentHash": "78371c0fc6b66d9e78c3679cad08edeeb06a1b6056e6f5253d17f39e5b45fad7",
+      "fpc": "78371c0fc6b66d9e",
+      "fpt": "fea45168d76834a5",
+      "fpp": "52af08b572fb3707"
     }
   ]
 }

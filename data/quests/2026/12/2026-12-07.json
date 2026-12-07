@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-07",
+  "date": "2026-12-07",
+  "sequenceNumber": 68,
+  "slug": "2026-12-07-the-four-faces-of-this",
+  "title": "The Four Faces of this",
+  "shortTitle": "The Four Faces of this",
+  "subtitle": "Default, implicit, explicit, new.",
+  "description": "Lay out the complete `this` decision procedure for regular functions and arrow functions.",
+  "category": "javascript",
+  "subcategories": [
+    "objects"
+  ],
+  "challengeType": "reasoning",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 18,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "this binding"
+  ],
+  "tags": [
+    "javascript",
+    "this"
+  ],
+  "skills": [
+    "Binding rules"
+  ],
+  "prompt": "State the four binding rules for regular functions in priority order, explain how arrow functions differ, and predict `this` in a method extracted into a callback.\n\nA strong answer addresses:\n- Order the rules: new > explicit (bind/call/apply) > implicit (receiver) > default.\n- Explain arrow-function lexical this and its immunity to bind/call.\n- Apply the rules to the classic extracted-method bug.",
+  "instructions": [
+    "Answer in your own words, then compare with the solution."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "Who CALLS the function is the question — arrow functions are the exception.",
+    "Sort the rules by precedence before applying them."
+  ],
+  "solution": {
+    "summary": "For a regular function call, `this` is decided by: (1) new — the freshly created object; (2) explicit binding via call/apply/bind; (3) implicit binding — the receiver left of the dot; (4) default — globalThis, or undefined in strict mode. Arrow functions skip all four and capture `this` lexically from their enclosing scope.",
+    "reasoning": [
+      "Priority matters: `new` beats bind; bind beats the receiver.",
+      "Arrow functions cannot be re-bound — calling .bind/.call on them changes nothing for `this`.",
+      "Extracting `const m = obj.method; m()` drops the receiver → default binding → undefined under strict mode.",
+      "The fixes: bind once, wrap in an arrow, or use a class field arrow method."
+    ],
+    "commonMistakes": [
+      "Believing `this` is fixed at function definition for regular functions.",
+      "Using an arrow function as an object method and losing the receiver entirely."
+    ]
+  },
+  "learningObjectives": [
+    "Recite the binding precedence",
+    "Fix extracted-method bugs deliberately"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-14",
+    "dq-2026-11-24",
+    "dq-2026-11-29"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "js.this-four-rules",
+  "generatorVersion": "1.0.0",
+  "seed": "dfca4ce2426a04e5ed67da5a53505173e07b1a5850753f174c48d25da5c426ac",
+  "paramsSignature": "v1",
+  "contentHash": "78371c0fc6b66d9e78c3679cad08edeeb06a1b6056e6f5253d17f39e5b45fad7",
+  "createdAt": "2026-12-07T00:40:12.156Z",
+  "updatedAt": "2026-12-07T00:40:12.156Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-07T00:40:12.156Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

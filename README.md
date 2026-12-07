@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#067 — The Round-Trip Budget](https://singhtanishq.github.io/DailyQuest/quest/2026-12-06-the-round-trip-budget)
-> December 6, 2026 · `networking` · `intermediate` · 15 min
+> **Today’s quest:** [#068 — The Four Faces of this](https://singhtanishq.github.io/DailyQuest/quest/2026-12-07-the-four-faces-of-this)
+> December 7, 2026 · `javascript` · `intermediate` · 18 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---
