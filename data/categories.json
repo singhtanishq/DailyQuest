@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-07T00:40:12.159Z",
+  "generatedAt": "2026-12-08T06:17:00.893Z",
   "categories": [
     {
       "id": "coding",
@@ -71,9 +71,9 @@
       "description": "Classic techniques — searching, two pointers, sliding windows, dynamic programming — applied to concrete problems with clear complexity expectations.",
       "icon": "network",
       "group": "Engineering",
-      "questCount": 6,
+      "questCount": 7,
       "difficultyDistribution": {
-        "easy": 4,
+        "easy": 5,
         "intermediate": 2
       },
       "skills": [
@@ -87,14 +87,14 @@
         "Half-reversal trick"
       ],
       "topTags": [
+        "dp",
         "arrays",
         "complexity",
-        "dp",
+        "counting",
         "greedy",
-        "grids",
-        "intervals"
+        "grids"
       ],
-      "latestQuestDate": "2026-12-01"
+      "latestQuestDate": "2026-12-08"
     },
     {
       "id": "data_structures",

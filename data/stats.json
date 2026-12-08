@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-07T00:40:12.159Z",
-  "totalQuests": 68,
-  "currentSequence": 68,
-  "latestQuestDate": "2026-12-07",
+  "generatedAt": "2026-12-08T06:17:00.893Z",
+  "totalQuests": 69,
+  "currentSequence": 69,
+  "latestQuestDate": "2026-12-08",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -13,7 +13,7 @@
     "coding": 5,
     "performance": 4,
     "react": 2,
-    "algorithms": 6,
+    "algorithms": 7,
     "debugging": 7,
     "architecture": 2,
     "web": 4,
@@ -35,13 +35,13 @@
   "byDifficulty": {
     "intermediate": 34,
     "hard": 11,
-    "easy": 23
+    "easy": 24
   },
   "byType": {
     "sql": 5,
     "reasoning": 12,
     "cybersecurity": 3,
-    "coding": 9,
+    "coding": 10,
     "performance": 6,
     "debugging": 8,
     "architecture": 2,
@@ -59,16 +59,16 @@
   },
   "categoryBreakdown": [
     {
-      "id": "debugging",
-      "label": "Debugging",
+      "id": "algorithms",
+      "label": "Algorithms",
       "count": 7,
       "percent": 10
     },
     {
-      "id": "algorithms",
-      "label": "Algorithms",
-      "count": 6,
-      "percent": 9
+      "id": "debugging",
+      "label": "Debugging",
+      "count": 7,
+      "percent": 10
     },
     {
       "id": "javascript",
@@ -204,11 +204,11 @@
     }
   ],
   "averageEstimatedMinutes": 14.5,
-  "totalEstimatedMinutes": 988,
-  "currentStreak": 68,
-  "longestStreak": 68,
-  "archiveSpanDays": 68,
+  "totalEstimatedMinutes": 998,
+  "currentStreak": 69,
+  "longestStreak": 69,
+  "archiveSpanDays": 69,
   "missedDays": 0,
-  "mostFrequentCategory": "debugging",
+  "mostFrequentCategory": "algorithms",
   "mostFrequentDifficulty": "intermediate"
 }

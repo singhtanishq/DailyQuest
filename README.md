@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#068 — The Four Faces of this](https://singhtanishq.github.io/DailyQuest/quest/2026-12-07-the-four-faces-of-this)
-> December 7, 2026 · `javascript` · `intermediate` · 18 min
+> **Today’s quest:** [#069 — The Staircase Counter](https://singhtanishq.github.io/DailyQuest/quest/2026-12-08-the-staircase-counter)
+> December 8, 2026 · `algorithms` · `easy` · 10 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

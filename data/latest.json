@@ -1,30 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-07T00:40:12.159Z",
+  "generatedAt": "2026-12-08T06:17:00.893Z",
   "quest": {
-    "id": "dq-2026-12-07",
-    "date": "2026-12-07",
-    "sequenceNumber": 68,
-    "slug": "2026-12-07-the-four-faces-of-this",
-    "title": "The Four Faces of this",
-    "shortTitle": "The Four Faces of this",
-    "description": "Lay out the complete `this` decision procedure for regular functions and arrow functions.",
-    "category": "javascript",
-    "challengeType": "reasoning",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 18,
+    "id": "dq-2026-12-08",
+    "date": "2026-12-08",
+    "sequenceNumber": 69,
+    "slug": "2026-12-08-the-staircase-counter",
+    "title": "The Staircase Counter",
+    "shortTitle": "The Staircase Counter",
+    "description": "Count the ways to climb n stairs taking 1 or 2 steps at a time — Fibonacci wearing a staircase costume.",
+    "category": "algorithms",
+    "challengeType": "coding",
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 10,
     "concepts": [
-      "this binding"
+      "dynamic programming",
+      "fibonacci"
     ],
     "tags": [
-      "javascript",
-      "this"
+      "dp",
+      "counting"
     ],
-    "contentHash": "78371c0fc6b66d9e78c3679cad08edeeb06a1b6056e6f5253d17f39e5b45fad7",
-    "fpc": "78371c0fc6b66d9e",
-    "fpt": "fea45168d76834a5",
-    "fpp": "52af08b572fb3707"
+    "contentHash": "f7602341b4b5ab71e3d332a987a69d87b1eb112bbad35c1f0be33282dc8d1d47",
+    "fpc": "f7602341b4b5ab71",
+    "fpt": "c367d8971e769f11",
+    "fpp": "b42de5388b70a812"
   }
 }

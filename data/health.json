@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
   "status": "ok",
-  "latestQuestDate": "2026-12-07",
-  "archiveCount": 68,
+  "latestQuestDate": "2026-12-08",
+  "archiveCount": 69,
   "templateCount": 186,
   "lastGeneration": {
-    "date": "2026-12-07",
-    "questId": "dq-2026-12-07",
-    "at": "2026-12-07T00:40:12.156Z"
+    "date": "2026-12-08",
+    "questId": "dq-2026-12-08",
+    "at": "2026-12-08T06:17:00.889Z"
   }
 }
