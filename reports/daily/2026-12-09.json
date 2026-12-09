@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T03:57:44.207Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-12-09",
+  "sequenceNumber": 70,
+  "title": "The Doubly-Edited Draft",
+  "category": "debugging",
+  "difficulty": "easy",
+  "templateId": "debug.list-aliasing",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from web.layout-thrashing duplicates dq-2026-11-06; rotating"
+  ],
+  "durationMs": 0
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-08T06:17:00.893Z",
+  "generatedAt": "2026-12-09T03:57:44.212Z",
   "categories": [
     {
       "id": "coding",
@@ -40,9 +40,9 @@
       "description": "Realistic broken code with expected versus actual behaviour. Trace the failure, understand the root cause, and compare your fix against the corrected implementation.",
       "icon": "bug",
       "group": "Engineering",
-      "questCount": 7,
+      "questCount": 8,
       "difficultyDistribution": {
-        "easy": 3,
+        "easy": 4,
         "intermediate": 4
       },
       "skills": [
@@ -63,7 +63,7 @@
         "floating-point",
         "parsing"
       ],
-      "latestQuestDate": "2026-12-05"
+      "latestQuestDate": "2026-12-09"
     },
     {
       "id": "algorithms",

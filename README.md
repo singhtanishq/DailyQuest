@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#069 — The Staircase Counter](https://singhtanishq.github.io/DailyQuest/quest/2026-12-08-the-staircase-counter)
-> December 8, 2026 · `algorithms` · `easy` · 10 min
+> **Today’s quest:** [#070 — The Doubly-Edited Draft](https://singhtanishq.github.io/DailyQuest/quest/2026-12-09-the-doubly-edited-draft)
+> December 9, 2026 · `debugging` · `easy` · 10 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

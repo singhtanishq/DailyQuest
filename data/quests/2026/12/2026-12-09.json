@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-09",
+  "date": "2026-12-09",
+  "sequenceNumber": 70,
+  "slug": "2026-12-09-the-doubly-edited-draft",
+  "title": "The Doubly-Edited Draft",
+  "shortTitle": "The Doubly-Edited Draft",
+  "subtitle": "Two names, one list.",
+  "description": "Creating a \"backup\" of a list in Python backs up a reference, not the data.",
+  "category": "debugging",
+  "subcategories": [
+    "python"
+  ],
+  "challengeType": "debugging",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 10,
+  "conceptComplexity": 1,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 2,
+  "concepts": [
+    "references",
+    "aliasing"
+  ],
+  "tags": [
+    "python",
+    "references"
+  ],
+  "skills": [
+    "Reference vs value semantics"
+  ],
+  "prompt": "**Expected behaviour:** `backup` still holds the original two items.\n\n**Actual behaviour:** `backup` prints `[\"intro\", \"body\", \"conclusion\"]` — both names reference the same list.\n\n```python\ndraft = [\"intro\", \"body\"]\nbackup = draft\ndraft.append(\"conclusion\")\n\nprint(backup)  # expected ['intro', 'body']\n```\n\nIdentify the bug, explain why it causes the observed behaviour, and fix it.",
+  "instructions": [
+    "Reproduce the failure mentally or locally.",
+    "Pinpoint the exact line and mechanism of the bug.",
+    "Write the minimal fix that restores the expected behaviour."
+  ],
+  "constraints": [
+    "Do not redesign the function unless the bug requires it."
+  ],
+  "examples": [],
+  "hints": [
+    "What does the assignment operator copy in Python — objects, or references?",
+    "Try `draft is backup` in the broken version."
+  ],
+  "solution": {
+    "summary": "Assignment in Python binds a name to an object; it never copies. `backup = draft` makes both names point at one list, so mutations through either name are visible through both.",
+    "approach": [
+      "Python variables are references to objects on the heap.",
+      "`.copy()`, `list(x)` and slicing produce shallow copies suitable for flat lists.",
+      "Nested structures need `copy.deepcopy` to avoid the same trap one level deeper."
+    ],
+    "code": {
+      "language": "python",
+      "label": "Corrected implementation",
+      "code": "draft = [\"intro\", \"body\"]\nbackup = draft.copy()  # or list(draft), or draft[:]\ndraft.append(\"conclusion\")\n\nprint(backup)  # ['intro', 'body']"
+    },
+    "commonMistakes": [
+      "Using `copy.copy` on nested lists and still sharing inner lists.",
+      "Assuming assignment copies because it looks like `b = a` copying in value languages."
+    ]
+  },
+  "learningObjectives": [
+    "Distinguish binding from copying",
+    "Choose the right copy depth"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-12",
+    "dq-2026-11-16",
+    "dq-2026-12-05"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "debug.list-aliasing",
+  "generatorVersion": "1.0.0",
+  "seed": "2aa82720776d4c5213dc5288be9b8b6e6a281027aa52d4b630e68fadc10ec35d",
+  "paramsSignature": "v1",
+  "contentHash": "6ca0c64ef4243c8a5689c6aee2b98d8e30a3ac3a8155450e6be558fbf6d471bb",
+  "createdAt": "2026-12-09T03:57:44.207Z",
+  "updatedAt": "2026-12-09T03:57:44.207Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-09T03:57:44.207Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

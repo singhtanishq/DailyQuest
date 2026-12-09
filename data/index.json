@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-08T06:17:00.893Z",
+  "generatedAt": "2026-12-09T03:57:44.212Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1777,6 +1777,32 @@
       "fpc": "f7602341b4b5ab71",
       "fpt": "c367d8971e769f11",
       "fpp": "b42de5388b70a812"
+    },
+    {
+      "id": "dq-2026-12-09",
+      "date": "2026-12-09",
+      "sequenceNumber": 70,
+      "slug": "2026-12-09-the-doubly-edited-draft",
+      "title": "The Doubly-Edited Draft",
+      "shortTitle": "The Doubly-Edited Draft",
+      "description": "Creating a \"backup\" of a list in Python backs up a reference, not the data.",
+      "category": "debugging",
+      "challengeType": "debugging",
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "estimatedMinutes": 10,
+      "concepts": [
+        "references",
+        "aliasing"
+      ],
+      "tags": [
+        "python",
+        "references"
+      ],
+      "contentHash": "6ca0c64ef4243c8a5689c6aee2b98d8e30a3ac3a8155450e6be558fbf6d471bb",
+      "fpc": "6ca0c64ef4243c8a",
+      "fpt": "87ac37f0bff23b85",
+      "fpp": "32ed050af4e0b21c"
     }
   ]
 }
