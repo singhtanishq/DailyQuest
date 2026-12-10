@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-09T03:57:44.212Z",
+  "generatedAt": "2026-12-10T07:55:34.811Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1803,6 +1803,32 @@
       "fpc": "6ca0c64ef4243c8a",
       "fpt": "87ac37f0bff23b85",
       "fpp": "32ed050af4e0b21c"
+    },
+    {
+      "id": "dq-2026-12-10",
+      "date": "2026-12-10",
+      "sequenceNumber": 71,
+      "slug": "2026-12-10-the-lookup-ladder",
+      "title": "The Lookup Ladder",
+      "shortTitle": "The Lookup Ladder",
+      "description": "Explain exactly how JavaScript finds a property on an object, and what happens when it reaches the top.",
+      "category": "javascript",
+      "challengeType": "reasoning",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 15,
+      "concepts": [
+        "prototypes",
+        "property lookup"
+      ],
+      "tags": [
+        "javascript",
+        "prototypes"
+      ],
+      "contentHash": "319afa0c8621ced35c27500094ca1e682a2db9f465069d63db53626be243c6dc",
+      "fpc": "319afa0c8621ced3",
+      "fpt": "d9966bb9cd8acab9",
+      "fpp": "01e073dff0d08d3e"
     }
   ]
 }

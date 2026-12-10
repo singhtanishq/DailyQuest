@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-09T03:57:44.212Z",
-  "totalQuests": 70,
-  "currentSequence": 70,
-  "latestQuestDate": "2026-12-09",
+  "generatedAt": "2026-12-10T07:55:34.811Z",
+  "totalQuests": 71,
+  "currentSequence": 71,
+  "latestQuestDate": "2026-12-10",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -21,7 +21,7 @@
     "regex": 2,
     "system_design": 2,
     "git": 2,
-    "javascript": 6,
+    "javascript": 7,
     "linux": 1,
     "security_analysis": 1,
     "networking": 3,
@@ -33,13 +33,13 @@
     "logic": 1
   },
   "byDifficulty": {
-    "intermediate": 34,
+    "intermediate": 35,
     "hard": 11,
     "easy": 25
   },
   "byType": {
     "sql": 5,
-    "reasoning": 12,
+    "reasoning": 13,
     "cybersecurity": 3,
     "coding": 10,
     "performance": 6,
@@ -73,8 +73,8 @@
     {
       "id": "javascript",
       "label": "JavaScript",
-      "count": 6,
-      "percent": 9
+      "count": 7,
+      "percent": 10
     },
     {
       "id": "coding",
@@ -204,10 +204,10 @@
     }
   ],
   "averageEstimatedMinutes": 14.4,
-  "totalEstimatedMinutes": 1008,
-  "currentStreak": 70,
-  "longestStreak": 70,
-  "archiveSpanDays": 70,
+  "totalEstimatedMinutes": 1023,
+  "currentStreak": 71,
+  "longestStreak": 71,
+  "archiveSpanDays": 71,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

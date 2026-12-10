@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-10",
+  "date": "2026-12-10",
+  "sequenceNumber": 71,
+  "slug": "2026-12-10-the-lookup-ladder",
+  "title": "The Lookup Ladder",
+  "shortTitle": "The Lookup Ladder",
+  "subtitle": "Where does JS stop climbing?",
+  "description": "Explain exactly how JavaScript finds a property on an object, and what happens when it reaches the top.",
+  "category": "javascript",
+  "subcategories": [
+    "objects"
+  ],
+  "challengeType": "reasoning",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "prototypes",
+    "property lookup"
+  ],
+  "tags": [
+    "javascript",
+    "prototypes"
+  ],
+  "skills": [
+    "Prototype chain tracing"
+  ],
+  "prompt": "Given `const base = { greet() { return \"hi\"; } }; const obj = Object.create(base); obj.greet()`, trace the full property lookup. What roles do `[[Prototype]]`, `Object.prototype` and `null` play, and how do `__proto__`, `Object.getPrototypeOf` and `Object.create` relate to the chain?\n\nA strong answer addresses:\n- Describe the lookup order step by step.\n- State what the chain terminates at and why.\n- Contrast the prototype chain with class inheritance in other languages.",
+  "instructions": [
+    "Answer in your own words, then compare with the solution."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "Follow the internal link one object at a time.",
+    "Every chain in practice ends at Object.prototype, then null."
+  ],
+  "solution": {
+    "summary": "Lookup starts on the object itself, then follows the internal [[Prototype]] link object by object until the property is found or the chain ends at null. obj has no own greet, base does; obj’s chain is obj → base → Object.prototype → null.",
+    "reasoning": [
+      "Every object carries an internal [[Prototype]] slot; `Object.create(base)` sets obj’s slot to base.",
+      "Own properties are checked first: obj has none called greet.",
+      "The engine follows the chain: base has greet, so it is returned — `this` binds to obj, the receiver of the call.",
+      "If base lacked it, Object.prototype (the root of most chains) would be searched, then null ends the search with undefined.",
+      "Unlike classical inheritance, this is delegation of property access at runtime — the chain can be inspected with Object.getPrototypeOf and is not compiled into a vtable."
+    ],
+    "alternatives": [
+      "Classes are syntax over this machinery: methods live on the constructor’s prototype object, instances delegate to it."
+    ],
+    "commonMistakes": [
+      "Confusing `__proto__` (a getter/setter) with `prototype` (a property of constructor functions).",
+      "Assuming copies are made — delegation shares the function, no copying occurs."
+    ]
+  },
+  "learningObjectives": [
+    "Trace prototype delegation precisely",
+    "Distinguish [[Prototype]] from constructor.prototype"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-24",
+    "dq-2026-11-29",
+    "dq-2026-12-07"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "js.prototype-chain",
+  "generatorVersion": "1.0.0",
+  "seed": "67c7325ce9fac6576c0876f856d8bce457e3663d14bf5e951138e6e142b216a5",
+  "paramsSignature": "v1",
+  "contentHash": "319afa0c8621ced35c27500094ca1e682a2db9f465069d63db53626be243c6dc",
+  "createdAt": "2026-12-10T07:55:34.808Z",
+  "updatedAt": "2026-12-10T07:55:34.808Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-10T07:55:34.808Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}
