@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-11",
+  "date": "2026-12-11",
+  "sequenceNumber": 72,
+  "slug": "2026-12-11-the-missing-dollar",
+  "title": "The Missing Dollar",
+  "shortTitle": "The Missing Dollar",
+  "subtitle": "Adding the wrong things to thirty.",
+  "description": "Resolve the hotel-bill riddle by fixing the ledger.",
+  "category": "logic",
+  "subcategories": [
+    "deduction"
+  ],
+  "challengeType": "logic_puzzle",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 10,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 1,
+  "concepts": [
+    "fallacies",
+    "accounting"
+  ],
+  "tags": [
+    "classic"
+  ],
+  "skills": [
+    "Ledger reasoning"
+  ],
+  "prompt": "Three guests pay $30 for a room. The clerk realizes the price is $25 and sends $5 back via the bellhop, who pockets $2 and returns $1 to each guest. Each guest paid $9 → 3 × 9 = 27, and the bellhop has $2 → 27 + 2 = 29. Where is the missing dollar?\n\n**A.** The puzzle is unsolvable — one dollar genuinely vanishes\n**B.** Nowhere: the $27 already includes the bellhop’s $2 ($25 room + $2 pocketed); adding the $2 again is the fallacy\n**C.** The clerk kept it\n**D.** Rounding error in the guests’ payments",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "The puzzle is unsolvable — one dollar genuinely vanishes",
+    "Nowhere: the $27 already includes the bellhop’s $2 ($25 room + $2 pocketed); adding the $2 again is the fallacy",
+    "The clerk kept it",
+    "Rounding error in the guests’ payments"
+  ],
+  "correctOptionIndex": 1,
+  "examples": [],
+  "hints": [
+    "Write what each actor holds: clerk, bellhop, guests.",
+    "Should the bellhop’s $2 be added to the guests’ spending or subtracted from it?"
+  ],
+  "solution": {
+    "summary": "The correct answer is B — Nowhere: the $27 already includes the bellhop’s $2 ($25 room + $2 pocketed); adding the $2 again is the fallacy",
+    "answer": "Nowhere: the $27 already includes the bellhop’s $2 ($25 room + $2 pocketed); adding the $2 again is the fallacy",
+    "reasoning": [
+      "Guest outflow: 3 × 9 = 27.",
+      "Where the 27 went: 25 to the clerk + 2 to the bellhop.",
+      "The riddle adds the 2 AGAIN to the 27 while forgetting the guests’ $3 refund — a category error, not a math error."
+    ],
+    "whyNot": [
+      "The puzzle is unsolvable — one dollar genuinely vanishes — The ledger balances perfectly once the correct quantities are summed.",
+      "The clerk kept it — The clerk has exactly $25 — consistent with the books.",
+      "Rounding error in the guests’ payments — All amounts are whole dollars; nothing rounds."
+    ]
+  },
+  "learningObjectives": [
+    "Audit riddles with ledgers",
+    "Recognize double-counting fallacies"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-12-02"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "logic.missing-dollar",
+  "generatorVersion": "1.0.0",
+  "seed": "4d199d66cf831748840b01009a60dd166460645fc5c9dc83e818be61fd763850",
+  "paramsSignature": "v1",
+  "contentHash": "6c0349b536742c7323015deeee3812becd6f395a85e172505c665554d8f513ab",
+  "createdAt": "2026-12-11T09:27:39.189Z",
+  "updatedAt": "2026-12-11T09:27:39.189Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-11T09:27:39.189Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

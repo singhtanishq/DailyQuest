@@ -1,31 +1,30 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-10T07:55:34.811Z",
+  "generatedAt": "2026-12-11T09:27:39.193Z",
   "quest": {
-    "id": "dq-2026-12-10",
-    "date": "2026-12-10",
-    "sequenceNumber": 71,
-    "slug": "2026-12-10-the-lookup-ladder",
-    "title": "The Lookup Ladder",
-    "shortTitle": "The Lookup Ladder",
-    "description": "Explain exactly how JavaScript finds a property on an object, and what happens when it reaches the top.",
-    "category": "javascript",
-    "challengeType": "reasoning",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 15,
+    "id": "dq-2026-12-11",
+    "date": "2026-12-11",
+    "sequenceNumber": 72,
+    "slug": "2026-12-11-the-missing-dollar",
+    "title": "The Missing Dollar",
+    "shortTitle": "The Missing Dollar",
+    "description": "Resolve the hotel-bill riddle by fixing the ledger.",
+    "category": "logic",
+    "challengeType": "logic_puzzle",
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 10,
     "concepts": [
-      "prototypes",
-      "property lookup"
+      "fallacies",
+      "accounting"
     ],
     "tags": [
-      "javascript",
-      "prototypes"
+      "classic"
     ],
-    "contentHash": "319afa0c8621ced35c27500094ca1e682a2db9f465069d63db53626be243c6dc",
-    "fpc": "319afa0c8621ced3",
-    "fpt": "d9966bb9cd8acab9",
-    "fpp": "01e073dff0d08d3e"
+    "contentHash": "6c0349b536742c7323015deeee3812becd6f395a85e172505c665554d8f513ab",
+    "fpc": "6c0349b536742c73",
+    "fpt": "2e97bb7d09482f27",
+    "fpp": "49ab3c96e6809192"
   }
 }

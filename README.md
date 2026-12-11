@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#071 — The Lookup Ladder](https://singhtanishq.github.io/DailyQuest/quest/2026-12-10-the-lookup-ladder)
-> December 10, 2026 · `javascript` · `intermediate` · 15 min
+> **Today’s quest:** [#072 — The Missing Dollar](https://singhtanishq.github.io/DailyQuest/quest/2026-12-11-the-missing-dollar)
+> December 11, 2026 · `logic` · `easy` · 10 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---
