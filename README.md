@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#072 — The Missing Dollar](https://singhtanishq.github.io/DailyQuest/quest/2026-12-11-the-missing-dollar)
-> December 11, 2026 · `logic` · `easy` · 10 min
+> **Today’s quest:** [#073 — The Fossil Bug](https://singhtanishq.github.io/DailyQuest/quest/2026-12-12-the-fossil-bug)
+> December 12, 2026 · `output_prediction` · `easy` · 5 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-12",
+  "date": "2026-12-12",
+  "sequenceNumber": 73,
+  "slug": "2026-12-12-the-fossil-bug",
+  "title": "The Fossil Bug",
+  "shortTitle": "The Fossil Bug",
+  "subtitle": "typeof null, frozen in the spec.",
+  "description": "Three type checks, one of which reports a value that no longer makes sense.",
+  "category": "output_prediction",
+  "subcategories": [
+    "types"
+  ],
+  "challengeType": "output_prediction",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 5,
+  "conceptComplexity": 1,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 2,
+  "concepts": [
+    "typeof",
+    "historical bugs"
+  ],
+  "tags": [
+    "javascript",
+    "types"
+  ],
+  "skills": [
+    "Type inspection"
+  ],
+  "prompt": "What does this JavaScript program print to the console?\n\n```javascript\nconsole.log(typeof null);\nconsole.log(typeof []);\nconsole.log(Array.isArray([]));\n```",
+  "instructions": [
+    "Predict the exact console output before revealing the solution."
+  ],
+  "constraints": [],
+  "examples": [],
+  "expectedOutput": "object\nobject\ntrue",
+  "hints": [
+    "One of these results is officially documented as a historical bug.",
+    "How would you reliably distinguish an array from a plain object?"
+  ],
+  "solution": {
+    "summary": "The program prints:\n\n```text\nobject\nobject\ntrue\n```",
+    "reasoning": [
+      "`typeof null` returns \"object\" — a bug from the first JS engine, kept forever for backward compatibility.",
+      "Arrays are objects, so `typeof []` is also \"object\"; typeof cannot distinguish them.",
+      "`Array.isArray` exists precisely because typeof cannot detect arrays."
+    ]
+  },
+  "learningObjectives": [
+    "Know the typeof null quirk",
+    "Use Array.isArray for array detection"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-13",
+    "dq-2026-11-30"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "pred.typeof-quirks",
+  "generatorVersion": "1.0.0",
+  "seed": "9ff780f852fa71a42f6faa8629634007bd88af29d6037d37d9174eea46f626a1",
+  "paramsSignature": "v1",
+  "contentHash": "8cdbba04ff124bace5602cf9e08a811f0c1b244f1f6a531cd150bf2adb86d987",
+  "createdAt": "2026-12-12T09:56:17.994Z",
+  "updatedAt": "2026-12-12T09:56:17.994Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-12T09:56:17.994Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced",
+      "verification-javascript"
+    ]
+  }
+}

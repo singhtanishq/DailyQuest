@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-11T09:27:39.193Z",
-  "totalQuests": 72,
-  "currentSequence": 72,
-  "latestQuestDate": "2026-12-11",
+  "generatedAt": "2026-12-12T09:56:17.999Z",
+  "totalQuests": 73,
+  "currentSequence": 73,
+  "latestQuestDate": "2026-12-12",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -28,14 +28,14 @@
     "code_review": 2,
     "databases": 1,
     "general_tech": 1,
-    "output_prediction": 2,
+    "output_prediction": 3,
     "apis": 2,
     "logic": 2
   },
   "byDifficulty": {
     "intermediate": 35,
     "hard": 11,
-    "easy": 26
+    "easy": 27
   },
   "byType": {
     "sql": 5,
@@ -45,7 +45,7 @@
     "performance": 6,
     "debugging": 9,
     "architecture": 2,
-    "output_prediction": 6,
+    "output_prediction": 7,
     "regex": 2,
     "system_design": 2,
     "git": 2,
@@ -92,23 +92,29 @@
       "id": "performance",
       "label": "Performance",
       "count": 4,
-      "percent": 6
+      "percent": 5
     },
     {
       "id": "python",
       "label": "Python",
       "count": 4,
-      "percent": 6
+      "percent": 5
     },
     {
       "id": "web",
       "label": "Web Platform",
       "count": 4,
-      "percent": 6
+      "percent": 5
     },
     {
       "id": "networking",
       "label": "Networking",
+      "count": 3,
+      "percent": 4
+    },
+    {
+      "id": "output_prediction",
+      "label": "Output Prediction",
       "count": 3,
       "percent": 4
     },
@@ -145,12 +151,6 @@
     {
       "id": "logic",
       "label": "Logic",
-      "count": 2,
-      "percent": 3
-    },
-    {
-      "id": "output_prediction",
-      "label": "Output Prediction",
       "count": 2,
       "percent": 3
     },
@@ -203,11 +203,11 @@
       "percent": 1
     }
   ],
-  "averageEstimatedMinutes": 14.3,
-  "totalEstimatedMinutes": 1033,
-  "currentStreak": 72,
-  "longestStreak": 72,
-  "archiveSpanDays": 72,
+  "averageEstimatedMinutes": 14.2,
+  "totalEstimatedMinutes": 1038,
+  "currentStreak": 73,
+  "longestStreak": 73,
+  "archiveSpanDays": 73,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

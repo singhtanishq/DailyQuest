@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-11T09:27:39.193Z",
+  "generatedAt": "2026-12-12T09:56:17.999Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1854,6 +1854,32 @@
       "fpc": "6c0349b536742c73",
       "fpt": "2e97bb7d09482f27",
       "fpp": "49ab3c96e6809192"
+    },
+    {
+      "id": "dq-2026-12-12",
+      "date": "2026-12-12",
+      "sequenceNumber": 73,
+      "slug": "2026-12-12-the-fossil-bug",
+      "title": "The Fossil Bug",
+      "shortTitle": "The Fossil Bug",
+      "description": "Three type checks, one of which reports a value that no longer makes sense.",
+      "category": "output_prediction",
+      "challengeType": "output_prediction",
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "estimatedMinutes": 5,
+      "concepts": [
+        "typeof",
+        "historical bugs"
+      ],
+      "tags": [
+        "javascript",
+        "types"
+      ],
+      "contentHash": "8cdbba04ff124bace5602cf9e08a811f0c1b244f1f6a531cd150bf2adb86d987",
+      "fpc": "8cdbba04ff124bac",
+      "fpt": "f970e30f6056c82c",
+      "fpp": "820e039e70590a45"
     }
   ]
 }
