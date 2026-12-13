@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-13",
+  "date": "2026-12-13",
+  "sequenceNumber": 74,
+  "slug": "2026-12-13-the-line-count-that-lies",
+  "title": "The Line Count That Lies",
+  "shortTitle": "The Line Count That Lies",
+  "subtitle": "wc -l counts newlines, not lines.",
+  "description": "A text file, a wc -l, and an off-by-one that surprises almost everyone.",
+  "category": "linux",
+  "subcategories": [
+    "text-processing"
+  ],
+  "challengeType": "linux",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 12,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "wc",
+    "text processing"
+  ],
+  "tags": [
+    "pipes",
+    "text"
+  ],
+  "skills": [
+    "Coreutils precision"
+  ],
+  "prompt": "You are in a directory containing these files:\n\n- `notes.txt`\n\nThe file notes.txt visibly contains four lines. What does the command print, and why?\n\n```bash\ncat notes.txt | wc -l\n```",
+  "instructions": [
+    "Predict the exact output of the command."
+  ],
+  "constraints": [],
+  "examples": [],
+  "expectedOutput": "3",
+  "hints": [
+    "What byte does wc -l actually count?",
+    "Does the file end with a newline character?"
+  ],
+  "solution": {
+    "summary": "The command prints:\n\n```text\n3\n```",
+    "reasoning": [
+      "wc -l counts NEWLINE CHARACTERS, not visual lines.",
+      "The fixture’s last line (\"delta\") has no trailing newline, so only 3 newline characters exist.",
+      "The fix is upstream: ensure files end with a newline (editors and linters enforce this for exactly this reason), or count with awk \"END{NR}\" which counts records."
+    ],
+    "commonMistakes": [
+      "Counting the lines in your editor and expecting wc to agree.",
+      "Blaming cat or the pipe — the counting rule belongs to wc alone."
+    ]
+  },
+  "learningObjectives": [
+    "Know wc -l’s precise semantics",
+    "Trace text-processing output to bytes"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-29"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "linux.wc-newline-truth",
+  "generatorVersion": "1.0.0",
+  "seed": "da029b0ab024160689681ef1e347f92e14e5161c41e1e67f722c53422fe0a717",
+  "paramsSignature": "v1",
+  "contentHash": "e618693533a51cd41992c55f9b2e5562a7301d6c133b759e03dbfb787eac9682",
+  "createdAt": "2026-12-13T07:45:34.393Z",
+  "updatedAt": "2026-12-13T07:45:34.393Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-13T07:45:34.393Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced",
+      "verification-shell"
+    ]
+  }
+}

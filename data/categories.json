@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-12T09:56:17.999Z",
+  "generatedAt": "2026-12-13T07:45:34.403Z",
   "categories": [
     {
       "id": "coding",
@@ -392,18 +392,20 @@
       "description": "grep, find, sed, pipes, permissions and process management. Some Linux quests are verified by executing the actual commands against a fixture in a sandbox.",
       "icon": "square-terminal",
       "group": "Systems & Tooling",
-      "questCount": 1,
+      "questCount": 2,
       "difficultyDistribution": {
-        "easy": 1
+        "easy": 1,
+        "intermediate": 1
       },
       "skills": [
-        "Pipeline composition"
+        "Pipeline composition",
+        "Coreutils precision"
       ],
       "topTags": [
         "pipes",
         "text"
       ],
-      "latestQuestDate": "2026-10-29"
+      "latestQuestDate": "2026-12-13"
     },
     {
       "id": "git",

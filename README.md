@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#073 — The Fossil Bug](https://singhtanishq.github.io/DailyQuest/quest/2026-12-12-the-fossil-bug)
-> December 12, 2026 · `output_prediction` · `easy` · 5 min
+> **Today’s quest:** [#074 — The Line Count That Lies](https://singhtanishq.github.io/DailyQuest/quest/2026-12-13-the-line-count-that-lies)
+> December 13, 2026 · `linux` · `intermediate` · 12 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-12T09:56:17.999Z",
+  "generatedAt": "2026-12-13T07:45:34.403Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1880,6 +1880,32 @@
       "fpc": "8cdbba04ff124bac",
       "fpt": "f970e30f6056c82c",
       "fpp": "820e039e70590a45"
+    },
+    {
+      "id": "dq-2026-12-13",
+      "date": "2026-12-13",
+      "sequenceNumber": 74,
+      "slug": "2026-12-13-the-line-count-that-lies",
+      "title": "The Line Count That Lies",
+      "shortTitle": "The Line Count That Lies",
+      "description": "A text file, a wc -l, and an off-by-one that surprises almost everyone.",
+      "category": "linux",
+      "challengeType": "linux",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 12,
+      "concepts": [
+        "wc",
+        "text processing"
+      ],
+      "tags": [
+        "pipes",
+        "text"
+      ],
+      "contentHash": "e618693533a51cd41992c55f9b2e5562a7301d6c133b759e03dbfb787eac9682",
+      "fpc": "e618693533a51cd4",
+      "fpt": "6118161ddb16d86f",
+      "fpp": "5c5b299976ebaaee"
     }
   ]
 }

@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-12T09:56:17.999Z",
+  "generatedAt": "2026-12-13T07:45:34.403Z",
   "quest": {
-    "id": "dq-2026-12-12",
-    "date": "2026-12-12",
-    "sequenceNumber": 73,
-    "slug": "2026-12-12-the-fossil-bug",
-    "title": "The Fossil Bug",
-    "shortTitle": "The Fossil Bug",
-    "description": "Three type checks, one of which reports a value that no longer makes sense.",
-    "category": "output_prediction",
-    "challengeType": "output_prediction",
-    "difficulty": "easy",
-    "difficultyScore": 2,
-    "estimatedMinutes": 5,
+    "id": "dq-2026-12-13",
+    "date": "2026-12-13",
+    "sequenceNumber": 74,
+    "slug": "2026-12-13-the-line-count-that-lies",
+    "title": "The Line Count That Lies",
+    "shortTitle": "The Line Count That Lies",
+    "description": "A text file, a wc -l, and an off-by-one that surprises almost everyone.",
+    "category": "linux",
+    "challengeType": "linux",
+    "difficulty": "intermediate",
+    "difficultyScore": 3,
+    "estimatedMinutes": 12,
     "concepts": [
-      "typeof",
-      "historical bugs"
+      "wc",
+      "text processing"
     ],
     "tags": [
-      "javascript",
-      "types"
+      "pipes",
+      "text"
     ],
-    "contentHash": "8cdbba04ff124bace5602cf9e08a811f0c1b244f1f6a531cd150bf2adb86d987",
-    "fpc": "8cdbba04ff124bac",
-    "fpt": "f970e30f6056c82c",
-    "fpp": "820e039e70590a45"
+    "contentHash": "e618693533a51cd41992c55f9b2e5562a7301d6c133b759e03dbfb787eac9682",
+    "fpc": "e618693533a51cd4",
+    "fpt": "6118161ddb16d86f",
+    "fpp": "5c5b299976ebaaee"
   }
 }
