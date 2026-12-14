@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#074 — The Line Count That Lies](https://singhtanishq.github.io/DailyQuest/quest/2026-12-13-the-line-count-that-lies)
-> December 13, 2026 · `linux` · `intermediate` · 12 min
+> **Today’s quest:** [#075 — The Skipping Janitor](https://singhtanishq.github.io/DailyQuest/quest/2026-12-14-the-skipping-janitor)
+> December 14, 2026 · `debugging` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

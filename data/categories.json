@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-13T07:45:34.403Z",
+  "generatedAt": "2026-12-14T08:17:55.133Z",
   "categories": [
     {
       "id": "coding",
@@ -40,10 +40,10 @@
       "description": "Realistic broken code with expected versus actual behaviour. Trace the failure, understand the root cause, and compare your fix against the corrected implementation.",
       "icon": "bug",
       "group": "Engineering",
-      "questCount": 8,
+      "questCount": 9,
       "difficultyDistribution": {
         "easy": 4,
-        "intermediate": 4
+        "intermediate": 5
       },
       "skills": [
         "Boundary analysis",
@@ -57,13 +57,13 @@
       ],
       "topTags": [
         "javascript",
-        "async",
         "arrays",
+        "async",
         "edge-cases",
         "floating-point",
         "parsing"
       ],
-      "latestQuestDate": "2026-12-09"
+      "latestQuestDate": "2026-12-14"
     },
     {
       "id": "algorithms",

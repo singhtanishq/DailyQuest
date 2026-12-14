@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-13T07:45:34.403Z",
+  "generatedAt": "2026-12-14T08:17:55.133Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1906,6 +1906,32 @@
       "fpc": "e618693533a51cd4",
       "fpt": "6118161ddb16d86f",
       "fpp": "5c5b299976ebaaee"
+    },
+    {
+      "id": "dq-2026-12-14",
+      "date": "2026-12-14",
+      "sequenceNumber": 75,
+      "slug": "2026-12-14-the-skipping-janitor",
+      "title": "The Skipping Janitor",
+      "shortTitle": "The Skipping Janitor",
+      "description": "A cleanup loop that splices as it goes skips the element right after each removal.",
+      "category": "debugging",
+      "challengeType": "debugging",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 15,
+      "concepts": [
+        "mutation during iteration",
+        "array methods"
+      ],
+      "tags": [
+        "javascript",
+        "arrays"
+      ],
+      "contentHash": "a4765ed724d7247495fe892eb593ebce7e85b642f144ad6e0108bf79b23a6516",
+      "fpc": "a4765ed724d72474",
+      "fpt": "330c8e1aa714d927",
+      "fpp": "b44eec35348d55e7"
     }
   ]
 }

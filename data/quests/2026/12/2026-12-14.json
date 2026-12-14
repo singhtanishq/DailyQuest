@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-14",
+  "date": "2026-12-14",
+  "sequenceNumber": 75,
+  "slug": "2026-12-14-the-skipping-janitor",
+  "title": "The Skipping Janitor",
+  "shortTitle": "The Skipping Janitor",
+  "subtitle": "Remove elements while walking the list, miss half of them.",
+  "description": "A cleanup loop that splices as it goes skips the element right after each removal.",
+  "category": "debugging",
+  "subcategories": [
+    "javascript"
+  ],
+  "challengeType": "debugging",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "mutation during iteration",
+    "array methods"
+  ],
+  "tags": [
+    "javascript",
+    "arrays"
+  ],
+  "skills": [
+    "Safe removal patterns"
+  ],
+  "prompt": "**Expected behaviour:** All three \"junk\" entries are removed: `[\"a\", \"b\", \"c\"]`.\n\n**Actual behaviour:** One \"junk\" survives — `[\"a\", \"junk\", \"b\", \"c\"]` — because forEach visits indexes 0,1,2,… while the array shrinks underneath it.\n\n```javascript\nconst queue = [\"a\", \"junk\", \"junk\", \"b\", \"junk\", \"c\"];\nqueue.forEach((item, index) => {\n  if (item === \"junk\") queue.splice(index, 1);\n});\nconsole.log(queue); // expected [\"a\", \"b\", \"c\"]\n```\n\nIdentify the bug, explain why it causes the observed behaviour, and fix it.",
+  "instructions": [
+    "Reproduce the failure mentally or locally.",
+    "Pinpoint the exact line and mechanism of the bug.",
+    "Write the minimal fix that restores the expected behaviour."
+  ],
+  "constraints": [
+    "Do not redesign the function unless the bug requires it."
+  ],
+  "examples": [],
+  "hints": [
+    "After a removal, which element falls into the current index?",
+    "Which array method is designed exactly for \"keep some, drop some\"?"
+  ],
+  "solution": {
+    "summary": "Removing an element shifts every later element down one index, but `forEach` keeps incrementing its internal index. The element that slid into the removed slot is never visited.",
+    "approach": [
+      "splice(i, 1) moves element i+1 into position i.",
+      "forEach’s next iteration looks at i+1 — skipping the element that just moved into i.",
+      "`filter` builds the result without touching the source, which is the idiomatic fix."
+    ],
+    "code": {
+      "language": "javascript",
+      "label": "Corrected implementation",
+      "code": "const queue = [\"a\", \"junk\", \"junk\", \"b\", \"junk\", \"c\"];\nconst kept = queue.filter((item) => item !== \"junk\");\nconsole.log(kept); // [\"a\", \"b\", \"c\"]"
+    },
+    "commonMistakes": [
+      "Iterating backwards with a for-loop also works, but `filter` states the intent directly.",
+      "Deleting during iteration of ANY live collection (DOM nodes included) hits the same shift problem."
+    ]
+  },
+  "learningObjectives": [
+    "Diagnose mutation-during-iteration bugs",
+    "Prefer `filter` for removals"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-16",
+    "dq-2026-12-05",
+    "dq-2026-12-09"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "debug.splice-while-iterating",
+  "generatorVersion": "1.0.0",
+  "seed": "ce5fc7e2f9f31b8f591e94e0f7162af7d8103bd06a59cf1641cf671bad1935a3",
+  "paramsSignature": "v1",
+  "contentHash": "a4765ed724d7247495fe892eb593ebce7e85b642f144ad6e0108bf79b23a6516",
+  "createdAt": "2026-12-14T08:17:55.130Z",
+  "updatedAt": "2026-12-14T08:17:55.130Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-14T08:17:55.130Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

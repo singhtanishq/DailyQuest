@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:17:55.130Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-12-14",
+  "sequenceNumber": 75,
+  "title": "The Skipping Janitor",
+  "category": "debugging",
+  "difficulty": "intermediate",
+  "templateId": "debug.splice-while-iterating",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from js.let-tdz duplicates dq-2026-11-14; rotating",
+    "attempt 2: candidate from cr.partial-failure duplicates dq-2026-11-17; rotating",
+    "attempt 3: candidate from web.cors-reality duplicates dq-2026-10-12; rotating"
+  ],
+  "durationMs": 0
+}
