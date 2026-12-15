@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-14T08:17:55.133Z",
+  "generatedAt": "2026-12-15T14:27:04.681Z",
   "quest": {
-    "id": "dq-2026-12-14",
-    "date": "2026-12-14",
-    "sequenceNumber": 75,
-    "slug": "2026-12-14-the-skipping-janitor",
-    "title": "The Skipping Janitor",
-    "shortTitle": "The Skipping Janitor",
-    "description": "A cleanup loop that splices as it goes skips the element right after each removal.",
+    "id": "dq-2026-12-15",
+    "date": "2026-12-15",
+    "sequenceNumber": 76,
+    "slug": "2026-12-15-the-original-order-vanishes",
+    "title": "The Original Order Vanishes",
+    "shortTitle": "The Original Order Vanishes",
+    "description": "Sorting a copy of the leaderboard accidentally sorted the leaderboard itself.",
     "category": "debugging",
     "challengeType": "debugging",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 15,
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 10,
     "concepts": [
-      "mutation during iteration",
+      "mutation vs copy",
       "array methods"
     ],
     "tags": [
       "javascript",
       "arrays"
     ],
-    "contentHash": "a4765ed724d7247495fe892eb593ebce7e85b642f144ad6e0108bf79b23a6516",
-    "fpc": "a4765ed724d72474",
-    "fpt": "330c8e1aa714d927",
-    "fpp": "b44eec35348d55e7"
+    "contentHash": "a562500440019941da618f522e179329a233810739dae305bcbbcf53368855d6",
+    "fpc": "a562500440019941",
+    "fpt": "fbb748506c600b66",
+    "fpp": "2c48aabce6742ef0"
   }
 }

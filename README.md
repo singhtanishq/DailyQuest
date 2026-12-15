@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#075 — The Skipping Janitor](https://singhtanishq.github.io/DailyQuest/quest/2026-12-14-the-skipping-janitor)
-> December 14, 2026 · `debugging` · `intermediate` · 15 min
+> **Today’s quest:** [#076 — The Original Order Vanishes](https://singhtanishq.github.io/DailyQuest/quest/2026-12-15-the-original-order-vanishes)
+> December 15, 2026 · `debugging` · `easy` · 10 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

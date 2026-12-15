@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-15",
+  "date": "2026-12-15",
+  "sequenceNumber": 76,
+  "slug": "2026-12-15-the-original-order-vanishes",
+  "title": "The Original Order Vanishes",
+  "shortTitle": "The Original Order Vanishes",
+  "subtitle": "Sorting for display destroyed the source.",
+  "description": "Sorting a copy of the leaderboard accidentally sorted the leaderboard itself.",
+  "category": "debugging",
+  "subcategories": [
+    "javascript"
+  ],
+  "challengeType": "debugging",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 10,
+  "conceptComplexity": 1,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 2,
+  "concepts": [
+    "mutation vs copy",
+    "array methods"
+  ],
+  "tags": [
+    "javascript",
+    "arrays"
+  ],
+  "skills": [
+    "Distinguishing mutators from non-mutators"
+  ],
+  "prompt": "**Expected behaviour:** The original array stays `[42, 7, 19]` while `display` is sorted.\n\n**Actual behaviour:** Both arrays print `[7, 19, 42]` — `scores` was mutated in place.\n\n```javascript\nconst scores = [42, 7, 19];\nconst display = scores.sort();\nconsole.log(scores);   // expected [42, 7, 19]\nconsole.log(display);  // expected [7, 19, 42]\n```\n\nIdentify the bug, explain why it causes the observed behaviour, and fix it.",
+  "instructions": [
+    "Reproduce the failure mentally or locally.",
+    "Pinpoint the exact line and mechanism of the bug.",
+    "Write the minimal fix that restores the expected behaviour."
+  ],
+  "constraints": [
+    "Do not redesign the function unless the bug requires it."
+  ],
+  "examples": [],
+  "hints": [
+    "Which array methods return new arrays, and which return the same reference?",
+    "Check whether `display === scores` in the broken version."
+  ],
+  "solution": {
+    "summary": "`Array.prototype.sort` sorts in place and returns the same array reference. Assigning its result to `display` creates no copy — both names point at one mutated array.",
+    "approach": [
+      "`.sort()` mutates and returns `this`; `.reverse()` and `.splice()` behave the same way.",
+      "The variable assignment copies the reference, never the contents.",
+      "ES2023 added non-mutating twins: `toSorted`, `toReversed`, `toSpliced`, and `with`."
+    ],
+    "code": {
+      "language": "javascript",
+      "label": "Corrected implementation",
+      "code": "const scores = [42, 7, 19];\nconst display = scores.toSorted();\nconsole.log(scores);   // [42, 7, 19]\nconsole.log(display);  // [7, 19, 42]"
+    },
+    "commonMistakes": [
+      "Assuming the returned value is a new array because it is assigned to a new variable.",
+      "Using `[...scores].sort()` — also correct, and clearer on older runtimes."
+    ]
+  },
+  "learningObjectives": [
+    "Know which array methods mutate",
+    "Choose between spread-copy and `toSorted`"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-12-05",
+    "dq-2026-12-09",
+    "dq-2026-12-14"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "debug.sort-mutates",
+  "generatorVersion": "1.0.0",
+  "seed": "11161f1a666504f05eacdb557eabc72cc86103d38dc93291917da3f7369fa069",
+  "paramsSignature": "v1",
+  "contentHash": "a562500440019941da618f522e179329a233810739dae305bcbbcf53368855d6",
+  "createdAt": "2026-12-15T14:27:04.677Z",
+  "updatedAt": "2026-12-15T14:27:04.677Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-15T14:27:04.677Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}
