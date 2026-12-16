@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-15T14:27:04.681Z",
+  "generatedAt": "2026-12-15T19:52:18.799Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1958,6 +1958,30 @@
       "fpc": "a562500440019941",
       "fpt": "fbb748506c600b66",
       "fpp": "2c48aabce6742ef0"
+    },
+    {
+      "id": "dq-2026-12-16",
+      "date": "2026-12-16",
+      "sequenceNumber": 77,
+      "slug": "2026-12-16-the-coupling-ledger",
+      "title": "The Coupling Ledger",
+      "shortTitle": "The Coupling Ledger",
+      "description": "Choose integration styles by coupling and latency needs.",
+      "category": "architecture",
+      "challengeType": "architecture",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 15,
+      "concepts": [
+        "integration styles"
+      ],
+      "tags": [
+        "integration"
+      ],
+      "contentHash": "01f9a561a121228cd04e8c9ef901b0bc4cfe8fcd4e8dfb7fe9f33600386381ba",
+      "fpc": "01f9a561a121228c",
+      "fpt": "b017bda00fbf08f3",
+      "fpp": "841e762586eee707"
     }
   ]
 }

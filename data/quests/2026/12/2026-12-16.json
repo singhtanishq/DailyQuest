@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-16",
+  "date": "2026-12-16",
+  "sequenceNumber": 77,
+  "slug": "2026-12-16-the-coupling-ledger",
+  "title": "The Coupling Ledger",
+  "shortTitle": "The Coupling Ledger",
+  "subtitle": "Request/response or events — who waits?",
+  "description": "Choose integration styles by coupling and latency needs.",
+  "category": "architecture",
+  "subcategories": [
+    "integration"
+  ],
+  "challengeType": "architecture",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "integration styles"
+  ],
+  "tags": [
+    "integration"
+  ],
+  "skills": [
+    "Coupling analysis"
+  ],
+  "prompt": "Order checkout must (a) charge the card and return success/failure to the customer, and (b) update the recommendations service. Which integration pairing is right?\n\n**A.** Both asynchronous: queues solve everything\n**B.** (a) asynchronous with eventual confirmation; (b) synchronous polling\n**C.** Both synchronous: consistency demands it\n**D.** (a) synchronous request/response — the customer waits on the outcome; (b) asynchronous event — recommendations must not block checkout",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "Both asynchronous: queues solve everything",
+    "(a) asynchronous with eventual confirmation; (b) synchronous polling",
+    "Both synchronous: consistency demands it",
+    "(a) synchronous request/response — the customer waits on the outcome; (b) asynchronous event — recommendations must not block checkout"
+  ],
+  "correctOptionIndex": 3,
+  "examples": [],
+  "hints": [
+    "Which of the two operations produces data the customer sees?",
+    "What happens to checkout when recommendations has a bad deploy?"
+  ],
+  "solution": {
+    "summary": "The correct answer is D — (a) synchronous request/response — the customer waits on the outcome; (b) asynchronous event — recommendations must not block checkout",
+    "answer": "(a) synchronous request/response — the customer waits on the outcome; (b) asynchronous event — recommendations must not block checkout",
+    "reasoning": [
+      "Decision rule: does the caller need the answer NOW? Yes → sync. No → async event.",
+      "Events trade immediate consistency for resilience; that trade is correct exactly when the caller does not consume the result.",
+      "Eventual consistency must be visible and bounded — document propagation expectations."
+    ],
+    "whyNot": [
+      "Both asynchronous: queues solve everything — Queues cannot return the payment result the customer is staring at.",
+      "(a) asynchronous with eventual confirmation; (b) synchronous polling — Payments need a definitive answer in the request path; polling the recommendations service inverts the dependency.",
+      "Both synchronous: consistency demands it — Synchronous (b) couples checkout’s latency and availability to a non-critical service — a classic outage amplifier."
+    ]
+  },
+  "learningObjectives": [
+    "Apply the sync/async decision rule",
+    "Protect critical paths from optional dependencies"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-11",
+    "dq-2026-11-21"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "arch.sync-vs-async-integration",
+  "generatorVersion": "1.0.0",
+  "seed": "f296a8d403aeba409b73f12bb6f4393f0a7f36784b49f562127c9d2ab0eca838",
+  "paramsSignature": "v1",
+  "contentHash": "01f9a561a121228cd04e8c9ef901b0bc4cfe8fcd4e8dfb7fe9f33600386381ba",
+  "createdAt": "2026-12-15T19:52:18.795Z",
+  "updatedAt": "2026-12-15T19:52:18.795Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-15T19:52:18.795Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

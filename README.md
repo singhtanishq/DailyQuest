@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#076 — The Original Order Vanishes](https://singhtanishq.github.io/DailyQuest/quest/2026-12-15-the-original-order-vanishes)
-> December 15, 2026 · `debugging` · `easy` · 10 min
+> **Today’s quest:** [#077 — The Coupling Ledger](https://singhtanishq.github.io/DailyQuest/quest/2026-12-16-the-coupling-ledger)
+> December 16, 2026 · `architecture` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---
