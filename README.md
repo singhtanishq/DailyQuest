@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#077 — The Coupling Ledger](https://singhtanishq.github.io/DailyQuest/quest/2026-12-16-the-coupling-ledger)
-> December 16, 2026 · `architecture` · `intermediate` · 15 min
+> **Today’s quest:** [#078 — The Vanishing Number](https://singhtanishq.github.io/DailyQuest/quest/2026-12-17-the-vanishing-number)
+> December 17, 2026 · `coding` · `easy` · 10 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

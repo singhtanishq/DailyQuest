@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T00:37:36.708Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-12-17",
+  "sequenceNumber": 78,
+  "title": "The Vanishing Number",
+  "category": "coding",
+  "difficulty": "easy",
+  "templateId": "coding.vanishing-number",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from git.cherry-pick duplicates dq-2026-11-10; rotating",
+    "attempt 2: candidate from cr.hardcoded-secret duplicates dq-2026-11-03; rotating"
+  ],
+  "durationMs": 0
+}

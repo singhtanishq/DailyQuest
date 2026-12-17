@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-15T19:52:18.799Z",
+  "generatedAt": "2026-12-17T00:37:36.778Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -1982,6 +1982,32 @@
       "fpc": "01f9a561a121228c",
       "fpt": "b017bda00fbf08f3",
       "fpp": "841e762586eee707"
+    },
+    {
+      "id": "dq-2026-12-17",
+      "date": "2026-12-17",
+      "sequenceNumber": 78,
+      "slug": "2026-12-17-the-vanishing-number",
+      "title": "The Vanishing Number",
+      "shortTitle": "The Vanishing Number",
+      "description": "Given every number from 0 to n except one, find the missing one — in one pass, without sorting.",
+      "category": "coding",
+      "challengeType": "coding",
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "estimatedMinutes": 10,
+      "concepts": [
+        "arithmetic series",
+        "overflow thinking"
+      ],
+      "tags": [
+        "math",
+        "arrays"
+      ],
+      "contentHash": "4ff8aa9f1feb372325cc1ff43964b379cfe3227a9085d0b8d9d9871996c95744",
+      "fpc": "4ff8aa9f1feb3723",
+      "fpt": "52b2d47d9b63725f",
+      "fpp": "13bf4882c5407e08"
     }
   ]
 }

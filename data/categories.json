@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-15T19:52:18.799Z",
+  "generatedAt": "2026-12-17T00:37:36.778Z",
   "categories": [
     {
       "id": "coding",
@@ -9,10 +9,10 @@
       "description": "Hands-on implementation challenges: string manipulation, parsing, simulation and small utilities. Every coding quest ships with executable reference tests, so the expected behaviour is verified, not invented.",
       "icon": "terminal",
       "group": "Engineering",
-      "questCount": 5,
+      "questCount": 6,
       "difficultyDistribution": {
         "intermediate": 2,
-        "easy": 3
+        "easy": 4
       },
       "skills": [
         "Character-level parsing",
@@ -26,13 +26,13 @@
       ],
       "topTags": [
         "strings",
+        "math",
         "parsing",
+        "arrays",
         "cryptography",
-        "csv",
-        "digits",
-        "encoding"
+        "csv"
       ],
-      "latestQuestDate": "2026-11-07"
+      "latestQuestDate": "2026-12-17"
     },
     {
       "id": "debugging",
