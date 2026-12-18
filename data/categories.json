@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-17T00:37:36.778Z",
+  "generatedAt": "2026-12-17T22:29:42.945Z",
   "categories": [
     {
       "id": "coding",
@@ -434,11 +434,18 @@
       "description": "Pipelines, environments, rollbacks and observability basics. DevOps quests focus on the decisions that keep deployments boring.",
       "icon": "infinity",
       "group": "Systems & Tooling",
-      "questCount": 0,
-      "difficultyDistribution": {},
-      "skills": [],
-      "topTags": [],
-      "latestQuestDate": null
+      "questCount": 1,
+      "difficultyDistribution": {
+        "easy": 1
+      },
+      "skills": [
+        "Pipeline design"
+      ],
+      "topTags": [
+        "ci",
+        "pipelines"
+      ],
+      "latestQuestDate": "2026-12-18"
     },
     {
       "id": "networking",

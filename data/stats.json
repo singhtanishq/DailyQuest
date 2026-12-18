@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-17T00:37:36.778Z",
-  "totalQuests": 78,
-  "currentSequence": 78,
-  "latestQuestDate": "2026-12-17",
+  "generatedAt": "2026-12-17T22:29:42.945Z",
+  "totalQuests": 79,
+  "currentSequence": 79,
+  "latestQuestDate": "2026-12-18",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -30,16 +30,17 @@
     "general_tech": 1,
     "output_prediction": 3,
     "apis": 2,
-    "logic": 2
+    "logic": 2,
+    "devops": 1
   },
   "byDifficulty": {
     "intermediate": 38,
     "hard": 11,
-    "easy": 29
+    "easy": 30
   },
   "byType": {
     "sql": 5,
-    "reasoning": 13,
+    "reasoning": 14,
     "cybersecurity": 3,
     "coding": 11,
     "performance": 6,
@@ -185,6 +186,12 @@
       "percent": 1
     },
     {
+      "id": "devops",
+      "label": "DevOps",
+      "count": 1,
+      "percent": 1
+    },
+    {
       "id": "general_tech",
       "label": "General Tech",
       "count": 1,
@@ -204,10 +211,10 @@
     }
   ],
   "averageEstimatedMinutes": 14.1,
-  "totalEstimatedMinutes": 1100,
-  "currentStreak": 78,
-  "longestStreak": 78,
-  "archiveSpanDays": 78,
+  "totalEstimatedMinutes": 1110,
+  "currentStreak": 79,
+  "longestStreak": 79,
+  "archiveSpanDays": 79,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-17T00:37:36.778Z",
+  "generatedAt": "2026-12-17T22:29:42.945Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -2008,6 +2008,31 @@
       "fpc": "4ff8aa9f1feb3723",
       "fpt": "52b2d47d9b63725f",
       "fpp": "13bf4882c5407e08"
+    },
+    {
+      "id": "dq-2026-12-18",
+      "date": "2026-12-18",
+      "sequenceNumber": 79,
+      "slug": "2026-12-18-the-pipeline-stages",
+      "title": "The Pipeline Stages",
+      "shortTitle": "The Pipeline Stages",
+      "description": "Place work in the CI/CD pipeline correctly.",
+      "category": "devops",
+      "challengeType": "reasoning",
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "estimatedMinutes": 10,
+      "concepts": [
+        "ci/cd"
+      ],
+      "tags": [
+        "ci",
+        "pipelines"
+      ],
+      "contentHash": "d9e63e6272e2fd02b9a435eb10c1f3d456062019765afd494eb49de1cf76cf28",
+      "fpc": "d9e63e6272e2fd02",
+      "fpt": "fca64d894dd9688b",
+      "fpp": "fdc6a8bf1f9f7d92"
     }
   ]
 }
