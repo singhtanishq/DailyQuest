@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-17T22:29:42.945Z",
+  "generatedAt": "2026-12-18T22:27:42.812Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -2033,6 +2033,31 @@
       "fpc": "d9e63e6272e2fd02",
       "fpt": "fca64d894dd9688b",
       "fpp": "fdc6a8bf1f9f7d92"
+    },
+    {
+      "id": "dq-2026-12-19",
+      "date": "2026-12-19",
+      "sequenceNumber": 80,
+      "slug": "2026-12-19-the-helpful-handoff",
+      "title": "The Helpful Handoff",
+      "shortTitle": "The Helpful Handoff",
+      "description": "A post-login redirect that trusts a query parameter.",
+      "category": "code_review",
+      "challengeType": "code_review",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 15,
+      "concepts": [
+        "open redirect",
+        "input validation"
+      ],
+      "tags": [
+        "security"
+      ],
+      "contentHash": "8acc4d0afafba94b99d8200d1d6d29be8843a1c87fb172a6057aa456eec43058",
+      "fpc": "8acc4d0afafba94b",
+      "fpt": "af6ecb95e1ded836",
+      "fpp": "ff8f524b39b0e32f"
     }
   ]
 }

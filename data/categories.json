@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-17T22:29:42.945Z",
+  "generatedAt": "2026-12-18T22:27:42.812Z",
   "categories": [
     {
       "id": "coding",
@@ -140,20 +140,21 @@
       "description": "A deliberately flawed snippet awaits your review. Identify the correctness, security, performance and maintainability issues, then compare findings with the annotated solution.",
       "icon": "search-code",
       "group": "Engineering",
-      "questCount": 2,
+      "questCount": 3,
       "difficultyDistribution": {
-        "intermediate": 1,
+        "intermediate": 2,
         "hard": 1
       },
       "skills": [
         "Secrets hygiene",
-        "Failure-mode review"
+        "Failure-mode review",
+        "Security review"
       ],
       "topTags": [
-        "reliability",
-        "security"
+        "security",
+        "reliability"
       ],
-      "latestQuestDate": "2026-11-17"
+      "latestQuestDate": "2026-12-19"
     },
     {
       "id": "output_prediction",

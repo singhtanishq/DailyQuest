@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#079 — The Pipeline Stages](https://singhtanishq.github.io/DailyQuest/quest/2026-12-18-the-pipeline-stages)
-> December 18, 2026 · `devops` · `easy` · 10 min
+> **Today’s quest:** [#080 — The Helpful Handoff](https://singhtanishq.github.io/DailyQuest/quest/2026-12-19-the-helpful-handoff)
+> December 19, 2026 · `code_review` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

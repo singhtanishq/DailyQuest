@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-17T22:29:42.945Z",
-  "totalQuests": 79,
-  "currentSequence": 79,
-  "latestQuestDate": "2026-12-18",
+  "generatedAt": "2026-12-18T22:27:42.812Z",
+  "totalQuests": 80,
+  "currentSequence": 80,
+  "latestQuestDate": "2026-12-19",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -25,7 +25,7 @@
     "linux": 2,
     "security_analysis": 1,
     "networking": 3,
-    "code_review": 2,
+    "code_review": 3,
     "databases": 1,
     "general_tech": 1,
     "output_prediction": 3,
@@ -34,7 +34,7 @@
     "devops": 1
   },
   "byDifficulty": {
-    "intermediate": 38,
+    "intermediate": 39,
     "hard": 11,
     "easy": 30
   },
@@ -53,7 +53,7 @@
     "linux": 2,
     "security_analysis": 1,
     "networking": 2,
-    "code_review": 3,
+    "code_review": 4,
     "api": 1,
     "algorithm": 2,
     "logic_puzzle": 2
@@ -114,6 +114,12 @@
       "percent": 4
     },
     {
+      "id": "code_review",
+      "label": "Code Review",
+      "count": 3,
+      "percent": 4
+    },
+    {
       "id": "networking",
       "label": "Networking",
       "count": 3,
@@ -128,12 +134,6 @@
     {
       "id": "apis",
       "label": "APIs",
-      "count": 2,
-      "percent": 3
-    },
-    {
-      "id": "code_review",
-      "label": "Code Review",
       "count": 2,
       "percent": 3
     },
@@ -211,10 +211,10 @@
     }
   ],
   "averageEstimatedMinutes": 14.1,
-  "totalEstimatedMinutes": 1110,
-  "currentStreak": 79,
-  "longestStreak": 79,
-  "archiveSpanDays": 79,
+  "totalEstimatedMinutes": 1125,
+  "currentStreak": 80,
+  "longestStreak": 80,
+  "archiveSpanDays": 80,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

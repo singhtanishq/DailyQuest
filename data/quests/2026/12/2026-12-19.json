@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-19",
+  "date": "2026-12-19",
+  "sequenceNumber": 80,
+  "slug": "2026-12-19-the-helpful-handoff",
+  "title": "The Helpful Handoff",
+  "shortTitle": "The Helpful Handoff",
+  "subtitle": "Login success goes wherever the URL says.",
+  "description": "A post-login redirect that trusts a query parameter.",
+  "category": "code_review",
+  "subcategories": [
+    "security"
+  ],
+  "challengeType": "code_review",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "open redirect",
+    "input validation"
+  ],
+  "tags": [
+    "security"
+  ],
+  "skills": [
+    "Security review"
+  ],
+  "prompt": "This runs in an Express-style route handler after successful login.\n\n```typescript\napp.get(\"/login\", async (req, res) => {\n  const { username, password, redirectTo } = req.query;\n  const user = await verifyCredentials(String(username), String(password));\n  if (!user) {\n    return res.status(401).send(\"Invalid credentials\");\n  }\n  req.session.userId = user.id;\n  res.redirect(String(redirectTo));\n});\n```\n\nIdentify every issue worth raising: correctness, security, performance, and maintainability.",
+  "instructions": [
+    "List each issue with its severity.",
+    "For every issue, explain the concrete risk it creates.",
+    "Propose the smallest fix that resolves it."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "Where does redirectTo end up, and who controls it?",
+    "What could an attacker gain by choosing the post-login destination?"
+  ],
+  "solution": {
+    "summary": "Review found 3 issues: Open redirect via redirectTo; No rate limiting or lockout on credential verification; Query params cast with String() and otherwise unvalidated.",
+    "reasoning": [
+      "**[CRITICAL] Open redirect via redirectTo** — An attacker sends victims a link like /login?redirectTo=https://evil.example/steal; after logging in they land on the attacker’s site. Phishing campaigns and OAuth token theft are built on exactly this. Fix: Allowlist redirect targets: only relative paths (\"/dashboard\"), or match redirectTo against a set of known hosts. Reject everything else with a default.",
+      "**[MAJOR] No rate limiting or lockout on credential verification** — Unthrottled credential checks enable password spraying and brute force against this endpoint. Fix: Rate limit per IP and per account, add progressive delays or lockout, and monitor failure spikes.",
+      "**[MINOR] Query params cast with String() and otherwise unvalidated** — String() hides undefined as \"undefined\" rather than rejecting the request, and the route silently accepts any shape. Fix: Validate with a schema (zod/valibot) and return 400 on malformed input."
+    ]
+  },
+  "learningObjectives": [
+    "Spot open redirects in auth flows",
+    "Design redirect allowlists"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-03",
+    "dq-2026-11-17"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "cr.open-redirect",
+  "generatorVersion": "1.0.0",
+  "seed": "1cf21d47fd60e6beeff0a047919eb1a35786f28d91c684c4b05741768be1edf8",
+  "paramsSignature": "v1",
+  "contentHash": "8acc4d0afafba94b99d8200d1d6d29be8843a1c87fb172a6057aa456eec43058",
+  "createdAt": "2026-12-18T22:27:42.809Z",
+  "updatedAt": "2026-12-18T22:27:42.809Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-18T22:27:42.809Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}
