@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-18T22:27:42.812Z",
-  "totalQuests": 80,
-  "currentSequence": 80,
-  "latestQuestDate": "2026-12-19",
+  "generatedAt": "2026-12-19T21:42:16.676Z",
+  "totalQuests": 81,
+  "currentSequence": 81,
+  "latestQuestDate": "2026-12-20",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -17,7 +17,7 @@
     "debugging": 10,
     "architecture": 3,
     "web": 4,
-    "python": 4,
+    "python": 5,
     "regex": 2,
     "system_design": 2,
     "git": 2,
@@ -34,13 +34,13 @@
     "devops": 1
   },
   "byDifficulty": {
-    "intermediate": 39,
+    "intermediate": 40,
     "hard": 11,
     "easy": 30
   },
   "byType": {
     "sql": 5,
-    "reasoning": 14,
+    "reasoning": 15,
     "cybersecurity": 3,
     "coding": 11,
     "performance": 6,
@@ -63,7 +63,7 @@
       "id": "debugging",
       "label": "Debugging",
       "count": 10,
-      "percent": 13
+      "percent": 12
     },
     {
       "id": "algorithms",
@@ -81,7 +81,13 @@
       "id": "coding",
       "label": "Coding",
       "count": 6,
-      "percent": 8
+      "percent": 7
+    },
+    {
+      "id": "python",
+      "label": "Python",
+      "count": 5,
+      "percent": 6
     },
     {
       "id": "sql",
@@ -92,12 +98,6 @@
     {
       "id": "performance",
       "label": "Performance",
-      "count": 4,
-      "percent": 5
-    },
-    {
-      "id": "python",
-      "label": "Python",
       "count": 4,
       "percent": 5
     },
@@ -135,49 +135,49 @@
       "id": "apis",
       "label": "APIs",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "cybersecurity",
       "label": "Cybersecurity",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "git",
       "label": "Git",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "linux",
       "label": "Linux",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "logic",
       "label": "Logic",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "react",
       "label": "React",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "regex",
       "label": "Regex",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "system_design",
       "label": "System Design",
       "count": 2,
-      "percent": 3
+      "percent": 2
     },
     {
       "id": "databases",
@@ -211,10 +211,10 @@
     }
   ],
   "averageEstimatedMinutes": 14.1,
-  "totalEstimatedMinutes": 1125,
-  "currentStreak": 80,
-  "longestStreak": 80,
-  "archiveSpanDays": 80,
+  "totalEstimatedMinutes": 1140,
+  "currentStreak": 81,
+  "longestStreak": 81,
+  "archiveSpanDays": 81,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

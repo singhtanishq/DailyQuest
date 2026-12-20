@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-20",
+  "date": "2026-12-20",
+  "sequenceNumber": 81,
+  "slug": "2026-12-20-the-gil-question",
+  "title": "The GIL Question",
+  "shortTitle": "The GIL Question",
+  "subtitle": "Threads for IO, processes for CPU.",
+  "description": "What the Global Interpreter Lock does and does not serialize.",
+  "category": "python",
+  "subcategories": [
+    "concurrency"
+  ],
+  "challengeType": "reasoning",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "concurrency",
+    "the GIL"
+  ],
+  "tags": [
+    "python",
+    "concurrency"
+  ],
+  "skills": [
+    "Concurrency model reasoning"
+  ],
+  "prompt": "A teammate says \"Python threads are useless because of the GIL.\" Give the accurate picture: what the GIL actually restricts, which workloads still benefit from threading, and which need multiprocessing or async.\n\nA strong answer addresses:\n- Define the GIL precisely.\n- Classify workloads: IO-bound, CPU-bound in Python, CPU-bound in C extensions.\n- Name the standard library tools for each case.",
+  "instructions": [
+    "Answer in your own words, then compare with the solution."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "When does a thread give the GIL back?",
+    "Match the tool to where the waiting happens."
+  ],
+  "solution": {
+    "summary": "The GIL serializes BYTECODE execution per process, not all work: IO-bound tasks release the GIL while waiting, so threading scales them well. CPU-bound pure-Python work gains nothing from threads — use multiprocessing (separate interpreters) or native extensions that release the GIL. Async (asyncio) suits massive IO concurrency in one thread.",
+    "reasoning": [
+      "The GIL guards interpreter internals (refcounting); it is dropped during blocking syscalls and by NumPy/hashlib-style extensions.",
+      "threads: IO-bound (requests, disk, DB). multiprocessing: CPU-bound Python code. asyncio: thousands of cooperative IO tasks.",
+      "Free-threaded CPython (PEP 703) is changing this picture as an optional build — the classic model still applies to mainstream CPython."
+    ],
+    "commonMistakes": [
+      "Claiming the GIL makes threads run one at a time for ALL work — IO overlaps fine.",
+      "Using multiprocessing for IO-bound tasks and paying IPC costs for nothing."
+    ]
+  },
+  "learningObjectives": [
+    "Describe the GIL accurately",
+    "Pick threading vs processes vs asyncio"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-22",
+    "dq-2026-11-11",
+    "dq-2026-11-22"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "py.gil-reality",
+  "generatorVersion": "1.0.0",
+  "seed": "f3fc5e01bb2095682862bb1482d765f3c822b034f8694220a2ed43bde7aa7fec",
+  "paramsSignature": "v1",
+  "contentHash": "3fe394b2c06d50b5cc220d262bf735a8f24542b70265f270e143cd7101a4e0e8",
+  "createdAt": "2026-12-19T21:42:16.672Z",
+  "updatedAt": "2026-12-19T21:42:16.672Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-19T21:42:16.672Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

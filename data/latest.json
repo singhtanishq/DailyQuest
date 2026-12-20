@@ -1,30 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-18T22:27:42.812Z",
+  "generatedAt": "2026-12-19T21:42:16.676Z",
   "quest": {
-    "id": "dq-2026-12-19",
-    "date": "2026-12-19",
-    "sequenceNumber": 80,
-    "slug": "2026-12-19-the-helpful-handoff",
-    "title": "The Helpful Handoff",
-    "shortTitle": "The Helpful Handoff",
-    "description": "A post-login redirect that trusts a query parameter.",
-    "category": "code_review",
-    "challengeType": "code_review",
+    "id": "dq-2026-12-20",
+    "date": "2026-12-20",
+    "sequenceNumber": 81,
+    "slug": "2026-12-20-the-gil-question",
+    "title": "The GIL Question",
+    "shortTitle": "The GIL Question",
+    "description": "What the Global Interpreter Lock does and does not serialize.",
+    "category": "python",
+    "challengeType": "reasoning",
     "difficulty": "intermediate",
     "difficultyScore": 3,
     "estimatedMinutes": 15,
     "concepts": [
-      "open redirect",
-      "input validation"
+      "concurrency",
+      "the GIL"
     ],
     "tags": [
-      "security"
+      "python",
+      "concurrency"
     ],
-    "contentHash": "8acc4d0afafba94b99d8200d1d6d29be8843a1c87fb172a6057aa456eec43058",
-    "fpc": "8acc4d0afafba94b",
-    "fpt": "af6ecb95e1ded836",
-    "fpp": "ff8f524b39b0e32f"
+    "contentHash": "3fe394b2c06d50b5cc220d262bf735a8f24542b70265f270e143cd7101a4e0e8",
+    "fpc": "3fe394b2c06d50b5",
+    "fpt": "5d20cb6724734364",
+    "fpp": "5b667c990e0b5bff"
   }
 }
