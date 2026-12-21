@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#081 — The GIL Question](https://singhtanishq.github.io/DailyQuest/quest/2026-12-20-the-gil-question)
-> December 20, 2026 · `python` · `intermediate` · 15 min
+> **Today’s quest:** [#082 — The Almost Equal Sum](https://singhtanishq.github.io/DailyQuest/quest/2026-12-21-the-almost-equal-sum)
+> December 21, 2026 · `general_tech` · `easy` · 10 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-21",
+  "date": "2026-12-21",
+  "sequenceNumber": 82,
+  "slug": "2026-12-21-the-almost-equal-sum",
+  "title": "The Almost Equal Sum",
+  "shortTitle": "The Almost Equal Sum",
+  "subtitle": "Why 0.1 + 0.2 !== 0.3.",
+  "description": "Binary fractions, decimal expectations, and the correct comparison.",
+  "category": "general_tech",
+  "subcategories": [
+    "numbers"
+  ],
+  "challengeType": "reasoning",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 10,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 1,
+  "concepts": [
+    "floating point"
+  ],
+  "tags": [
+    "floating-point"
+  ],
+  "skills": [
+    "IEEE-754 awareness"
+  ],
+  "prompt": "In JavaScript, `0.1 + 0.2 === 0.3` is false. What is the correct general way to compare computed floating-point values?\n\n**A.** Round both values to integers before every comparison\n**B.** Parse the numbers as strings and compare lexically\n**C.** Use === but always write literals in the same order\n**D.** Compare with a small tolerance relative to magnitude: Math.abs(a - b) < epsilon",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "Round both values to integers before every comparison",
+    "Parse the numbers as strings and compare lexically",
+    "Use === but always write literals in the same order",
+    "Compare with a small tolerance relative to magnitude: Math.abs(a - b) < epsilon"
+  ],
+  "correctOptionIndex": 3,
+  "examples": [],
+  "hints": [
+    "Which numbers CAN binary floats represent exactly?",
+    "Why does a fixed epsilon fail at 1e10?"
+  ],
+  "solution": {
+    "summary": "The correct answer is D — Compare with a small tolerance relative to magnitude: Math.abs(a - b) < epsilon",
+    "answer": "Compare with a small tolerance relative to magnitude: Math.abs(a - b) < epsilon",
+    "reasoning": [
+      "0.1 and 0.2 have no exact binary representation; their sum is the nearest double to 0.30000000000000004.",
+      "Absolute epsilon fails across scales — a relative tolerance (or decimal/cents arithmetic for money) is the robust rule.",
+      "Money: never store floats; use integer minor units."
+    ],
+    "whyNot": [
+      "Round both values to integers before every comparison — Rounding changes semantics and still fails at larger magnitudes.",
+      "Parse the numbers as strings and compare lexically — String comparison of numbers is wrong for magnitude (and does not fix representation).",
+      "Use === but always write literals in the same order — Operand order does not change representation quality."
+    ]
+  },
+  "learningObjectives": [
+    "Explain representation error",
+    "Compare floats correctly"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-08"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "general.float-equality",
+  "generatorVersion": "1.0.0",
+  "seed": "644d0763143095b0d0274e466707796ef50433d8c29bf49bb99f63935b946a30",
+  "paramsSignature": "v1",
+  "contentHash": "7ddd31bbd13b0d8b53c6546e1975387ba904f6f38eb9c36770ef3bfbee8f99db",
+  "createdAt": "2026-12-20T21:56:30.636Z",
+  "updatedAt": "2026-12-20T21:56:30.636Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-20T21:56:30.636Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

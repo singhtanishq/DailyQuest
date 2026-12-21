@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-19T21:42:16.676Z",
+  "generatedAt": "2026-12-20T21:56:30.640Z",
   "categories": [
     {
       "id": "coding",
@@ -624,17 +624,19 @@
       "description": "Encodings, floating point, dates, JSON and other cross-cutting fundamentals that produce disproportionately many production bugs.",
       "icon": "cpu",
       "group": "Reasoning & Craft",
-      "questCount": 1,
+      "questCount": 2,
       "difficultyDistribution": {
-        "easy": 1
+        "easy": 2
       },
       "skills": [
-        "Encoding literacy"
+        "Encoding literacy",
+        "IEEE-754 awareness"
       ],
       "topTags": [
-        "encodings"
+        "encodings",
+        "floating-point"
       ],
-      "latestQuestDate": "2026-11-08"
+      "latestQuestDate": "2026-12-21"
     }
   ]
 }

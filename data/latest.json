@@ -1,31 +1,29 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-19T21:42:16.676Z",
+  "generatedAt": "2026-12-20T21:56:30.640Z",
   "quest": {
-    "id": "dq-2026-12-20",
-    "date": "2026-12-20",
-    "sequenceNumber": 81,
-    "slug": "2026-12-20-the-gil-question",
-    "title": "The GIL Question",
-    "shortTitle": "The GIL Question",
-    "description": "What the Global Interpreter Lock does and does not serialize.",
-    "category": "python",
+    "id": "dq-2026-12-21",
+    "date": "2026-12-21",
+    "sequenceNumber": 82,
+    "slug": "2026-12-21-the-almost-equal-sum",
+    "title": "The Almost Equal Sum",
+    "shortTitle": "The Almost Equal Sum",
+    "description": "Binary fractions, decimal expectations, and the correct comparison.",
+    "category": "general_tech",
     "challengeType": "reasoning",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 15,
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 10,
     "concepts": [
-      "concurrency",
-      "the GIL"
+      "floating point"
     ],
     "tags": [
-      "python",
-      "concurrency"
+      "floating-point"
     ],
-    "contentHash": "3fe394b2c06d50b5cc220d262bf735a8f24542b70265f270e143cd7101a4e0e8",
-    "fpc": "3fe394b2c06d50b5",
-    "fpt": "5d20cb6724734364",
-    "fpp": "5b667c990e0b5bff"
+    "contentHash": "7ddd31bbd13b0d8b53c6546e1975387ba904f6f38eb9c36770ef3bfbee8f99db",
+    "fpc": "7ddd31bbd13b0d8b",
+    "fpt": "ca0a330201a5d7b5",
+    "fpp": "214e95333e052334"
   }
 }

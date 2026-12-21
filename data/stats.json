@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-19T21:42:16.676Z",
-  "totalQuests": 81,
-  "currentSequence": 81,
-  "latestQuestDate": "2026-12-20",
+  "generatedAt": "2026-12-20T21:56:30.640Z",
+  "totalQuests": 82,
+  "currentSequence": 82,
+  "latestQuestDate": "2026-12-21",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -27,7 +27,7 @@
     "networking": 3,
     "code_review": 3,
     "databases": 1,
-    "general_tech": 1,
+    "general_tech": 2,
     "output_prediction": 3,
     "apis": 2,
     "logic": 2,
@@ -36,11 +36,11 @@
   "byDifficulty": {
     "intermediate": 40,
     "hard": 11,
-    "easy": 30
+    "easy": 31
   },
   "byType": {
     "sql": 5,
-    "reasoning": 15,
+    "reasoning": 16,
     "cybersecurity": 3,
     "coding": 11,
     "performance": 6,
@@ -144,6 +144,12 @@
       "percent": 2
     },
     {
+      "id": "general_tech",
+      "label": "General Tech",
+      "count": 2,
+      "percent": 2
+    },
+    {
       "id": "git",
       "label": "Git",
       "count": 2,
@@ -192,12 +198,6 @@
       "percent": 1
     },
     {
-      "id": "general_tech",
-      "label": "General Tech",
-      "count": 1,
-      "percent": 1
-    },
-    {
       "id": "security_analysis",
       "label": "Security Analysis",
       "count": 1,
@@ -210,11 +210,11 @@
       "percent": 1
     }
   ],
-  "averageEstimatedMinutes": 14.1,
-  "totalEstimatedMinutes": 1140,
-  "currentStreak": 81,
-  "longestStreak": 81,
-  "archiveSpanDays": 81,
+  "averageEstimatedMinutes": 14,
+  "totalEstimatedMinutes": 1150,
+  "currentStreak": 82,
+  "longestStreak": 82,
+  "archiveSpanDays": 82,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"
