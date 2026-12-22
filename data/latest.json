@@ -1,29 +1,32 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-20T21:56:30.640Z",
+  "generatedAt": "2026-12-22T01:00:55.730Z",
   "quest": {
-    "id": "dq-2026-12-21",
-    "date": "2026-12-21",
-    "sequenceNumber": 82,
-    "slug": "2026-12-21-the-almost-equal-sum",
-    "title": "The Almost Equal Sum",
-    "shortTitle": "The Almost Equal Sum",
-    "description": "Binary fractions, decimal expectations, and the correct comparison.",
-    "category": "general_tech",
-    "challengeType": "reasoning",
-    "difficulty": "easy",
-    "difficultyScore": 2,
-    "estimatedMinutes": 10,
+    "id": "dq-2026-12-22",
+    "date": "2026-12-22",
+    "sequenceNumber": 83,
+    "slug": "2026-12-22-the-nested-cascade",
+    "title": "The Nested Cascade",
+    "shortTitle": "The Nested Cascade",
+    "description": "Flatten an arbitrarily nested JSON array of numbers into a single flat sequence — recursion in its most practical costume.",
+    "category": "coding",
+    "challengeType": "coding",
+    "difficulty": "intermediate",
+    "difficultyScore": 3,
+    "estimatedMinutes": 15,
     "concepts": [
-      "floating point"
+      "recursion",
+      "json parsing"
     ],
     "tags": [
-      "floating-point"
+      "recursion",
+      "arrays",
+      "json"
     ],
-    "contentHash": "7ddd31bbd13b0d8b53c6546e1975387ba904f6f38eb9c36770ef3bfbee8f99db",
-    "fpc": "7ddd31bbd13b0d8b",
-    "fpt": "ca0a330201a5d7b5",
-    "fpp": "214e95333e052334"
+    "contentHash": "9bd98b09b185d81b64c8d181cc5e8bff24fda3d724ac569ae04b6d46e3ab4c58",
+    "fpc": "9bd98b09b185d81b",
+    "fpt": "6089e7153765cc7e",
+    "fpp": "a6ea389a4bfb2a1d"
   }
 }

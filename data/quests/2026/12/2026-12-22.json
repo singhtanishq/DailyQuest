@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-22",
+  "date": "2026-12-22",
+  "sequenceNumber": 83,
+  "slug": "2026-12-22-the-nested-cascade",
+  "title": "The Nested Cascade",
+  "shortTitle": "The Nested Cascade",
+  "subtitle": "Flatten what nesting hid.",
+  "description": "Flatten an arbitrarily nested JSON array of numbers into a single flat sequence — recursion in its most practical costume.",
+  "category": "coding",
+  "subcategories": [
+    "recursion"
+  ],
+  "challengeType": "coding",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "recursion",
+    "json parsing"
+  ],
+  "tags": [
+    "recursion",
+    "arrays",
+    "json"
+  ],
+  "skills": [
+    "Recursive traversal",
+    "Type narrowing"
+  ],
+  "prompt": "You receive one line of JSON representing an array that may contain numbers or further arrays, nested to any depth. Flatten it: output all numbers in left-to-right order, space-separated.",
+  "instructions": [
+    "Read one line of JSON from input.",
+    "Print the flattened numbers space-separated (empty output for an empty array)."
+  ],
+  "constraints": [
+    "Nesting depth ≤ 100.",
+    "The JSON contains only numbers and arrays."
+  ],
+  "examples": [
+    {
+      "title": "Example 1",
+      "input": "[1,[2,3],[4,[5,[6]]]]",
+      "output": "1 2 3 4 5 6",
+      "explanation": "Four levels deep, all folded into one sequence."
+    },
+    {
+      "title": "Example 2",
+      "input": "[[],[[]],[1,[]]]",
+      "output": "1",
+      "explanation": "Empty shells vanish; only the 1 survives."
+    }
+  ],
+  "testCases": [
+    {
+      "name": "deep nesting",
+      "input": "[1,[2,3],[4,[5,[6]]]]",
+      "expected": "1 2 3 4 5 6"
+    },
+    {
+      "name": "already flat",
+      "input": "[1,2,3]",
+      "expected": "1 2 3"
+    },
+    {
+      "name": "empty",
+      "input": "[]",
+      "expected": ""
+    },
+    {
+      "name": "empty nested",
+      "input": "[[],[[]],[1,[]]]",
+      "expected": "1"
+    },
+    {
+      "name": "negatives and floats",
+      "input": "[-1,[2.5,[0]]]",
+      "expected": "-1 2.5 0"
+    }
+  ],
+  "edgeCases": [
+    "empty top-level array",
+    "arrays containing only empty arrays",
+    "deeply nested single element"
+  ],
+  "hints": [
+    "Base case: a number. Recursive case: an array of things to walk.",
+    "Left-to-right output falls out of visiting children in order."
+  ],
+  "solution": {
+    "summary": "Recurse: arrays are walked element by element, numbers are appended to the output. Order is preserved naturally by walking children left to right.",
+    "approach": [
+      "Parse the JSON with `JSON.parse`.",
+      "Define walk(value): if value is an array, walk every element; if it is a number, push it.",
+      "Collect into one output list and join with spaces."
+    ],
+    "code": {
+      "language": "javascript",
+      "label": "Reference solution",
+      "code": "function flatten(value) {\n  const out = [];\n  const walk = (v) => {\n    if (Array.isArray(v)) v.forEach(walk);\n    else if (typeof v === 'number') out.push(v);\n  };\n  walk(value);\n  return out;\n}"
+    },
+    "complexity": "O(n) over all elements; recursion depth equals nesting depth.",
+    "alternatives": [
+      "An explicit stack of (array, index) pairs avoids recursion limits at extreme depth."
+    ],
+    "commonMistakes": [
+      "Returning `[...value].flat()` — `Array.prototype.flat` only flattens one level by default (use `flat(Infinity)` knowingly).",
+      "Pushing arrays into the output instead of recursing."
+    ]
+  },
+  "learningObjectives": [
+    "Write clean recursive traversals",
+    "Use JSON.parse with type-narrowing care"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-04",
+    "dq-2026-11-07",
+    "dq-2026-12-17"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "coding.nested-cascade",
+  "generatorVersion": "1.0.0",
+  "seed": "91964316daff0a5d09cfe3bc02dac29aeccbfcba08dca5e0a4bf749504eb6ebb",
+  "paramsSignature": "v1",
+  "contentHash": "9bd98b09b185d81b64c8d181cc5e8bff24fda3d724ac569ae04b6d46e3ab4c58",
+  "createdAt": "2026-12-22T01:00:55.725Z",
+  "updatedAt": "2026-12-22T01:00:55.725Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-22T01:00:55.725Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}
