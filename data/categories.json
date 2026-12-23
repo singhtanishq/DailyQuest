@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-22T01:00:55.730Z",
+  "generatedAt": "2026-12-22T23:33:45.507Z",
   "categories": [
     {
       "id": "coding",
@@ -545,19 +545,21 @@
       "description": "Deduction, quantifiers, parity and truth-telling puzzles with fully worked reasoning. The answer matters; the derivation matters more.",
       "icon": "brain",
       "group": "Reasoning & Craft",
-      "questCount": 2,
+      "questCount": 3,
       "difficultyDistribution": {
-        "easy": 2
+        "easy": 2,
+        "intermediate": 1
       },
       "skills": [
         "Pair counting",
-        "Ledger reasoning"
+        "Ledger reasoning",
+        "Constraint manipulation"
       ],
       "topTags": [
         "classic",
         "counting"
       ],
-      "latestQuestDate": "2026-12-11"
+      "latestQuestDate": "2026-12-23"
     },
     {
       "id": "puzzle",

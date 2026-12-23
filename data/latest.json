@@ -1,32 +1,29 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-22T01:00:55.730Z",
+  "generatedAt": "2026-12-22T23:33:45.507Z",
   "quest": {
-    "id": "dq-2026-12-22",
-    "date": "2026-12-22",
-    "sequenceNumber": 83,
-    "slug": "2026-12-22-the-nested-cascade",
-    "title": "The Nested Cascade",
-    "shortTitle": "The Nested Cascade",
-    "description": "Flatten an arbitrarily nested JSON array of numbers into a single flat sequence — recursion in its most practical costume.",
-    "category": "coding",
-    "challengeType": "coding",
+    "id": "dq-2026-12-23",
+    "date": "2026-12-23",
+    "sequenceNumber": 84,
+    "slug": "2026-12-23-the-uneven-ropes",
+    "title": "The Uneven Ropes",
+    "shortTitle": "The Uneven Ropes",
+    "description": "The classic: measure 45 minutes with two non-uniform hour ropes.",
+    "category": "logic",
+    "challengeType": "logic_puzzle",
     "difficulty": "intermediate",
     "difficultyScore": 3,
     "estimatedMinutes": 15,
     "concepts": [
-      "recursion",
-      "json parsing"
+      "rate reasoning"
     ],
     "tags": [
-      "recursion",
-      "arrays",
-      "json"
+      "classic"
     ],
-    "contentHash": "9bd98b09b185d81b64c8d181cc5e8bff24fda3d724ac569ae04b6d46e3ab4c58",
-    "fpc": "9bd98b09b185d81b",
-    "fpt": "6089e7153765cc7e",
-    "fpp": "a6ea389a4bfb2a1d"
+    "contentHash": "ae6aa1a3d613fca0510eafe1d5573aa8584698795ee71de511342f41f5b3bec0",
+    "fpc": "ae6aa1a3d613fca0",
+    "fpt": "1f3ed8d73675ec61",
+    "fpp": "e1557d07dd91c22f"
   }
 }

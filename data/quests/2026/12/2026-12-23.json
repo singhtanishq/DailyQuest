@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-23",
+  "date": "2026-12-23",
+  "sequenceNumber": 84,
+  "slug": "2026-12-23-the-uneven-ropes",
+  "title": "The Uneven Ropes",
+  "shortTitle": "The Uneven Ropes",
+  "subtitle": "Two fuses, one measurement, forty-five minutes.",
+  "description": "The classic: measure 45 minutes with two non-uniform hour ropes.",
+  "category": "logic",
+  "subcategories": [
+    "deduction"
+  ],
+  "challengeType": "logic_puzzle",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "rate reasoning"
+  ],
+  "tags": [
+    "classic"
+  ],
+  "skills": [
+    "Constraint manipulation"
+  ],
+  "prompt": "You have two ropes. Each takes exactly 60 minutes to burn completely, but they burn NON-uniformly (half the length can take any fraction of the time). You also have a lighter. How do you measure exactly 45 minutes?\n\n**A.** Light rope A at both ends and rope B at one end simultaneously; when A finishes, light B’s other end — B finishes 15 minutes later\n**B.** Fold each rope in half and burn the halves simultaneously\n**C.** Cut rope A in half and burn both halves at the same time\n**D.** Light both ropes at one end and wait for the difference",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "Light rope A at both ends and rope B at one end simultaneously; when A finishes, light B’s other end — B finishes 15 minutes later",
+    "Fold each rope in half and burn the halves simultaneously",
+    "Cut rope A in half and burn both halves at the same time",
+    "Light both ropes at one end and wait for the difference"
+  ],
+  "correctOptionIndex": 0,
+  "examples": [],
+  "hints": [
+    "What total burn rate do two flames on one rope achieve?",
+    "The 45 must decompose as 30 + 15."
+  ],
+  "solution": {
+    "summary": "The correct answer is A — Light rope A at both ends and rope B at one end simultaneously; when A finishes, light B’s other end — B finishes 15 minutes later",
+    "answer": "Light rope A at both ends and rope B at one end simultaneously; when A finishes, light B’s other end — B finishes 15 minutes later",
+    "reasoning": [
+      "Key insight 1: burning both ends halves the remaining time whatever the rope’s shape, because the two flames together consume 2× the rate.",
+      "Key insight 2: at minute 30, rope B has exactly 30 minutes of fuel left.",
+      "Lighting B’s other end then doubles its consumption rate again → 15 more minutes."
+    ],
+    "whyNot": [
+      "Fold each rope in half and burn the halves simultaneously — Folding is meaningless for non-uniform ropes — the fold point says nothing about burn time.",
+      "Cut rope A in half and burn both halves at the same time — Same flaw: the two half-lengths burn at unknown rates.",
+      "Light both ropes at one end and wait for the difference — That measures the DIFFERENCE of burn times, which is zero here — both are 60-minute ropes."
+    ]
+  },
+  "learningObjectives": [
+    "Reason with rates instead of lengths",
+    "Decompose target times into measurable chunks"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-12-02",
+    "dq-2026-12-11"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "logic.two-ropes",
+  "generatorVersion": "1.0.0",
+  "seed": "5b81b87166179992f9defc0e1c8eeef8e31e99251e02cba5f6ede81db17eb0fd",
+  "paramsSignature": "v1",
+  "contentHash": "ae6aa1a3d613fca0510eafe1d5573aa8584698795ee71de511342f41f5b3bec0",
+  "createdAt": "2026-12-22T23:33:45.504Z",
+  "updatedAt": "2026-12-22T23:33:45.504Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-22T23:33:45.504Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#083 — The Nested Cascade](https://singhtanishq.github.io/DailyQuest/quest/2026-12-22-the-nested-cascade)
-> December 22, 2026 · `coding` · `intermediate` · 15 min
+> **Today’s quest:** [#084 — The Uneven Ropes](https://singhtanishq.github.io/DailyQuest/quest/2026-12-23-the-uneven-ropes)
+> December 23, 2026 · `logic` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---
