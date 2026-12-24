@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#084 — The Uneven Ropes](https://singhtanishq.github.io/DailyQuest/quest/2026-12-23-the-uneven-ropes)
-> December 23, 2026 · `logic` · `intermediate` · 15 min
+> **Today’s quest:** [#085 — The Assembled Search](https://singhtanishq.github.io/DailyQuest/quest/2026-12-24-the-assembled-search)
+> December 24, 2026 · `code_review` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

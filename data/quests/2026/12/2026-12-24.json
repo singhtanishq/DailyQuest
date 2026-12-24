@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-24",
+  "date": "2026-12-24",
+  "sequenceNumber": 85,
+  "slug": "2026-12-24-the-assembled-search",
+  "title": "The Assembled Search",
+  "shortTitle": "The Assembled Search",
+  "subtitle": "A WHERE clause built by hand.",
+  "description": "A search endpoint that concatenates user input into SQL.",
+  "category": "code_review",
+  "subcategories": [
+    "security"
+  ],
+  "challengeType": "code_review",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "sql injection",
+    "parameterization"
+  ],
+  "tags": [
+    "security",
+    "databases"
+  ],
+  "skills": [
+    "Injection detection"
+  ],
+  "prompt": "Review the following code as if it appeared in your team’s pull request.\n\n```javascript\nfunction searchUsers(conn, name, city) {\n  let sql = \"SELECT id, name, city FROM users WHERE 1=1\";\n  if (name) sql += \" AND name LIKE '%\" + name + \"%'\";\n  if (city) sql += \" AND city = '\" + city + \"'\";\n  return conn.query(sql);\n}\n```\n\nIdentify every issue worth raising: correctness, security, performance, and maintainability.",
+  "instructions": [
+    "List each issue with its severity.",
+    "For every issue, explain the concrete risk it creates.",
+    "Propose the smallest fix that resolves it."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "Trace the quote characters through the assembled string.",
+    "There are two separate problems with the LIKE clause."
+  ],
+  "solution": {
+    "summary": "Review found 3 issues: SQL injection through both parameters; LIKE pattern is also wildcard-injectable; string concatenation defeats query plan caching.",
+    "reasoning": [
+      "**[CRITICAL] SQL injection through both parameters** — name and city are concatenated into the query grammar. A city value containing a quote terminates the literal and injects arbitrary clauses — full-table reads or destructive statements. Fix: Use parameterized queries: conn.query(\"SELECT … WHERE city = ?\", [city]) — placeholders keep data out of the grammar entirely.",
+      "**[MINOR] LIKE pattern is also wildcard-injectable** — Even with parameterization, raw % and _ inside name change the match semantics (searching for \"100%\" matches everything). Fix: Escape LIKE metacharacters in the value, or use a parameterized pattern with explicit escapes.",
+      "**[MINOR] string concatenation defeats query plan caching** — Every distinct input produces a distinct SQL string, so the server cannot reuse prepared statement plans. Fix: Parameterization again — one prepared statement, many executions."
+    ]
+  },
+  "learningObjectives": [
+    "Identify injection in assembled SQL",
+    "Know the LIKE-wildcard nuance"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-03",
+    "dq-2026-11-17",
+    "dq-2026-12-19"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "cr.sql-concat-review",
+  "generatorVersion": "1.0.0",
+  "seed": "90ffc608de4294efc605c94ea366b8ecb75ff277152c424eb5cc9875ec479a10",
+  "paramsSignature": "v1",
+  "contentHash": "bd8e18b9fad12fcaaf76bf7e683d8215cd6e078a41c0a25bd208de424ea7fc9d",
+  "createdAt": "2026-12-23T23:31:36.919Z",
+  "updatedAt": "2026-12-23T23:31:36.919Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-23T23:31:36.919Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

@@ -1,29 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-22T23:33:45.507Z",
+  "generatedAt": "2026-12-23T23:31:36.923Z",
   "quest": {
-    "id": "dq-2026-12-23",
-    "date": "2026-12-23",
-    "sequenceNumber": 84,
-    "slug": "2026-12-23-the-uneven-ropes",
-    "title": "The Uneven Ropes",
-    "shortTitle": "The Uneven Ropes",
-    "description": "The classic: measure 45 minutes with two non-uniform hour ropes.",
-    "category": "logic",
-    "challengeType": "logic_puzzle",
+    "id": "dq-2026-12-24",
+    "date": "2026-12-24",
+    "sequenceNumber": 85,
+    "slug": "2026-12-24-the-assembled-search",
+    "title": "The Assembled Search",
+    "shortTitle": "The Assembled Search",
+    "description": "A search endpoint that concatenates user input into SQL.",
+    "category": "code_review",
+    "challengeType": "code_review",
     "difficulty": "intermediate",
     "difficultyScore": 3,
     "estimatedMinutes": 15,
     "concepts": [
-      "rate reasoning"
+      "sql injection",
+      "parameterization"
     ],
     "tags": [
-      "classic"
+      "security",
+      "databases"
     ],
-    "contentHash": "ae6aa1a3d613fca0510eafe1d5573aa8584698795ee71de511342f41f5b3bec0",
-    "fpc": "ae6aa1a3d613fca0",
-    "fpt": "1f3ed8d73675ec61",
-    "fpp": "e1557d07dd91c22f"
+    "contentHash": "bd8e18b9fad12fcaaf76bf7e683d8215cd6e078a41c0a25bd208de424ea7fc9d",
+    "fpc": "bd8e18b9fad12fca",
+    "fpt": "5f141d3c2373a93b",
+    "fpp": "f7f6bc7c86eb5240"
   }
 }

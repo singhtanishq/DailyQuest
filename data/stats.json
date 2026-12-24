@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-22T23:33:45.507Z",
-  "totalQuests": 84,
-  "currentSequence": 84,
-  "latestQuestDate": "2026-12-23",
+  "generatedAt": "2026-12-23T23:31:36.923Z",
+  "totalQuests": 85,
+  "currentSequence": 85,
+  "latestQuestDate": "2026-12-24",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -25,7 +25,7 @@
     "linux": 2,
     "security_analysis": 1,
     "networking": 3,
-    "code_review": 3,
+    "code_review": 4,
     "databases": 1,
     "general_tech": 2,
     "output_prediction": 3,
@@ -34,7 +34,7 @@
     "devops": 1
   },
   "byDifficulty": {
-    "intermediate": 42,
+    "intermediate": 43,
     "hard": 11,
     "easy": 31
   },
@@ -53,7 +53,7 @@
     "linux": 2,
     "security_analysis": 1,
     "networking": 2,
-    "code_review": 4,
+    "code_review": 5,
     "api": 1,
     "algorithm": 2,
     "logic_puzzle": 3
@@ -96,6 +96,12 @@
       "percent": 6
     },
     {
+      "id": "code_review",
+      "label": "Code Review",
+      "count": 4,
+      "percent": 5
+    },
+    {
       "id": "performance",
       "label": "Performance",
       "count": 4,
@@ -110,12 +116,6 @@
     {
       "id": "architecture",
       "label": "Architecture",
-      "count": 3,
-      "percent": 4
-    },
-    {
-      "id": "code_review",
-      "label": "Code Review",
       "count": 3,
       "percent": 4
     },
@@ -210,11 +210,11 @@
       "percent": 1
     }
   ],
-  "averageEstimatedMinutes": 14,
-  "totalEstimatedMinutes": 1180,
-  "currentStreak": 84,
-  "longestStreak": 84,
-  "archiveSpanDays": 84,
+  "averageEstimatedMinutes": 14.1,
+  "totalEstimatedMinutes": 1195,
+  "currentStreak": 85,
+  "longestStreak": 85,
+  "archiveSpanDays": 85,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"
