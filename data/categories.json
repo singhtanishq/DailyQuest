@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-23T23:31:36.923Z",
+  "generatedAt": "2026-12-24T23:16:42.409Z",
   "categories": [
     {
       "id": "coding",
@@ -188,9 +188,9 @@
       "description": "Language semantics, the standard library, mutability traps and idiomatic patterns — the details that separate Python you can write from Python you can trust.",
       "icon": "file-code",
       "group": "Languages & Frameworks",
-      "questCount": 5,
+      "questCount": 6,
       "difficultyDistribution": {
-        "easy": 3,
+        "easy": 4,
         "intermediate": 2
       },
       "skills": [
@@ -198,7 +198,8 @@
         "Data modeling",
         "Correct comparison operators",
         "Reading comprehensions",
-        "Concurrency model reasoning"
+        "Concurrency model reasoning",
+        "Mutable vs immutable types"
       ],
       "topTags": [
         "python",
@@ -208,7 +209,7 @@
         "design",
         "dicts"
       ],
-      "latestQuestDate": "2026-12-20"
+      "latestQuestDate": "2026-12-25"
     },
     {
       "id": "javascript",

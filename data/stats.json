@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-23T23:31:36.923Z",
-  "totalQuests": 85,
-  "currentSequence": 85,
-  "latestQuestDate": "2026-12-24",
+  "generatedAt": "2026-12-24T23:16:42.409Z",
+  "totalQuests": 86,
+  "currentSequence": 86,
+  "latestQuestDate": "2026-12-25",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 5,
@@ -17,7 +17,7 @@
     "debugging": 10,
     "architecture": 3,
     "web": 4,
-    "python": 5,
+    "python": 6,
     "regex": 2,
     "system_design": 2,
     "git": 2,
@@ -36,7 +36,7 @@
   "byDifficulty": {
     "intermediate": 43,
     "hard": 11,
-    "easy": 31
+    "easy": 32
   },
   "byType": {
     "sql": 5,
@@ -46,7 +46,7 @@
     "performance": 6,
     "debugging": 11,
     "architecture": 3,
-    "output_prediction": 7,
+    "output_prediction": 8,
     "regex": 2,
     "system_design": 2,
     "git": 2,
@@ -86,8 +86,8 @@
     {
       "id": "python",
       "label": "Python",
-      "count": 5,
-      "percent": 6
+      "count": 6,
+      "percent": 7
     },
     {
       "id": "sql",
@@ -117,25 +117,25 @@
       "id": "architecture",
       "label": "Architecture",
       "count": 3,
-      "percent": 4
+      "percent": 3
     },
     {
       "id": "logic",
       "label": "Logic",
       "count": 3,
-      "percent": 4
+      "percent": 3
     },
     {
       "id": "networking",
       "label": "Networking",
       "count": 3,
-      "percent": 4
+      "percent": 3
     },
     {
       "id": "output_prediction",
       "label": "Output Prediction",
       "count": 3,
-      "percent": 4
+      "percent": 3
     },
     {
       "id": "apis",
@@ -210,11 +210,11 @@
       "percent": 1
     }
   ],
-  "averageEstimatedMinutes": 14.1,
-  "totalEstimatedMinutes": 1195,
-  "currentStreak": 85,
-  "longestStreak": 85,
-  "archiveSpanDays": 85,
+  "averageEstimatedMinutes": 14,
+  "totalEstimatedMinutes": 1203,
+  "currentStreak": 86,
+  "longestStreak": 86,
+  "archiveSpanDays": 86,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

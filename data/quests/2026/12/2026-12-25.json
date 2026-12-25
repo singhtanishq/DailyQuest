@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-25",
+  "date": "2026-12-25",
+  "sequenceNumber": 86,
+  "slug": "2026-12-25-the-immutable-refusal",
+  "title": "The Immutable Refusal",
+  "shortTitle": "The Immutable Refusal",
+  "subtitle": "Which line explodes, and why?",
+  "description": "Tuples refuse item assignment — lists accept it.",
+  "category": "python",
+  "subcategories": [
+    "types"
+  ],
+  "challengeType": "output_prediction",
+  "difficulty": "easy",
+  "difficultyScore": 2,
+  "estimatedMinutes": 8,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 2,
+  "implementationComplexity": 1,
+  "concepts": [
+    "mutability",
+    "tuples"
+  ],
+  "tags": [
+    "python",
+    "mutability"
+  ],
+  "skills": [
+    "Mutable vs immutable types"
+  ],
+  "prompt": "```python\npoint = (3, 4)\nitems = [3, 4]\n\nitems[0] = 10        # line A\npoint[0] = 10        # line B\n```\n\nWhat is the result of running this script?\n\n**A.** Line A succeeds; line B raises a TypeError\n**B.** Both lines raise a TypeError\n**C.** Line A raises a TypeError; line B succeeds\n**D.** Both lines succeed",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "Line A succeeds; line B raises a TypeError",
+    "Both lines raise a TypeError",
+    "Line A raises a TypeError; line B succeeds",
+    "Both lines succeed"
+  ],
+  "correctOptionIndex": 0,
+  "examples": [],
+  "hints": [
+    "Which of the two types is hashable and can be a dict key?",
+    "Immutability means the object cannot change — not that the name cannot be rebound."
+  ],
+  "solution": {
+    "summary": "The correct answer is A — Line A succeeds; line B raises a TypeError",
+    "answer": "Line A succeeds; line B raises a TypeError",
+    "reasoning": [
+      "Mutability is a property of the TYPE, not the variable binding.",
+      "Tuples support indexing and iteration but not item assignment.",
+      "To \"modify\" a tuple you build a new one: point = (10,) + point[1:]."
+    ],
+    "whyNot": [
+      "Both lines raise a TypeError — List mutation is a core feature of lists.",
+      "Line A raises a TypeError; line B succeeds — It is the opposite: the list accepts the write, the tuple refuses it.",
+      "Both lines succeed — Tuple immutability is enforced at runtime by the type itself."
+    ]
+  },
+  "learningObjectives": [
+    "Distinguish mutable and immutable built-ins",
+    "Predict TypeError sources"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-11-11",
+    "dq-2026-11-22",
+    "dq-2026-12-20"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "py.mutability-error",
+  "generatorVersion": "1.0.0",
+  "seed": "7bd70a9425a8bdcacab7dedd69e160726b625e49d0e7e4b1a13f8970f7386116",
+  "paramsSignature": "v1",
+  "contentHash": "1e07031e3f754dda2a7284e747cdb057520d194a669d90ae747f881a8f843943",
+  "createdAt": "2026-12-24T23:16:42.404Z",
+  "updatedAt": "2026-12-24T23:16:42.404Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-24T23:16:42.404Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

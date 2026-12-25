@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-23T23:31:36.923Z",
+  "generatedAt": "2026-12-24T23:16:42.409Z",
   "quest": {
-    "id": "dq-2026-12-24",
-    "date": "2026-12-24",
-    "sequenceNumber": 85,
-    "slug": "2026-12-24-the-assembled-search",
-    "title": "The Assembled Search",
-    "shortTitle": "The Assembled Search",
-    "description": "A search endpoint that concatenates user input into SQL.",
-    "category": "code_review",
-    "challengeType": "code_review",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 15,
+    "id": "dq-2026-12-25",
+    "date": "2026-12-25",
+    "sequenceNumber": 86,
+    "slug": "2026-12-25-the-immutable-refusal",
+    "title": "The Immutable Refusal",
+    "shortTitle": "The Immutable Refusal",
+    "description": "Tuples refuse item assignment — lists accept it.",
+    "category": "python",
+    "challengeType": "output_prediction",
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 8,
     "concepts": [
-      "sql injection",
-      "parameterization"
+      "mutability",
+      "tuples"
     ],
     "tags": [
-      "security",
-      "databases"
+      "python",
+      "mutability"
     ],
-    "contentHash": "bd8e18b9fad12fcaaf76bf7e683d8215cd6e078a41c0a25bd208de424ea7fc9d",
-    "fpc": "bd8e18b9fad12fca",
-    "fpt": "5f141d3c2373a93b",
-    "fpp": "f7f6bc7c86eb5240"
+    "contentHash": "1e07031e3f754dda2a7284e747cdb057520d194a669d90ae747f881a8f843943",
+    "fpc": "1e07031e3f754dda",
+    "fpt": "62f907493fcff322",
+    "fpp": "723bd7ecb1c77e9d"
   }
 }

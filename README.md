@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#085 — The Assembled Search](https://singhtanishq.github.io/DailyQuest/quest/2026-12-24-the-assembled-search)
-> December 24, 2026 · `code_review` · `intermediate` · 15 min
+> **Today’s quest:** [#086 — The Immutable Refusal](https://singhtanishq.github.io/DailyQuest/quest/2026-12-25-the-immutable-refusal)
+> December 25, 2026 · `python` · `easy` · 8 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---
