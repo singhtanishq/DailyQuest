@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T23:13:10.537Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-12-26",
+  "sequenceNumber": 87,
+  "title": "The Three Identical Logs",
+  "category": "debugging",
+  "difficulty": "intermediate",
+  "templateId": "debug.closure-loop",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from debug.list-aliasing duplicates dq-2026-12-09; rotating",
+    "attempt 2: candidate from sql.customers-no-orders duplicates dq-2026-12-03; rotating",
+    "attempt 3: candidate from cr.partial-failure duplicates dq-2026-11-17; rotating"
+  ],
+  "durationMs": 0
+}

@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#086 — The Immutable Refusal](https://singhtanishq.github.io/DailyQuest/quest/2026-12-25-the-immutable-refusal)
-> December 25, 2026 · `python` · `easy` · 8 min
+> **Today’s quest:** [#087 — The Three Identical Logs](https://singhtanishq.github.io/DailyQuest/quest/2026-12-26-the-three-identical-logs)
+> December 26, 2026 · `debugging` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

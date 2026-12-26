@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-26",
+  "date": "2026-12-26",
+  "sequenceNumber": 87,
+  "slug": "2026-12-26-the-three-identical-logs",
+  "title": "The Three Identical Logs",
+  "shortTitle": "The Three Identical Logs",
+  "subtitle": "Every callback remembers the same number.",
+  "description": "Three callbacks should each remember their own loop index — instead they all report the final value.",
+  "category": "debugging",
+  "subcategories": [
+    "javascript"
+  ],
+  "challengeType": "debugging",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "closures",
+    "var hoisting"
+  ],
+  "tags": [
+    "javascript",
+    "closures"
+  ],
+  "skills": [
+    "Closure capture semantics"
+  ],
+  "prompt": "**Expected behaviour:** The three closures capture distinct loop values, printing `[0, 1, 2]`.\n\n**Actual behaviour:** All three closures print the final loop value: `[3, 3, 3]`.\n\n```javascript\nfunction makeCounters() {\n  const fns = [];\n  for (var i = 0; i < 3; i++) {\n    fns.push(() => i);\n  }\n  return fns.map((fn) => fn());\n}\n\nconsole.log(makeCounters()); // expected [0, 1, 2]\n```\n\nIdentify the bug, explain why it causes the observed behaviour, and fix it.",
+  "instructions": [
+    "Reproduce the failure mentally or locally.",
+    "Pinpoint the exact line and mechanism of the bug.",
+    "Write the minimal fix that restores the expected behaviour."
+  ],
+  "constraints": [
+    "Do not redesign the function unless the bug requires it."
+  ],
+  "examples": [],
+  "hints": [
+    "What is the scope of a variable declared with `var`?",
+    "When do the closures read `i`, and what is its value by then?"
+  ],
+  "solution": {
+    "summary": "`var` declares one function-scoped binding shared by every iteration. Each closure captures a reference to that single binding, and by the time the callbacks run, the loop has finished and `i` is 3.",
+    "approach": [
+      "`var i` creates a single binding whose scope is the whole function, not the iteration.",
+      "Arrow functions capture variables by reference, not by value.",
+      "All three closures point at the same `i`, which ends the loop at 3.",
+      "`let` declares a fresh binding per iteration (the spec defines it that way), giving each closure its own `i`."
+    ],
+    "code": {
+      "language": "javascript",
+      "label": "Corrected implementation",
+      "code": "function makeCounters() {\n  const fns = [];\n  for (let i = 0; i < 3; i++) {\n    fns.push(() => i);\n  }\n  return fns.map((fn) => fn());\n}\n\nconsole.log(makeCounters()); // [0, 1, 2]"
+    },
+    "commonMistakes": [
+      "Wrapping the callback in an IIFE `(function(j){ ... })(i)` fixes it too, but `let` is the modern fix.",
+      "Blaming the arrow function — the culprit is the `var`."
+    ]
+  },
+  "learningObjectives": [
+    "Explain function-scoped vs. block-scoped bindings",
+    "Fix closure-capture bugs with `let`"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-12-09",
+    "dq-2026-12-14",
+    "dq-2026-12-15"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "debug.closure-loop",
+  "generatorVersion": "1.0.0",
+  "seed": "fe309d13f18b44ce20d3a566b78b7996e53805c565defad846b86b9e945bc013",
+  "paramsSignature": "v1",
+  "contentHash": "11e21b72ce3390f15c087b9d261518640f02d2c64ffcec7cfeb372efa9c04432",
+  "createdAt": "2026-12-25T23:13:10.537Z",
+  "updatedAt": "2026-12-25T23:13:10.537Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-25T23:13:10.537Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

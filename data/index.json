@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-24T23:16:42.409Z",
+  "generatedAt": "2026-12-25T23:13:10.554Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -2211,6 +2211,32 @@
       "fpc": "1e07031e3f754dda",
       "fpt": "62f907493fcff322",
       "fpp": "723bd7ecb1c77e9d"
+    },
+    {
+      "id": "dq-2026-12-26",
+      "date": "2026-12-26",
+      "sequenceNumber": 87,
+      "slug": "2026-12-26-the-three-identical-logs",
+      "title": "The Three Identical Logs",
+      "shortTitle": "The Three Identical Logs",
+      "description": "Three callbacks should each remember their own loop index — instead they all report the final value.",
+      "category": "debugging",
+      "challengeType": "debugging",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 15,
+      "concepts": [
+        "closures",
+        "var hoisting"
+      ],
+      "tags": [
+        "javascript",
+        "closures"
+      ],
+      "contentHash": "11e21b72ce3390f15c087b9d261518640f02d2c64ffcec7cfeb372efa9c04432",
+      "fpc": "11e21b72ce3390f1",
+      "fpt": "ff9d3ed48148f5bf",
+      "fpp": "20f9ba9987c91d0b"
     }
   ]
 }
