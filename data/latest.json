@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-25T23:13:10.554Z",
+  "generatedAt": "2026-12-26T22:26:12.583Z",
   "quest": {
-    "id": "dq-2026-12-26",
-    "date": "2026-12-26",
-    "sequenceNumber": 87,
-    "slug": "2026-12-26-the-three-identical-logs",
-    "title": "The Three Identical Logs",
-    "shortTitle": "The Three Identical Logs",
-    "description": "Three callbacks should each remember their own loop index — instead they all report the final value.",
-    "category": "debugging",
-    "challengeType": "debugging",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 15,
+    "id": "dq-2026-12-27",
+    "date": "2026-12-27",
+    "sequenceNumber": 88,
+    "slug": "2026-12-27-the-runner-up-amount",
+    "title": "The Runner-Up Amount",
+    "shortTitle": "The Runner-Up Amount",
+    "description": "A classic interview question: the second-highest distinct value.",
+    "category": "sql",
+    "challengeType": "sql",
+    "difficulty": "hard",
+    "difficultyScore": 4,
+    "estimatedMinutes": 20,
     "concepts": [
-      "closures",
-      "var hoisting"
+      "subqueries",
+      "aggregation"
     ],
     "tags": [
-      "javascript",
-      "closures"
+      "subqueries",
+      "aggregation"
     ],
-    "contentHash": "11e21b72ce3390f15c087b9d261518640f02d2c64ffcec7cfeb372efa9c04432",
-    "fpc": "11e21b72ce3390f1",
-    "fpt": "ff9d3ed48148f5bf",
-    "fpp": "20f9ba9987c91d0b"
+    "contentHash": "cbcaa5d2512658689542b58c9c8f593ede9d897199f87e79bda19286f9bc8eb0",
+    "fpc": "cbcaa5d251265868",
+    "fpt": "ead31fadff3de5c1",
+    "fpp": "13021245ff4ad418"
   }
 }

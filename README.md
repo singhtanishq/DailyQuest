@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#087 — The Three Identical Logs](https://singhtanishq.github.io/DailyQuest/quest/2026-12-26-the-three-identical-logs)
-> December 26, 2026 · `debugging` · `intermediate` · 15 min
+> **Today’s quest:** [#088 — The Runner-Up Amount](https://singhtanishq.github.io/DailyQuest/quest/2026-12-27-the-runner-up-amount)
+> December 27, 2026 · `sql` · `hard` · 20 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-27",
+  "date": "2026-12-27",
+  "sequenceNumber": 88,
+  "slug": "2026-12-27-the-runner-up-amount",
+  "title": "The Runner-Up Amount",
+  "shortTitle": "The Runner-Up Amount",
+  "subtitle": "Second distinct maximum, without OFFSET tricks.",
+  "description": "A classic interview question: the second-highest distinct value.",
+  "category": "sql",
+  "subcategories": [
+    "subqueries"
+  ],
+  "challengeType": "sql",
+  "difficulty": "hard",
+  "difficultyScore": 4,
+  "estimatedMinutes": 20,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 4,
+  "implementationComplexity": 4,
+  "concepts": [
+    "subqueries",
+    "aggregation"
+  ],
+  "tags": [
+    "subqueries",
+    "aggregation"
+  ],
+  "skills": [
+    "Nested aggregates"
+  ],
+  "prompt": "You are working with the following schema (SQLite):\n\n```sql\nCREATE TABLE users (\n  id INTEGER PRIMARY KEY,\n  name TEXT NOT NULL,\n  city TEXT NOT NULL\n);\n\nCREATE TABLE orders (\n  id INTEGER PRIMARY KEY,\n  user_id INTEGER NOT NULL REFERENCES users(id),\n  amount_cents INTEGER NOT NULL,\n  status TEXT NOT NULL CHECK (status IN ('paid', 'pending', 'refunded')),\n  created_at TEXT NOT NULL\n);\n\nINSERT INTO users (id, name, city) VALUES\n  (1, 'Ada',    'London'),\n  (2, 'Grace',  'Berlin'),\n  (3, 'Linus',  'Helsinki'),\n  (4, 'Edsger', 'Berlin');\n\nINSERT INTO orders (id, user_id, amount_cents, status, created_at) VALUES\n  (101, 1,  12000, 'paid',     '2026-01-05'),\n  (102, 1,   8050, 'refunded', '2026-01-07'),\n  (103, 2,  20000, 'paid',     '2026-01-09'),\n  (104, 3,   4500, 'pending',  '2026-01-11'),\n  (105, 2,   6000, 'paid',     '2026-01-15'),\n  (106, 99,  7000, 'paid',     '2026-01-20');\n```\n\nReturn the second **distinct** highest `amount_cents` among paid orders, as column `second_highest`. If no second value exists, the query should return one row with NULL.",
+  "instructions": [
+    "Write a single SQL query that produces the requested result."
+  ],
+  "constraints": [
+    "The query must be deterministic and must not modify the database."
+  ],
+  "examples": [],
+  "hints": [
+    "What is the maximum, and what are you really asked to maximize over?",
+    "Two-level MAX is a clean pattern: max of \"everything below the max\"."
+  ],
+  "solution": {
+    "summary": "The reference query is:",
+    "code": {
+      "language": "sql",
+      "label": "Reference query",
+      "code": "SELECT MAX(amount_cents) AS second_highest\nFROM orders\nWHERE status = 'paid'\n  AND amount_cents < (\n    SELECT MAX(amount_cents) FROM orders WHERE status = 'paid'\n  );"
+    },
+    "reasoning": [
+      "Paid amounts are 12000, 20000, 6000, 7000 — distinct maximum is 20000.",
+      "The inner query computes 20000; the outer MAX then runs over amounts strictly below it, yielding 12000.",
+      "MAX over an empty set returns NULL (not zero rows), so the \"no runner-up\" case is naturally handled."
+    ],
+    "commonMistakes": [
+      "Using LIMIT 1 OFFSET 1 without handling ties — duplicates shift the offset.",
+      "Forgetting DISTINCT semantics when duplicates of the maximum exist."
+    ]
+  },
+  "learningObjectives": [
+    "Solve top-N-without-OFFSET problems",
+    "Know MAX’s empty-set behaviour"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-15",
+    "dq-2026-10-16",
+    "dq-2026-12-03"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "sql.second-highest",
+  "generatorVersion": "1.0.0",
+  "seed": "493a0b2ba15077dbfe593271a93772fa661cc90d12ab2b656581871280ee564c",
+  "paramsSignature": "v1",
+  "contentHash": "cbcaa5d2512658689542b58c9c8f593ede9d897199f87e79bda19286f9bc8eb0",
+  "createdAt": "2026-12-26T22:26:12.555Z",
+  "updatedAt": "2026-12-26T22:26:12.555Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-26T22:26:12.555Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced",
+      "verification-sqlite"
+    ]
+  }
+}

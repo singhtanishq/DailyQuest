@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-25T23:13:10.554Z",
-  "totalQuests": 87,
-  "currentSequence": 87,
-  "latestQuestDate": "2026-12-26",
+  "generatedAt": "2026-12-26T22:26:12.583Z",
+  "totalQuests": 88,
+  "currentSequence": 88,
+  "latestQuestDate": "2026-12-27",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
-    "sql": 5,
+    "sql": 6,
     "typescript": 1,
     "cybersecurity": 2,
     "coding": 7,
@@ -35,11 +35,11 @@
   },
   "byDifficulty": {
     "intermediate": 44,
-    "hard": 11,
+    "hard": 12,
     "easy": 32
   },
   "byType": {
-    "sql": 5,
+    "sql": 6,
     "reasoning": 16,
     "cybersecurity": 3,
     "coding": 12,
@@ -92,8 +92,8 @@
     {
       "id": "sql",
       "label": "SQL",
-      "count": 5,
-      "percent": 6
+      "count": 6,
+      "percent": 7
     },
     {
       "id": "code_review",
@@ -210,11 +210,11 @@
       "percent": 1
     }
   ],
-  "averageEstimatedMinutes": 14,
-  "totalEstimatedMinutes": 1218,
-  "currentStreak": 87,
-  "longestStreak": 87,
-  "archiveSpanDays": 87,
+  "averageEstimatedMinutes": 14.1,
+  "totalEstimatedMinutes": 1238,
+  "currentStreak": 88,
+  "longestStreak": 88,
+  "archiveSpanDays": 88,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"
