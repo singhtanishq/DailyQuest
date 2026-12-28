@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T22:40:25.680Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-12-28",
+  "sequenceNumber": 89,
+  "title": "The Unwound Commit",
+  "category": "git",
+  "difficulty": "intermediate",
+  "templateId": "git.reset-mixed",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from debug.missing-await duplicates dq-2026-11-12; rotating",
+    "attempt 2: candidate from arch.data-ownership duplicates dq-2026-10-11; rotating"
+  ],
+  "durationMs": 0
+}

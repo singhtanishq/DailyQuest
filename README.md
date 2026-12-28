@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#088 — The Runner-Up Amount](https://singhtanishq.github.io/DailyQuest/quest/2026-12-27-the-runner-up-amount)
-> December 27, 2026 · `sql` · `hard` · 20 min
+> **Today’s quest:** [#089 — The Unwound Commit](https://singhtanishq.github.io/DailyQuest/quest/2026-12-28-the-unwound-commit)
+> December 28, 2026 · `git` · `intermediate` · 15 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

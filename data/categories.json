@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-26T22:26:12.583Z",
+  "generatedAt": "2026-12-27T22:40:25.732Z",
   "categories": [
     {
       "id": "coding",
@@ -420,20 +420,23 @@
       "description": "Reset versus revert, rebase semantics, reflog recovery and conflict resolution. Git quests check your mental model of what actually happens to commits.",
       "icon": "git-branch",
       "group": "Systems & Tooling",
-      "questCount": 2,
+      "questCount": 3,
       "difficultyDistribution": {
-        "hard": 2
+        "hard": 2,
+        "intermediate": 1
       },
       "skills": [
         "Disaster recovery",
-        "Commit grafting"
+        "Commit grafting",
+        "Reset semantics"
       ],
       "topTags": [
         "cherry-pick",
         "recovery",
-        "reflog"
+        "reflog",
+        "reset"
       ],
-      "latestQuestDate": "2026-11-10"
+      "latestQuestDate": "2026-12-28"
     },
     {
       "id": "devops",

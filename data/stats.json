@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-26T22:26:12.583Z",
-  "totalQuests": 88,
-  "currentSequence": 88,
-  "latestQuestDate": "2026-12-27",
+  "generatedAt": "2026-12-27T22:40:25.732Z",
+  "totalQuests": 89,
+  "currentSequence": 89,
+  "latestQuestDate": "2026-12-28",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 6,
@@ -20,7 +20,7 @@
     "python": 6,
     "regex": 2,
     "system_design": 2,
-    "git": 2,
+    "git": 3,
     "javascript": 7,
     "linux": 2,
     "security_analysis": 1,
@@ -34,7 +34,7 @@
     "devops": 1
   },
   "byDifficulty": {
-    "intermediate": 44,
+    "intermediate": 45,
     "hard": 12,
     "easy": 32
   },
@@ -49,7 +49,7 @@
     "output_prediction": 8,
     "regex": 2,
     "system_design": 2,
-    "git": 2,
+    "git": 3,
     "linux": 2,
     "security_analysis": 1,
     "networking": 2,
@@ -63,7 +63,7 @@
       "id": "debugging",
       "label": "Debugging",
       "count": 11,
-      "percent": 13
+      "percent": 12
     },
     {
       "id": "algorithms",
@@ -99,23 +99,29 @@
       "id": "code_review",
       "label": "Code Review",
       "count": 4,
-      "percent": 5
+      "percent": 4
     },
     {
       "id": "performance",
       "label": "Performance",
       "count": 4,
-      "percent": 5
+      "percent": 4
     },
     {
       "id": "web",
       "label": "Web Platform",
       "count": 4,
-      "percent": 5
+      "percent": 4
     },
     {
       "id": "architecture",
       "label": "Architecture",
+      "count": 3,
+      "percent": 3
+    },
+    {
+      "id": "git",
+      "label": "Git",
       "count": 3,
       "percent": 3
     },
@@ -152,12 +158,6 @@
     {
       "id": "general_tech",
       "label": "General Tech",
-      "count": 2,
-      "percent": 2
-    },
-    {
-      "id": "git",
-      "label": "Git",
       "count": 2,
       "percent": 2
     },
@@ -211,10 +211,10 @@
     }
   ],
   "averageEstimatedMinutes": 14.1,
-  "totalEstimatedMinutes": 1238,
-  "currentStreak": 88,
-  "longestStreak": 88,
-  "archiveSpanDays": 88,
+  "totalEstimatedMinutes": 1253,
+  "currentStreak": 89,
+  "longestStreak": 89,
+  "archiveSpanDays": 89,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

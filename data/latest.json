@@ -1,31 +1,30 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-26T22:26:12.583Z",
+  "generatedAt": "2026-12-27T22:40:25.732Z",
   "quest": {
-    "id": "dq-2026-12-27",
-    "date": "2026-12-27",
-    "sequenceNumber": 88,
-    "slug": "2026-12-27-the-runner-up-amount",
-    "title": "The Runner-Up Amount",
-    "shortTitle": "The Runner-Up Amount",
-    "description": "A classic interview question: the second-highest distinct value.",
-    "category": "sql",
-    "challengeType": "sql",
-    "difficulty": "hard",
-    "difficultyScore": 4,
-    "estimatedMinutes": 20,
+    "id": "dq-2026-12-28",
+    "date": "2026-12-28",
+    "sequenceNumber": 89,
+    "slug": "2026-12-28-the-unwound-commit",
+    "title": "The Unwound Commit",
+    "shortTitle": "The Unwound Commit",
+    "description": "Predict the exact state after git reset --mixed HEAD~1.",
+    "category": "git",
+    "challengeType": "git",
+    "difficulty": "intermediate",
+    "difficultyScore": 3,
+    "estimatedMinutes": 15,
     "concepts": [
-      "subqueries",
-      "aggregation"
+      "reset modes",
+      "staging area"
     ],
     "tags": [
-      "subqueries",
-      "aggregation"
+      "reset"
     ],
-    "contentHash": "cbcaa5d2512658689542b58c9c8f593ede9d897199f87e79bda19286f9bc8eb0",
-    "fpc": "cbcaa5d251265868",
-    "fpt": "ead31fadff3de5c1",
-    "fpp": "13021245ff4ad418"
+    "contentHash": "3b4c22c0b42ad2eb4cd73b622c8ace0f2dc6b6f6fe63ccfc6773e3fe252256bc",
+    "fpc": "3b4c22c0b42ad2eb",
+    "fpt": "f9dc4e40ad019784",
+    "fpp": "0d8ab92e69d929ad"
   }
 }

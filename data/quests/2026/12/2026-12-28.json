@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-28",
+  "date": "2026-12-28",
+  "sequenceNumber": 89,
+  "slug": "2026-12-28-the-unwound-commit",
+  "title": "The Unwound Commit",
+  "shortTitle": "The Unwound Commit",
+  "subtitle": "reset --mixed: history yes, files no.",
+  "description": "Predict the exact state after git reset --mixed HEAD~1.",
+  "category": "git",
+  "subcategories": [
+    "history"
+  ],
+  "challengeType": "git",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 15,
+  "conceptComplexity": 2,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 3,
+  "concepts": [
+    "reset modes",
+    "staging area"
+  ],
+  "tags": [
+    "reset"
+  ],
+  "skills": [
+    "Reset semantics"
+  ],
+  "prompt": "A repository has two commits: \"first\" adds f.txt containing `one`, \"second\" appends `two` to it. The developer then runs `git reset --mixed HEAD~1`.\n\nAfter the reset: how many commits are on main, what does the log’s subject list look like, and what does f.txt contain in the working tree?",
+  "instructions": [
+    "Reason about the repository state after the command sequence."
+  ],
+  "constraints": [],
+  "examples": [],
+  "hints": [
+    "The three reset modes differ in how many of the three trees (HEAD, index, worktree) they rewind.",
+    "Which mode is the default?"
+  ],
+  "solution": {
+    "summary": "--mixed moves the BRANCH pointer back one commit and resets the index, but leaves the working tree untouched.",
+    "reasoning": [
+      "--mixed moves the BRANCH pointer back one commit and resets the index, but leaves the working tree untouched.",
+      "Result: one commit (\"first\"), the \"second\" change is unstaged, and f.txt still contains both lines on disk.",
+      "--soft would keep the change STAGED; --hard would discard it from the working tree as well."
+    ],
+    "commonMistakes": [
+      "Believing reset deletes your file changes — only --hard touches the working tree.",
+      "Confusing what happens to the index: --mixed unstages, --soft does not."
+    ]
+  },
+  "learningObjectives": [
+    "Differentiate soft, mixed and hard resets",
+    "Reason in the three-trees model"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-23",
+    "dq-2026-11-10"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "git.reset-mixed",
+  "generatorVersion": "1.0.0",
+  "seed": "96ff070281cb1ec4b3d6ee8bc040eeb1cb3595e7362c5bc80eb39e2daf4f9362",
+  "paramsSignature": "v1",
+  "contentHash": "3b4c22c0b42ad2eb4cd73b622c8ace0f2dc6b6f6fe63ccfc6773e3fe252256bc",
+  "createdAt": "2026-12-27T22:40:25.680Z",
+  "updatedAt": "2026-12-27T22:40:25.680Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-27T22:40:25.680Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced",
+      "verification-git"
+    ]
+  }
+}
