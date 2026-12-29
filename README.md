@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#089 — The Unwound Commit](https://singhtanishq.github.io/DailyQuest/quest/2026-12-28-the-unwound-commit)
-> December 28, 2026 · `git` · `intermediate` · 15 min
+> **Today’s quest:** [#090 — The Two-Faced Operator](https://singhtanishq.github.io/DailyQuest/quest/2026-12-29-the-two-faced-operator)
+> December 29, 2026 · `output_prediction` · `easy` · 5 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

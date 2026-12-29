@@ -1,30 +1,31 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-27T22:40:25.732Z",
+  "generatedAt": "2026-12-29T02:06:04.058Z",
   "quest": {
-    "id": "dq-2026-12-28",
-    "date": "2026-12-28",
-    "sequenceNumber": 89,
-    "slug": "2026-12-28-the-unwound-commit",
-    "title": "The Unwound Commit",
-    "shortTitle": "The Unwound Commit",
-    "description": "Predict the exact state after git reset --mixed HEAD~1.",
-    "category": "git",
-    "challengeType": "git",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 15,
+    "id": "dq-2026-12-29",
+    "date": "2026-12-29",
+    "sequenceNumber": 90,
+    "slug": "2026-12-29-the-two-faced-operator",
+    "title": "The Two-Faced Operator",
+    "shortTitle": "The Two-Faced Operator",
+    "description": "Addition and subtraction treat the string \"5\" very differently.",
+    "category": "output_prediction",
+    "challengeType": "output_prediction",
+    "difficulty": "easy",
+    "difficultyScore": 2,
+    "estimatedMinutes": 5,
     "concepts": [
-      "reset modes",
-      "staging area"
+      "type coercion",
+      "operator overloading"
     ],
     "tags": [
-      "reset"
+      "javascript",
+      "coercion"
     ],
-    "contentHash": "3b4c22c0b42ad2eb4cd73b622c8ace0f2dc6b6f6fe63ccfc6773e3fe252256bc",
-    "fpc": "3b4c22c0b42ad2eb",
-    "fpt": "f9dc4e40ad019784",
-    "fpp": "0d8ab92e69d929ad"
+    "contentHash": "9fdaab508e7c1395501cc0fbbf181d5aad749a8eb76f6ffd6afd6ac08b158fe5",
+    "fpc": "9fdaab508e7c1395",
+    "fpt": "ecd0c9f62814c752",
+    "fpp": "358a0e393f678c7f"
   }
 }

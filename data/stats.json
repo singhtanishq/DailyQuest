@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-27T22:40:25.732Z",
-  "totalQuests": 89,
-  "currentSequence": 89,
-  "latestQuestDate": "2026-12-28",
+  "generatedAt": "2026-12-29T02:06:04.058Z",
+  "totalQuests": 90,
+  "currentSequence": 90,
+  "latestQuestDate": "2026-12-29",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 6,
@@ -28,7 +28,7 @@
     "code_review": 4,
     "databases": 1,
     "general_tech": 2,
-    "output_prediction": 3,
+    "output_prediction": 4,
     "apis": 2,
     "logic": 3,
     "devops": 1
@@ -36,7 +36,7 @@
   "byDifficulty": {
     "intermediate": 45,
     "hard": 12,
-    "easy": 32
+    "easy": 33
   },
   "byType": {
     "sql": 6,
@@ -46,7 +46,7 @@
     "performance": 6,
     "debugging": 12,
     "architecture": 3,
-    "output_prediction": 8,
+    "output_prediction": 9,
     "regex": 2,
     "system_design": 2,
     "git": 3,
@@ -102,6 +102,12 @@
       "percent": 4
     },
     {
+      "id": "output_prediction",
+      "label": "Output Prediction",
+      "count": 4,
+      "percent": 4
+    },
+    {
       "id": "performance",
       "label": "Performance",
       "count": 4,
@@ -134,12 +140,6 @@
     {
       "id": "networking",
       "label": "Networking",
-      "count": 3,
-      "percent": 3
-    },
-    {
-      "id": "output_prediction",
-      "label": "Output Prediction",
       "count": 3,
       "percent": 3
     },
@@ -210,11 +210,11 @@
       "percent": 1
     }
   ],
-  "averageEstimatedMinutes": 14.1,
-  "totalEstimatedMinutes": 1253,
-  "currentStreak": 89,
-  "longestStreak": 89,
-  "archiveSpanDays": 89,
+  "averageEstimatedMinutes": 14,
+  "totalEstimatedMinutes": 1258,
+  "currentStreak": 90,
+  "longestStreak": 90,
+  "archiveSpanDays": 90,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

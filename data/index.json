@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-27T22:40:25.732Z",
+  "generatedAt": "2026-12-29T02:06:04.058Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -2288,6 +2288,32 @@
       "fpc": "3b4c22c0b42ad2eb",
       "fpt": "f9dc4e40ad019784",
       "fpp": "0d8ab92e69d929ad"
+    },
+    {
+      "id": "dq-2026-12-29",
+      "date": "2026-12-29",
+      "sequenceNumber": 90,
+      "slug": "2026-12-29-the-two-faced-operator",
+      "title": "The Two-Faced Operator",
+      "shortTitle": "The Two-Faced Operator",
+      "description": "Addition and subtraction treat the string \"5\" very differently.",
+      "category": "output_prediction",
+      "challengeType": "output_prediction",
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "estimatedMinutes": 5,
+      "concepts": [
+        "type coercion",
+        "operator overloading"
+      ],
+      "tags": [
+        "javascript",
+        "coercion"
+      ],
+      "contentHash": "9fdaab508e7c1395501cc0fbbf181d5aad749a8eb76f6ffd6afd6ac08b158fe5",
+      "fpc": "9fdaab508e7c1395",
+      "fpt": "ecd0c9f62814c752",
+      "fpp": "358a0e393f678c7f"
     }
   ]
 }
