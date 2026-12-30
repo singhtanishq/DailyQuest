@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-29T02:06:04.058Z",
+  "generatedAt": "2026-12-29T23:56:58.519Z",
   "categories": [
     {
       "id": "coding",
@@ -317,11 +317,17 @@
       "description": "Methods, status codes, caching, headers, cookies and TLS semantics. HTTP quests demand precision: what does the protocol actually specify, and what do servers actually do?",
       "icon": "arrow-left-right",
       "group": "Web & APIs",
-      "questCount": 0,
-      "difficultyDistribution": {},
-      "skills": [],
-      "topTags": [],
-      "latestQuestDate": null
+      "questCount": 1,
+      "difficultyDistribution": {
+        "intermediate": 1
+      },
+      "skills": [
+        "Redirect semantics"
+      ],
+      "topTags": [
+        "redirects"
+      ],
+      "latestQuestDate": "2026-12-30"
     },
     {
       "id": "apis",

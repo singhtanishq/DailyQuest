@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-29T02:06:04.058Z",
+  "generatedAt": "2026-12-29T23:56:58.519Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -2314,6 +2314,31 @@
       "fpc": "9fdaab508e7c1395",
       "fpt": "ecd0c9f62814c752",
       "fpp": "358a0e393f678c7f"
+    },
+    {
+      "id": "dq-2026-12-30",
+      "date": "2026-12-30",
+      "sequenceNumber": 91,
+      "slug": "2026-12-30-the-moving-van",
+      "title": "The Moving Van",
+      "shortTitle": "The Moving Van",
+      "description": "301, 302, 307 and 308 differ in cacheability and method survival.",
+      "category": "http",
+      "challengeType": "http",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 12,
+      "concepts": [
+        "redirects",
+        "status codes"
+      ],
+      "tags": [
+        "redirects"
+      ],
+      "contentHash": "760b655a00ca4b9795a40f33da9343bef7d2255ed7c92d6d724ee06b5fa3b4ef",
+      "fpc": "760b655a00ca4b97",
+      "fpt": "cb861b3d69b68619",
+      "fpp": "2e4f7d2a7186cb94"
     }
   ]
 }

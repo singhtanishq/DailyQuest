@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2026-12-30",
+  "date": "2026-12-30",
+  "sequenceNumber": 91,
+  "slug": "2026-12-30-the-moving-van",
+  "title": "The Moving Van",
+  "shortTitle": "The Moving Van",
+  "subtitle": "Permanent, temporary, and method-preserving.",
+  "description": "301, 302, 307 and 308 differ in cacheability and method survival.",
+  "category": "http",
+  "subcategories": [
+    "status-codes"
+  ],
+  "challengeType": "http",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 12,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "redirects",
+    "status codes"
+  ],
+  "tags": [
+    "redirects"
+  ],
+  "skills": [
+    "Redirect semantics"
+  ],
+  "prompt": "A payment endpoint moved from /pay to /checkout. Clients POST to it; the redirect must preserve the POST method and body, and the move is permanent. Which status fits?\n\n**A.** 301 — permanent is what matters; method changes are acceptable\n**B.** 308 Permanent Redirect — permanent like 301, but the method and body are preserved\n**C.** 307 Temporary Redirect — method-preserving is what matters\n**D.** 302 Found — it is temporary, but universally supported",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "301 — permanent is what matters; method changes are acceptable",
+    "308 Permanent Redirect — permanent like 301, but the method and body are preserved",
+    "307 Temporary Redirect — method-preserving is what matters",
+    "302 Found — it is temporary, but universally supported"
+  ],
+  "correctOptionIndex": 1,
+  "examples": [],
+  "hints": [
+    "Two axes: permanence and method preservation — place all four codes.",
+    "Which pair came first historically?"
+  ],
+  "solution": {
+    "summary": "The correct answer is B — 308 Permanent Redirect — permanent like 301, but the method and body are preserved",
+    "answer": "308 Permanent Redirect — permanent like 301, but the method and body are preserved",
+    "reasoning": [
+      "The permanent/temporary axis controls cacheability; the method-preserving axis controls body survival.",
+      "301/302: old semantics; 307/308 (RFC 7538/9110) exist to make method preservation explicit.",
+      "Browsers and HTTP clients follow these rules consistently today — the historic GET-conversion excuse no longer applies."
+    ],
+    "whyNot": [
+      "301 — permanent is what matters; method changes are acceptable — 301 historically allows clients to switch POST → GET, losing the body — a classic payment-form bug.",
+      "307 Temporary Redirect — method-preserving is what matters — 307 preserves the method but tells caches the move is temporary — wrong signal for a permanent move.",
+      "302 Found — it is temporary, but universally supported — 302 has the same method-switch problem and claims temporality."
+    ]
+  },
+  "learningObjectives": [
+    "Choose redirect codes on both axes",
+    "Avoid the silent POST→GET conversion"
+  ],
+  "relatedQuestIds": [],
+  "authoringMethod": "deterministic-template",
+  "templateId": "http.redirect-codes",
+  "generatorVersion": "1.0.0",
+  "seed": "10e3ce6088f4b1990b542ac56fe1333719bfd8de8f2a80108d6dd4122c9e25de",
+  "paramsSignature": "v1",
+  "contentHash": "760b655a00ca4b9795a40f33da9343bef7d2255ed7c92d6d724ee06b5fa3b4ef",
+  "createdAt": "2026-12-29T23:56:58.513Z",
+  "updatedAt": "2026-12-29T23:56:58.513Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-29T23:56:58.513Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

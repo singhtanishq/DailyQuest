@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T23:56:58.513Z",
+  "generatorVersion": "1.0.0",
+  "outcome": "created",
+  "questId": "dq-2026-12-30",
+  "sequenceNumber": 91,
+  "title": "The Moving Van",
+  "category": "http",
+  "difficulty": "intermediate",
+  "templateId": "http.redirect-codes",
+  "validationScore": 100,
+  "changedDerivedFiles": [
+    "/home/runner/work/DailyQuest/DailyQuest/data/index.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/stats.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/categories.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/latest.json",
+    "/home/runner/work/DailyQuest/DailyQuest/data/health.json"
+  ],
+  "warnings": [
+    "attempt 1: candidate from ts.as-vs-satisfies duplicates dq-2026-10-02; rotating",
+    "attempt 2: candidate from react.controlled-inputs duplicates dq-2026-10-06; rotating",
+    "attempt 3: candidate from coding.balanced-ledger duplicates dq-2026-10-10; rotating"
+  ],
+  "durationMs": 0
+}
