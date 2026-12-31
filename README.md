@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#091 — The Moving Van](https://singhtanishq.github.io/DailyQuest/quest/2026-12-30-the-moving-van)
-> December 30, 2026 · `http` · `intermediate` · 12 min
+> **Today’s quest:** [#092 — The Equality Triangle](https://singhtanishq.github.io/DailyQuest/quest/2026-12-31-the-equality-triangle)
+> December 31, 2026 · `output_prediction` · `intermediate` · 8 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---
