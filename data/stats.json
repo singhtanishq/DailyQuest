@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-31T00:02:20.103Z",
-  "totalQuests": 92,
-  "currentSequence": 92,
-  "latestQuestDate": "2026-12-31",
+  "generatedAt": "2026-12-31T23:55:01.464Z",
+  "totalQuests": 93,
+  "currentSequence": 93,
+  "latestQuestDate": "2027-01-01",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 6,
@@ -30,12 +30,12 @@
     "general_tech": 2,
     "output_prediction": 5,
     "apis": 2,
-    "logic": 3,
+    "logic": 4,
     "devops": 1,
     "http": 1
   },
   "byDifficulty": {
-    "intermediate": 47,
+    "intermediate": 48,
     "hard": 12,
     "easy": 33
   },
@@ -57,7 +57,7 @@
     "code_review": 5,
     "api": 1,
     "algorithm": 2,
-    "logic_puzzle": 3,
+    "logic_puzzle": 4,
     "http": 1
   },
   "categoryBreakdown": [
@@ -89,13 +89,13 @@
       "id": "python",
       "label": "Python",
       "count": 6,
-      "percent": 7
+      "percent": 6
     },
     {
       "id": "sql",
       "label": "SQL",
       "count": 6,
-      "percent": 7
+      "percent": 6
     },
     {
       "id": "output_prediction",
@@ -106,6 +106,12 @@
     {
       "id": "code_review",
       "label": "Code Review",
+      "count": 4,
+      "percent": 4
+    },
+    {
+      "id": "logic",
+      "label": "Logic",
       "count": 4,
       "percent": 4
     },
@@ -130,12 +136,6 @@
     {
       "id": "git",
       "label": "Git",
-      "count": 3,
-      "percent": 3
-    },
-    {
-      "id": "logic",
-      "label": "Logic",
       "count": 3,
       "percent": 3
     },
@@ -219,10 +219,10 @@
     }
   ],
   "averageEstimatedMinutes": 13.9,
-  "totalEstimatedMinutes": 1278,
-  "currentStreak": 92,
-  "longestStreak": 92,
-  "archiveSpanDays": 92,
+  "totalEstimatedMinutes": 1290,
+  "currentStreak": 93,
+  "longestStreak": 93,
+  "archiveSpanDays": 93,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

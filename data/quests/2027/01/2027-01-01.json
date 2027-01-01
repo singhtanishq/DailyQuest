@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2027-01-01",
+  "date": "2027-01-01",
+  "sequenceNumber": 93,
+  "slug": "2027-01-01-the-two-guards",
+  "title": "The Two Guards",
+  "shortTitle": "The Two Guards",
+  "subtitle": "One question, two liars... or one.",
+  "description": "The classic one-question truth/lie riddle with the compositional trick.",
+  "category": "logic",
+  "subcategories": [
+    "deduction"
+  ],
+  "challengeType": "logic_puzzle",
+  "difficulty": "intermediate",
+  "difficultyScore": 3,
+  "estimatedMinutes": 12,
+  "conceptComplexity": 3,
+  "reasoningComplexity": 3,
+  "implementationComplexity": 2,
+  "concepts": [
+    "double negation"
+  ],
+  "tags": [
+    "classic"
+  ],
+  "skills": [
+    "Truth-table reasoning"
+  ],
+  "prompt": "Two doors: one leads out, one leads to doom. One guard always lies, one always tells the truth, and you do not know which is which. You may ask ONE guard one question. What do you ask?\n\n**A.** \"Are you the truth-teller?\" — and reason from the answer\n**B.** \"If I asked the OTHER guard which door is safe, which would he point to?\" — then take the OPPOSITE door\n**C.** \"Is the left door safe?\" — and invert if the guard lies\n**D.** \"Which door is safe?\" — then take that door",
+  "instructions": [
+    "Choose the single best answer."
+  ],
+  "constraints": [],
+  "options": [
+    "\"Are you the truth-teller?\" — and reason from the answer",
+    "\"If I asked the OTHER guard which door is safe, which would he point to?\" — then take the OPPOSITE door",
+    "\"Is the left door safe?\" — and invert if the guard lies",
+    "\"Which door is safe?\" — then take that door"
+  ],
+  "correctOptionIndex": 1,
+  "examples": [],
+  "hints": [
+    "Ask about the OTHER guard’s answer, not reality directly.",
+    "Enumerate the two cases: X truthful, X lying."
+  ],
+  "solution": {
+    "summary": "The correct answer is B — \"If I asked the OTHER guard which door is safe, which would he point to?\" — then take the OPPOSITE door",
+    "answer": "\"If I asked the OTHER guard which door is safe, which would he point to?\" — then take the OPPOSITE door",
+    "reasoning": [
+      "Ask guard X about the other guard Y: if X is truthful, you get Y’s lie; if X lies, you get the opposite of Y’s truth.",
+      "Both cases yield the SAME wrong door — double negation composes.",
+      "The trick generalizes: route the question through the unknown to make both branches agree."
+    ],
+    "whyNot": [
+      "\"Are you the truth-teller?\" — and reason from the answer — Both answer \"yes\", revealing nothing.",
+      "\"Is the left door safe?\" — and invert if the guard lies — Without knowing who lies, inverting is a coin flip.",
+      "\"Which door is safe?\" — then take that door — You cannot identify which guard lies, so the answer is untrustworthy."
+    ]
+  },
+  "learningObjectives": [
+    "Compose truth and lies through indirection",
+    "Enumerate cases exhaustively"
+  ],
+  "relatedQuestIds": [
+    "dq-2026-12-02",
+    "dq-2026-12-11",
+    "dq-2026-12-23"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "logic.guard-question",
+  "generatorVersion": "1.0.0",
+  "seed": "2e94714434730825a301138c29750b3b43086deba0138587bbe0f110f1e3d37a",
+  "paramsSignature": "v1",
+  "contentHash": "c86e5be1df61728240f9fe2c88bf4b19942e54eb080e033b50474bf762524703",
+  "createdAt": "2026-12-31T23:55:01.460Z",
+  "updatedAt": "2026-12-31T23:55:01.460Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2026-12-31T23:55:01.460Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "options-consistent",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

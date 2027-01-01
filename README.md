@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#092 — The Equality Triangle](https://singhtanishq.github.io/DailyQuest/quest/2026-12-31-the-equality-triangle)
-> December 31, 2026 · `output_prediction` · `intermediate` · 8 min
+> **Today’s quest:** [#093 — The Two Guards](https://singhtanishq.github.io/DailyQuest/quest/2027-01-01-the-two-guards)
+> January 1, 2027 · `logic` · `intermediate` · 12 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

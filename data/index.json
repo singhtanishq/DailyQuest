@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-31T00:02:20.103Z",
+  "generatedAt": "2026-12-31T23:55:01.464Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -2365,6 +2365,30 @@
       "fpc": "7a3a98cc623de2db",
       "fpt": "c42f06bb74e5e58c",
       "fpp": "2bd20d2792bca040"
+    },
+    {
+      "id": "dq-2027-01-01",
+      "date": "2027-01-01",
+      "sequenceNumber": 93,
+      "slug": "2027-01-01-the-two-guards",
+      "title": "The Two Guards",
+      "shortTitle": "The Two Guards",
+      "description": "The classic one-question truth/lie riddle with the compositional trick.",
+      "category": "logic",
+      "challengeType": "logic_puzzle",
+      "difficulty": "intermediate",
+      "difficultyScore": 3,
+      "estimatedMinutes": 12,
+      "concepts": [
+        "double negation"
+      ],
+      "tags": [
+        "classic"
+      ],
+      "contentHash": "c86e5be1df61728240f9fe2c88bf4b19942e54eb080e033b50474bf762524703",
+      "fpc": "c86e5be1df617282",
+      "fpt": "68ddd969d187694f",
+      "fpp": "b9bff77541cfab01"
     }
   ]
 }

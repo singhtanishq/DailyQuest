@@ -1,31 +1,29 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-31T00:02:20.103Z",
+  "generatedAt": "2026-12-31T23:55:01.464Z",
   "quest": {
-    "id": "dq-2026-12-31",
-    "date": "2026-12-31",
-    "sequenceNumber": 92,
-    "slug": "2026-12-31-the-equality-triangle",
-    "title": "The Equality Triangle",
-    "shortTitle": "The Equality Triangle",
-    "description": "Three loose-equality checks with results that rarely match intuition.",
-    "category": "output_prediction",
-    "challengeType": "output_prediction",
+    "id": "dq-2027-01-01",
+    "date": "2027-01-01",
+    "sequenceNumber": 93,
+    "slug": "2027-01-01-the-two-guards",
+    "title": "The Two Guards",
+    "shortTitle": "The Two Guards",
+    "description": "The classic one-question truth/lie riddle with the compositional trick.",
+    "category": "logic",
+    "challengeType": "logic_puzzle",
     "difficulty": "intermediate",
     "difficultyScore": 3,
-    "estimatedMinutes": 8,
+    "estimatedMinutes": 12,
     "concepts": [
-      "loose equality",
-      "coercion rules"
+      "double negation"
     ],
     "tags": [
-      "javascript",
-      "equality"
+      "classic"
     ],
-    "contentHash": "7a3a98cc623de2db2f9dceedb8c89739e9deec719dc244bc85ffc63ceab80503",
-    "fpc": "7a3a98cc623de2db",
-    "fpt": "c42f06bb74e5e58c",
-    "fpp": "2bd20d2792bca040"
+    "contentHash": "c86e5be1df61728240f9fe2c88bf4b19942e54eb080e033b50474bf762524703",
+    "fpc": "c86e5be1df617282",
+    "fpt": "68ddd969d187694f",
+    "fpp": "b9bff77541cfab01"
   }
 }
