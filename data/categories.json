@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-31T23:55:01.464Z",
+  "generatedAt": "2027-01-02T00:12:26.442Z",
   "categories": [
     {
       "id": "coding",
@@ -619,23 +619,25 @@
       "description": "Scoped mini-designs — rate limiters, URL shorteners, webhook delivery — with requirements, trade-offs, failure modes and scaling as first-class answers.",
       "icon": "workflow",
       "group": "Design",
-      "questCount": 2,
+      "questCount": 3,
       "difficultyDistribution": {
-        "hard": 1,
+        "hard": 2,
         "intermediate": 1
       },
       "skills": [
         "Limiting algorithms",
         "Distributed state",
         "Keyspace design",
-        "Hot-path optimization"
+        "Hot-path optimization",
+        "Cardinality management"
       ],
       "topTags": [
         "apis",
         "design",
+        "observability",
         "reliability"
       ],
-      "latestQuestDate": "2026-11-23"
+      "latestQuestDate": "2027-01-02"
     },
     {
       "id": "general_tech",

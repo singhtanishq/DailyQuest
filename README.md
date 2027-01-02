@@ -12,8 +12,8 @@ publishes one technical quest per day — and this repository *is* the archive.
 </div>
 
 <!-- DAILYQUEST:STATUS:BEGIN -->
-> **Today’s quest:** [#093 — The Two Guards](https://singhtanishq.github.io/DailyQuest/quest/2027-01-01-the-two-guards)
-> January 1, 2027 · `logic` · `intermediate` · 12 min
+> **Today’s quest:** [#094 — The Fleet’s Pulse](https://singhtanishq.github.io/DailyQuest/quest/2027-01-02-the-fleets-pulse)
+> January 2, 2027 · `system_design` · `hard` · 30 min
 <!-- DAILYQUEST:STATUS:END -->
 
 ---

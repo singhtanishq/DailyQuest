@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "dq-2027-01-02",
+  "date": "2027-01-02",
+  "sequenceNumber": 94,
+  "slug": "2027-01-02-the-fleets-pulse",
+  "title": "The Fleet’s Pulse",
+  "shortTitle": "The Fleet’s Pulse",
+  "subtitle": "Design a metrics pipeline.",
+  "description": "Collect, aggregate and serve metrics for 5k service instances.",
+  "category": "system_design",
+  "subcategories": [
+    "infrastructure"
+  ],
+  "challengeType": "system_design",
+  "difficulty": "hard",
+  "difficultyScore": 4,
+  "estimatedMinutes": 30,
+  "conceptComplexity": 4,
+  "reasoningComplexity": 4,
+  "implementationComplexity": 3,
+  "concepts": [
+    "observability",
+    "stream aggregation"
+  ],
+  "tags": [
+    "observability"
+  ],
+  "skills": [
+    "Cardinality management"
+  ],
+  "prompt": "Design metrics collection for a fleet of 5,000 instances emitting 500 metrics each at 10-second intervals. The system must answer range queries for dashboards and alerts, survive instance churn, and keep cardinality under control.\n\n**Requirements**\n- 10-second scrape or push granularity.\n- Dashboards render last 24h in under 2 seconds; alerts evaluate within a minute.\n- Total series count stays bounded (label discipline).",
+  "instructions": [
+    "Sketch the components and their responsibilities.",
+    "Define the data flow for the primary operation.",
+    "Name the key trade-offs you accepted and why.",
+    "Describe how the design fails and how it scales."
+  ],
+  "constraints": [
+    "Keep the design scoped to the stated requirements."
+  ],
+  "examples": [],
+  "hints": [
+    "Which dimension of metrics data explodes first?",
+    "Where should aggregation happen: query time or write time?"
+  ],
+  "solution": {
+    "summary": "Pull-based scraping (Prometheus-style): each server exposes /metrics; a scrape fleet assigns targets via service discovery with HA pairs. Local retention 24–48h; downsampling and long-term storage in a TSDB (Thanos/Mimir-style) for months. Alerts evaluate recording rules continuously. Cardinality control lives at emission: label allowlists, no unbounded labels (user ids, request ids), and per-series quotas enforced at ingestion.",
+    "reasoning": [
+      "**Components**\n- Instrumentation library exposing counters/gauges/histograms.\n- Scrape manager with service discovery and target sharding.\n- TSDB with local + long-term tiers and downsampling rules.\n- Rules engine for alerts and pre-aggregated dashboards.",
+      "**Data flow**\n- Instance exposes metrics → scraper pulls every 10s → in-memory head block → persisted blocks.\n- Downsampler writes 1m/5m rollups; dashboards query the coarsest sufficient tier.\n- Alert rules run against the head block; firing alerts notify Alertmanager → paging.",
+      "**Trade-offs**\n- Pull vs push: pull self-discovers dead instances and needs no broker; push survives restrictive networks but complicates backpressure.\n- Cardinality is the budget: one high-cardinality label multiplies series by its domain size.\n- Pre-aggregation trades storage for query speed; dashboards should hit recording rules, not raw series.",
+      "**Failure modes**\n- Scraper loss creates gaps — HA pairs duplicate scrapes; dedup at storage.\n- Cardinality explosion (one bad label) OOMs the TSDB — quotas and slow-drip rejection protect the fleet.\n- Alert flapping: require for-duration windows and inhibit cascades."
+    ],
+    "complexity": "Shard scrape targets across scraper fleet; shard TSDB by time + series hash. 25M samples/minute is well within modern TSDB limits when cardinality is disciplined."
+  },
+  "learningObjectives": [
+    "Design pull-based collection",
+    "Engineer cardinality budgets"
+  ],
+  "discussionPoints": [
+    "Pull vs push for serverless targets.",
+    "Alert fatigue and grouping."
+  ],
+  "relatedQuestIds": [
+    "dq-2026-10-20",
+    "dq-2026-11-23"
+  ],
+  "authoringMethod": "deterministic-template",
+  "templateId": "design.metrics-pipeline",
+  "generatorVersion": "1.0.0",
+  "seed": "4819ebf0b146c0b5432dbcfe8c3a0a24abeddb835ae83ce97dbd9f78ef13cc8d",
+  "paramsSignature": "v1",
+  "contentHash": "abab98157ca80606ae18eaa3d8864a4a81e591b8fca724dc8cacbf283d16d423",
+  "createdAt": "2027-01-02T00:12:26.437Z",
+  "updatedAt": "2027-01-02T00:12:26.437Z",
+  "status": "published",
+  "validation": {
+    "passed": true,
+    "score": 100,
+    "checkedAt": "2027-01-02T00:12:26.437Z",
+    "checks": [
+      "schemaVersion",
+      "id-format",
+      "date-valid",
+      "slug-canonical",
+      "sequence-positive",
+      "status-published",
+      "authoring-method",
+      "template-id-present",
+      "generator-version",
+      "seed-present",
+      "content-hash-present",
+      "timestamps",
+      "category-valid",
+      "challenge-type-valid",
+      "difficulty-valid",
+      "difficulty-score-aligned",
+      "conceptComplexity-range",
+      "reasoningComplexity-range",
+      "implementationComplexity-range",
+      "title-nonempty",
+      "title-length",
+      "short-title-nonempty",
+      "subtitle-nonempty",
+      "description-nonempty",
+      "prompt-substantial",
+      "instructions-nonempty",
+      "hints-count",
+      "solution-summary",
+      "estimated-minutes",
+      "concepts-nonempty",
+      "tags-nonempty",
+      "skills-nonempty",
+      "objectives-nonempty",
+      "validation-record",
+      "no-placeholders",
+      "no-secrets",
+      "markdown-fences-balanced"
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-31T23:55:01.464Z",
+  "generatedAt": "2027-01-02T00:12:26.442Z",
   "quests": [
     {
       "id": "dq-2026-10-01",
@@ -2389,6 +2389,31 @@
       "fpc": "c86e5be1df617282",
       "fpt": "68ddd969d187694f",
       "fpp": "b9bff77541cfab01"
+    },
+    {
+      "id": "dq-2027-01-02",
+      "date": "2027-01-02",
+      "sequenceNumber": 94,
+      "slug": "2027-01-02-the-fleets-pulse",
+      "title": "The Fleet’s Pulse",
+      "shortTitle": "The Fleet’s Pulse",
+      "description": "Collect, aggregate and serve metrics for 5k service instances.",
+      "category": "system_design",
+      "challengeType": "system_design",
+      "difficulty": "hard",
+      "difficultyScore": 4,
+      "estimatedMinutes": 30,
+      "concepts": [
+        "observability",
+        "stream aggregation"
+      ],
+      "tags": [
+        "observability"
+      ],
+      "contentHash": "abab98157ca80606ae18eaa3d8864a4a81e591b8fca724dc8cacbf283d16d423",
+      "fpc": "abab98157ca80606",
+      "fpt": "6cec7b28580f346f",
+      "fpp": "4e408b3e657092da"
     }
   ]
 }

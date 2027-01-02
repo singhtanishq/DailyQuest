@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-31T23:55:01.464Z",
-  "totalQuests": 93,
-  "currentSequence": 93,
-  "latestQuestDate": "2027-01-01",
+  "generatedAt": "2027-01-02T00:12:26.442Z",
+  "totalQuests": 94,
+  "currentSequence": 94,
+  "latestQuestDate": "2027-01-02",
   "oldestQuestDate": "2026-10-01",
   "byCategory": {
     "sql": 6,
@@ -19,7 +19,7 @@
     "web": 4,
     "python": 6,
     "regex": 2,
-    "system_design": 2,
+    "system_design": 3,
     "git": 3,
     "javascript": 7,
     "linux": 2,
@@ -36,7 +36,7 @@
   },
   "byDifficulty": {
     "intermediate": 48,
-    "hard": 12,
+    "hard": 13,
     "easy": 33
   },
   "byType": {
@@ -49,7 +49,7 @@
     "architecture": 3,
     "output_prediction": 10,
     "regex": 2,
-    "system_design": 2,
+    "system_design": 3,
     "git": 3,
     "linux": 2,
     "security_analysis": 1,
@@ -71,19 +71,19 @@
       "id": "algorithms",
       "label": "Algorithms",
       "count": 7,
-      "percent": 8
+      "percent": 7
     },
     {
       "id": "coding",
       "label": "Coding",
       "count": 7,
-      "percent": 8
+      "percent": 7
     },
     {
       "id": "javascript",
       "label": "JavaScript",
       "count": 7,
-      "percent": 8
+      "percent": 7
     },
     {
       "id": "python",
@@ -146,6 +146,12 @@
       "percent": 3
     },
     {
+      "id": "system_design",
+      "label": "System Design",
+      "count": 3,
+      "percent": 3
+    },
+    {
       "id": "apis",
       "label": "APIs",
       "count": 2,
@@ -182,12 +188,6 @@
       "percent": 2
     },
     {
-      "id": "system_design",
-      "label": "System Design",
-      "count": 2,
-      "percent": 2
-    },
-    {
       "id": "databases",
       "label": "Databases",
       "count": 1,
@@ -218,11 +218,11 @@
       "percent": 1
     }
   ],
-  "averageEstimatedMinutes": 13.9,
-  "totalEstimatedMinutes": 1290,
-  "currentStreak": 93,
-  "longestStreak": 93,
-  "archiveSpanDays": 93,
+  "averageEstimatedMinutes": 14,
+  "totalEstimatedMinutes": 1320,
+  "currentStreak": 94,
+  "longestStreak": 94,
+  "archiveSpanDays": 94,
   "missedDays": 0,
   "mostFrequentCategory": "debugging",
   "mostFrequentDifficulty": "intermediate"

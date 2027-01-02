@@ -1,29 +1,30 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "generatedAt": "2026-12-31T23:55:01.464Z",
+  "generatedAt": "2027-01-02T00:12:26.442Z",
   "quest": {
-    "id": "dq-2027-01-01",
-    "date": "2027-01-01",
-    "sequenceNumber": 93,
-    "slug": "2027-01-01-the-two-guards",
-    "title": "The Two Guards",
-    "shortTitle": "The Two Guards",
-    "description": "The classic one-question truth/lie riddle with the compositional trick.",
-    "category": "logic",
-    "challengeType": "logic_puzzle",
-    "difficulty": "intermediate",
-    "difficultyScore": 3,
-    "estimatedMinutes": 12,
+    "id": "dq-2027-01-02",
+    "date": "2027-01-02",
+    "sequenceNumber": 94,
+    "slug": "2027-01-02-the-fleets-pulse",
+    "title": "The Fleet’s Pulse",
+    "shortTitle": "The Fleet’s Pulse",
+    "description": "Collect, aggregate and serve metrics for 5k service instances.",
+    "category": "system_design",
+    "challengeType": "system_design",
+    "difficulty": "hard",
+    "difficultyScore": 4,
+    "estimatedMinutes": 30,
     "concepts": [
-      "double negation"
+      "observability",
+      "stream aggregation"
     ],
     "tags": [
-      "classic"
+      "observability"
     ],
-    "contentHash": "c86e5be1df61728240f9fe2c88bf4b19942e54eb080e033b50474bf762524703",
-    "fpc": "c86e5be1df617282",
-    "fpt": "68ddd969d187694f",
-    "fpp": "b9bff77541cfab01"
+    "contentHash": "abab98157ca80606ae18eaa3d8864a4a81e591b8fca724dc8cacbf283d16d423",
+    "fpc": "abab98157ca80606",
+    "fpt": "6cec7b28580f346f",
+    "fpp": "4e408b3e657092da"
   }
 }
